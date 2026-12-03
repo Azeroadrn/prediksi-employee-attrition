@@ -4,7 +4,6 @@
 - **Institusi:** Program Studi S1 Sains Data, Fakultas Ilmu Komputer, Universitas Pembangunan Nasional “Veteran” Jakarta
 - **Dosen Pengampu:** Musthofa Galih Pradana, M.Kom.
 - **Jenis Tugas:** Project Akhir Kelompok (Pengganti Ujian Akhir Semester / UAS) — Topik 3 (`03_Employee`)
-- **Repository GitHub:** [`https://github.com/Azeroadrn/prediksi-employee-attrition`](https://github.com/Azeroadrn/prediksi-employee-attrition)
 
 ---
 
@@ -12,7 +11,7 @@
 
 | No | Nama Anggota | NIM | Peran | Tanggung Jawab Utama |
 |---:|---|---|---|---|
-| 1 | **Daffa Adriansyah** | `2510514033` | *Extract Engineer* | Inisiasi repo, ekstraksi dataset mentah `03_Employee` dari Excel, setup kerangka pipeline & konfigurasi path proyek |
+| 1 | **Daffa Adriansyah** | `2510514033` | *Pipeline Architecture* | Inisiasi repo, ekstraksi dataset mentah `03_Employee` dari Excel, setup kerangka pipeline & konfigurasi path proyek |
 | 2 | **Muhammad Farand Danendra** | `2510514025` | *Data Understanding & Quality Auditor* | Identifikasi karakteristik 9 atribut & audit kualitas data (`01_data_quality_audit.csv`) |
 | 3 | **Bramantyo Danadyaksa Wibawanto** | `2510514008` | *Data Cleaning & Preprocessing Specialist* | Pembersihan duplikat, standardisasi kategori, imputasi, evaluasi *outlier*, & `employee_cleaned.csv` |
 | 4 | **Benaya Alexander Manuel** | `2510514007` | *Exploratory Data Analysis (EDA) Analyst* | Statistik deskriptif & visualisasi distribusi, hubungan antarvariabel, dan pola *attrition* |
