@@ -58,12 +58,15 @@ prediksi-employee-attrition/
 ├── data/
 │   ├── raw/
 │   │   └── Dataset Project Data Mining.xlsx       # Dataset mentah asli (sheet: 03_Employee)
-│   └── processed/                                 # Target output dataset bersih & train/test split
+│   └── processed/
+│       └── .gitkeep                               # Placeholder folder output dataset bersih & train/test split
 ├── notebooks/
 │   └── 01_employee_attrition_pipeline.ipynb       # Kerangka notebook utama pipeline analisis
 ├── outputs/
-│   ├── figures/                                   # Target penyimpanan grafik visualisasi (.png)
-│   └── tables/                                    # Target penyimpanan tabel audit & metrik (.csv)
+│   ├── figures/
+│   │   └── .gitkeep                               # Placeholder folder grafik visualisasi (.png)
+│   └── tables/
+│       └── .gitkeep                               # Placeholder folder tabel audit & metrik (.csv)
 ├── .gitignore
 ├── README.md
 └── requirements.txt
