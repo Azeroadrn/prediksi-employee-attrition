@@ -1,0 +1,9 @@
+Segmen,Jumlah,Attrition_Yes,Attrition_Rate_Pct,Dimensi
+Overtime: Yes | Kepuasan <= 2.5,501,247,49.30139720558882,Overtime x Kepuasan
+Overtime: Yes | Kepuasan > 2.5,774,251,32.428940568475454,Overtime x Kepuasan
+Overtime: No | Kepuasan <= 2.5,459,125,27.233115468409586,Overtime x Kepuasan
+Overtime: No | Kepuasan > 2.5,766,86,11.22715404699739,Overtime x Kepuasan
+0–2 Tahun,585,205,35.04273504273504,Masa Kerja
+3–5 Tahun,684,191,27.923976608187136,Masa Kerja
+6–10 Tahun,943,233,24.708377518557796,Masa Kerja
+>10 Tahun,287,80,27.874564459930312,Masa Kerja
