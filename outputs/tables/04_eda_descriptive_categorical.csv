@@ -1,0 +1,5 @@
+Atribut,Count,Unique,Modus,Frekuensi_Modus,Persentase_Modus_%,Distribusi_Lengkap
+department,2499,7,Finance,385,15.41,"{'Finance': 385, 'IT': 381, 'Sales': 376, 'Marketing': 353, 'HR': 338, 'Customer Support': 334, 'Operations': 332}"
+overtime,2500,2,Yes,1275,51.0,"{'Yes': 1275, 'No': 1225}"
+employment_type,2499,2,Permanent,1267,50.7,"{'Permanent': 1267, 'Contract': 1232}"
+attrition,2500,2,No,1791,71.64,"{'No': 1791, 'Yes': 709}"
