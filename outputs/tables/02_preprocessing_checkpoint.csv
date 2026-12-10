@@ -1,0 +1,8 @@
+Aspek_Evaluasi,Sebelum_Preprocessing,Sesudah_Cleaning,Keterangan
+Jumlah Baris Total,"2,505 baris","2,500 baris",5 baris duplikat penuh berhasil dihapus
+Duplikat employee_id,5 baris,0 baris,Seluruh employee_id kini 100% unik
+Kategori Unik department,"['Customer Support', 'Finance', 'HR', 'IT', 'Marketing', 'Operations', 'Sales', 'it']","['Customer Support', 'Finance', 'HR', 'IT', 'Marketing', 'Operations', 'Sales']",Label 'it' digabung ke 'IT'
+Kategori Unik overtime,"['No', 'Y', 'Yes']","['No', 'Yes']",Label 'Y' digabung ke 'Yes'
+Kategori Unik employment_type,"['Contract', 'Permanent', 'permanent']","['Contract', 'Permanent']",Label 'permanent' digabung ke 'Permanent'
+Rentang Usia (age),20 - 102 tahun,20 - 60 tahun,Anomali usia 102 tahun telah dibersihkan
+Rentang Gaji (monthly_salary_idr),"Rp3,000,000 - Rp150,000,000","Rp3,000,000 - Rp18,218,013",Anomali gaji Rp150 juta telah dibersihkan

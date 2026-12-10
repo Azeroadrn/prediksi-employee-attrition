@@ -1,0 +1,2501 @@
+employee_id,age,department,years_at_company,monthly_salary_idr,job_satisfaction_1_5,overtime,employment_type,attrition
+EMP00001,53.0,Operations,1.0,7771065.0,3.9,No,Contract,No
+EMP00002,36.0,Customer Support,3.0,10159171.0,3.8,No,Contract,No
+EMP00003,29.0,IT,8.0,6672960.0,1.3,Yes,Permanent,No
+EMP00004,31.0,Finance,1.0,,2.0,Yes,Permanent,Yes
+EMP00005,20.0,Marketing,4.0,7097147.0,2.1,Yes,Permanent,No
+EMP00006,42.0,Finance,9.0,5758619.0,4.4,Yes,Permanent,No
+EMP00007,26.0,Sales,4.0,6869897.0,1.4,No,Contract,Yes
+EMP00008,25.0,Finance,3.0,13239399.0,3.5,Yes,Contract,No
+EMP00009,41.0,Operations,4.0,12086640.0,2.8,No,Contract,No
+EMP00010,36.0,Customer Support,3.0,9969940.0,4.9,No,Permanent,Yes
+EMP00011,33.0,Finance,3.0,4470166.0,5.0,Yes,Contract,No
+EMP00012,30.0,IT,8.0,8696858.0,3.0,Yes,Contract,Yes
+EMP00013,35.0,Marketing,6.0,10514620.0,4.3,Yes,Contract,No
+EMP00014,42.0,IT,2.0,6986642.0,2.1,Yes,Permanent,Yes
+EMP00015,23.0,Finance,2.0,8976714.0,4.0,No,Contract,No
+EMP00016,,IT,9.0,11278019.0,1.1,No,Permanent,No
+EMP00017,30.0,Sales,16.0,3549201.0,4.4,Yes,Permanent,No
+EMP00018,32.0,Marketing,0.0,6865586.0,3.6,Yes,Permanent,No
+EMP00019,26.0,Sales,0.0,7293825.0,2.9,No,Contract,No
+EMP00020,25.0,HR,7.0,8836557.0,2.6,Yes,Contract,Yes
+EMP00021,32.0,Sales,0.0,5906381.0,4.8,No,Contract,Yes
+EMP00022,24.0,,4.0,12328978.0,1.6,Yes,Contract,No
+EMP00023,38.0,Sales,5.0,5813556.0,1.0,Yes,Contract,Yes
+EMP00024,26.0,Finance,16.0,4689756.0,1.7,Yes,Contract,No
+EMP00025,42.0,Sales,3.0,7723732.0,4.3,Yes,Permanent,Yes
+EMP00026,28.0,Customer Support,5.0,8433377.0,1.4,Yes,Contract,Yes
+EMP00027,24.0,Operations,5.0,13176809.0,5.0,No,Contract,No
+EMP00028,31.0,IT,3.0,9928335.0,4.2,No,Permanent,No
+EMP00029,31.0,HR,8.0,8971485.0,3.4,No,Permanent,No
+EMP00030,41.0,IT,2.0,6535421.0,2.8,No,Permanent,No
+EMP00031,31.0,Operations,4.0,4735491.0,3.2,Yes,Permanent,No
+EMP00032,23.0,HR,14.0,5559839.0,3.9,Yes,Permanent,No
+EMP00033,35.0,Finance,4.0,11680541.0,3.3,Yes,Contract,Yes
+EMP00034,28.0,IT,5.0,10061841.0,4.4,No,Contract,Yes
+EMP00035,33.0,Operations,0.0,11885213.0,1.0,Yes,Contract,No
+EMP00036,37.0,HR,7.0,7465569.0,4.2,No,Permanent,No
+EMP00037,36.0,Operations,6.0,,4.5,No,Contract,No
+EMP00038,39.0,HR,7.0,11775628.0,1.4,Yes,Permanent,No
+EMP00039,30.0,HR,3.0,6971869.0,4.9,Yes,Permanent,No
+EMP00040,27.0,Sales,6.0,9459114.0,1.6,No,Permanent,No
+EMP00041,41.0,HR,11.0,6310346.0,4.0,No,Contract,No
+EMP00042,33.0,Sales,7.0,10501376.0,1.9,No,Contract,No
+EMP00043,46.0,Sales,5.0,3922777.0,3.8,No,Permanent,No
+EMP00044,25.0,Customer Support,4.0,11772191.0,1.7,Yes,Permanent,No
+EMP00045,29.0,HR,11.0,11661370.0,4.3,No,Permanent,No
+EMP00046,23.0,IT,0.0,6024557.0,4.7,Yes,Contract,No
+EMP00047,20.0,Customer Support,6.0,14387917.0,4.2,Yes,Permanent,No
+EMP00048,32.0,Finance,0.0,8615258.0,,No,Permanent,No
+EMP00049,39.0,HR,2.0,8583457.0,2.7,Yes,Contract,No
+EMP00050,31.0,Finance,7.0,4190046.0,2.2,Yes,Contract,Yes
+EMP00051,34.0,IT,10.0,5290050.0,2.7,No,Contract,No
+EMP00052,29.0,Operations,1.0,9180181.0,1.9,No,Permanent,Yes
+EMP00053,39.0,Operations,9.0,11832135.0,3.7,No,Contract,No
+EMP00054,28.0,Sales,12.0,9131776.0,4.7,No,Permanent,No
+EMP00055,34.0,Sales,1.0,4981357.0,4.3,Yes,Permanent,No
+EMP00056,38.0,Finance,10.0,10060484.0,3.8,Yes,Permanent,Yes
+EMP00057,41.0,Customer Support,1.0,10441464.0,3.6,Yes,Permanent,No
+EMP00058,33.0,Finance,2.0,10129599.0,1.6,No,Contract,No
+EMP00059,30.0,Finance,2.0,9864500.0,4.8,No,Permanent,No
+EMP00060,27.0,Finance,8.0,17408160.0,4.9,Yes,Permanent,No
+EMP00061,33.0,IT,5.0,8353623.0,2.2,No,Permanent,No
+EMP00062,29.0,Operations,2.0,6129002.0,2.3,No,Permanent,No
+EMP00063,25.0,IT,5.0,9776570.0,4.5,No,Permanent,No
+EMP00064,35.0,IT,11.0,9125082.0,2.7,No,Permanent,No
+EMP00065,34.0,HR,5.0,5487444.0,1.7,No,Permanent,Yes
+EMP00066,32.0,Marketing,3.0,7771959.0,4.4,Yes,Contract,No
+EMP00067,26.0,Operations,10.0,10647268.0,1.5,Yes,Permanent,Yes
+EMP00068,22.0,HR,4.0,8309646.0,4.1,No,Contract,Yes
+EMP00069,25.0,Sales,0.0,12276059.0,3.3,No,Permanent,No
+EMP00070,26.0,HR,10.0,8863019.0,1.8,No,Contract,Yes
+EMP00071,35.0,IT,2.0,7524868.0,2.4,Yes,Permanent,Yes
+EMP00072,23.0,IT,5.0,7008318.0,2.6,Yes,Contract,No
+EMP00073,42.0,HR,0.0,3901816.0,3.0,No,Contract,No
+EMP00074,32.0,HR,7.0,5878860.0,4.7,No,Contract,No
+EMP00075,41.0,Customer Support,0.0,8483382.0,4.1,Yes,Permanent,Yes
+EMP00076,32.0,IT,3.0,9361471.0,2.5,No,Permanent,No
+EMP00077,25.0,HR,4.0,9519278.0,3.5,Yes,Permanent,No
+EMP00078,37.0,Sales,2.0,13047048.0,3.4,No,Permanent,No
+EMP00079,23.0,Sales,4.0,10841312.0,4.3,No,Permanent,No
+EMP00080,39.0,Customer Support,6.0,9831799.0,2.0,Yes,Contract,Yes
+EMP00081,38.0,Sales,3.0,7416483.0,2.9,Yes,Contract,No
+EMP00082,35.0,Sales,8.0,9520407.0,1.2,Yes,Permanent,No
+EMP00083,26.0,IT,12.0,3000000.0,3.4,No,Permanent,No
+EMP00084,25.0,Finance,7.0,4927323.0,1.6,Yes,Permanent,No
+EMP00085,20.0,IT,6.0,13284339.0,4.5,No,Contract,No
+EMP00086,39.0,HR,5.0,7068369.0,4.6,No,Permanent,No
+EMP00087,30.0,IT,10.0,7726715.0,3.7,No,Permanent,No
+EMP00088,49.0,Customer Support,3.0,7720093.0,2.1,No,Contract,Yes
+EMP00089,54.0,Customer Support,13.0,7022672.0,1.2,Yes,Contract,Yes
+EMP00090,37.0,IT,10.0,5193340.0,4.5,No,Permanent,Yes
+EMP00091,28.0,Sales,3.0,11350196.0,2.5,Yes,Permanent,Yes
+EMP00092,30.0,Finance,13.0,13583272.0,1.6,No,Contract,No
+EMP00093,37.0,Marketing,2.0,9221715.0,2.8,No,Contract,No
+EMP00094,47.0,HR,4.0,8951970.0,3.7,No,Permanent,No
+EMP00095,35.0,Marketing,0.0,14400831.0,4.4,Yes,Permanent,No
+EMP00096,48.0,IT,7.0,7714107.0,3.3,Yes,Permanent,Yes
+EMP00097,29.0,Customer Support,7.0,3000000.0,3.6,Yes,Permanent,No
+EMP00098,43.0,Finance,11.0,7548025.0,2.2,Yes,Contract,Yes
+EMP00099,35.0,Operations,5.0,12238786.0,2.3,Yes,Permanent,No
+EMP00100,38.0,Finance,7.0,9263862.0,1.1,Yes,Contract,No
+EMP00101,38.0,HR,4.0,7884099.0,5.0,Yes,Permanent,Yes
+EMP00102,34.0,Operations,7.0,11578034.0,1.1,No,Contract,No
+EMP00103,36.0,IT,3.0,5929953.0,2.8,Yes,Permanent,No
+EMP00104,41.0,IT,11.0,3000000.0,1.0,Yes,Contract,Yes
+EMP00105,46.0,HR,7.0,8155390.0,1.2,No,Contract,Yes
+EMP00106,30.0,Operations,5.0,6041096.0,2.6,No,Permanent,No
+EMP00107,31.0,Finance,5.0,11111779.0,4.5,Yes,Permanent,No
+EMP00108,22.0,Marketing,11.0,9125832.0,4.4,No,Contract,No
+EMP00109,20.0,HR,,7206614.0,3.6,Yes,Permanent,No
+EMP00110,20.0,Customer Support,10.0,5256958.0,3.6,No,Contract,No
+EMP00111,40.0,IT,4.0,8753814.0,3.2,Yes,Permanent,No
+EMP00112,33.0,Sales,0.0,13119398.0,4.1,Yes,Contract,No
+EMP00113,41.0,IT,3.0,7630745.0,1.3,Yes,Permanent,Yes
+EMP00114,39.0,Operations,0.0,7433057.0,5.0,No,Contract,Yes
+EMP00115,37.0,IT,13.0,9848165.0,3.3,No,Contract,No
+EMP00116,31.0,Customer Support,3.0,4665517.0,2.6,Yes,Permanent,Yes
+EMP00117,31.0,Operations,9.0,10357506.0,1.8,No,Permanent,No
+EMP00118,48.0,Operations,6.0,6268738.0,4.1,Yes,Permanent,Yes
+EMP00119,44.0,Customer Support,10.0,12151899.0,3.8,No,Permanent,No
+EMP00120,41.0,Sales,1.0,7935880.0,2.2,No,Permanent,No
+EMP00121,39.0,Operations,11.0,12629381.0,2.2,Yes,Permanent,No
+EMP00122,41.0,Operations,10.0,14128591.0,4.4,Yes,Permanent,No
+EMP00123,41.0,Sales,8.0,9561628.0,4.0,Yes,Contract,No
+EMP00124,29.0,Marketing,8.0,9723995.0,4.7,No,Permanent,No
+EMP00125,37.0,IT,7.0,9161696.0,2.8,No,Contract,Yes
+EMP00126,35.0,Marketing,13.0,6261411.0,4.3,No,Contract,No
+EMP00127,28.0,HR,8.0,12112508.0,3.4,No,Contract,No
+EMP00128,23.0,HR,8.0,4204953.0,4.2,Yes,Permanent,Yes
+EMP00129,35.0,Operations,8.0,11592569.0,2.3,Yes,Permanent,No
+EMP00130,37.0,Finance,10.0,6454339.0,1.5,No,Permanent,No
+EMP00131,35.0,Customer Support,1.0,8067574.0,3.4,Yes,Contract,No
+EMP00132,33.0,Finance,0.0,8803408.0,1.3,No,Contract,No
+EMP00133,27.0,Sales,1.0,8205206.0,1.8,Yes,Permanent,Yes
+EMP00134,38.0,HR,8.0,13351390.0,2.6,Yes,Contract,No
+EMP00135,24.0,Finance,10.0,7670020.0,3.1,Yes,Permanent,No
+EMP00136,27.0,HR,5.0,11514465.0,1.6,No,Contract,No
+EMP00137,20.0,IT,7.0,11349004.0,4.2,Yes,Permanent,No
+EMP00138,29.0,Operations,1.0,5646179.0,3.3,Yes,Permanent,No
+EMP00139,33.0,Operations,5.0,9109791.0,3.3,Yes,Contract,Yes
+EMP00140,22.0,Operations,11.0,6918665.0,3.5,Yes,Permanent,Yes
+EMP00141,30.0,IT,4.0,12066801.0,1.1,No,Contract,No
+EMP00142,26.0,Operations,1.0,8202426.0,1.4,Yes,Permanent,Yes
+EMP00143,46.0,Sales,6.0,6327687.0,2.4,No,Permanent,No
+EMP00144,35.0,IT,9.0,6095811.0,1.8,No,Permanent,No
+EMP00145,40.0,HR,2.0,9270369.0,3.0,No,Contract,No
+EMP00146,40.0,Sales,3.0,5964328.0,2.8,Yes,Contract,Yes
+EMP00147,37.0,IT,9.0,9785031.0,2.7,Yes,Permanent,No
+EMP00148,34.0,Operations,9.0,7702499.0,2.4,Yes,Contract,No
+EMP00149,22.0,IT,11.0,4037875.0,1.8,Yes,Permanent,No
+EMP00150,29.0,Operations,9.0,13856534.0,3.1,No,Permanent,Yes
+EMP00151,25.0,Marketing,5.0,6816344.0,2.1,No,Contract,No
+EMP00152,43.0,Marketing,7.0,8303475.0,3.1,No,Permanent,No
+EMP00153,32.0,IT,3.0,7956602.0,2.9,Yes,Permanent,Yes
+EMP00154,36.0,IT,11.0,8488662.0,3.5,Yes,Permanent,No
+EMP00155,20.0,IT,5.0,10559943.0,2.0,Yes,Permanent,Yes
+EMP00156,22.0,HR,9.0,9044925.0,4.9,No,Permanent,No
+EMP00157,40.0,Customer Support,13.0,8337662.0,4.7,Yes,Permanent,Yes
+EMP00158,44.0,Sales,10.0,9040483.0,2.7,No,Permanent,No
+EMP00159,26.0,HR,5.0,11692117.0,4.2,No,Contract,No
+EMP00160,29.0,Operations,6.0,10398938.0,4.8,Yes,Contract,No
+EMP00161,33.0,Operations,3.0,10821033.0,4.8,Yes,Permanent,No
+EMP00162,25.0,Sales,4.0,3000000.0,3.3,No,Permanent,No
+EMP00163,34.0,IT,7.0,12197764.0,3.0,No,Contract,No
+EMP00164,32.0,Customer Support,4.0,3477735.0,4.7,Yes,Contract,Yes
+EMP00165,34.0,HR,3.0,6100559.0,1.1,Yes,Permanent,No
+EMP00166,32.0,Sales,3.0,10388657.0,1.7,No,Contract,No
+EMP00167,28.0,HR,7.0,12055573.0,2.9,Yes,Contract,Yes
+EMP00168,36.0,IT,7.0,9021932.0,4.3,No,Contract,No
+EMP00169,30.0,Finance,12.0,10231166.0,1.9,Yes,Contract,Yes
+EMP00170,28.0,Operations,11.0,10553623.0,2.1,Yes,Contract,No
+EMP00171,34.0,Operations,8.0,9388288.0,3.7,No,Permanent,No
+EMP00172,25.0,Sales,13.0,5497234.0,4.4,No,Contract,No
+EMP00173,40.0,Sales,11.0,8667434.0,3.5,Yes,Permanent,No
+EMP00174,40.0,IT,0.0,6556334.0,1.0,Yes,Permanent,Yes
+EMP00175,33.0,Operations,12.0,6313011.0,4.6,No,Permanent,Yes
+EMP00176,53.0,Finance,6.0,12585836.0,3.8,Yes,Contract,Yes
+EMP00177,40.0,Finance,0.0,10598266.0,2.1,Yes,Contract,Yes
+EMP00178,39.0,Finance,5.0,5701942.0,2.3,No,Contract,Yes
+EMP00179,30.0,Finance,6.0,6570448.0,2.8,No,Contract,No
+EMP00180,36.0,Sales,6.0,9483874.0,2.6,No,Contract,No
+EMP00181,26.0,Operations,0.0,8936661.0,3.4,No,Contract,Yes
+EMP00182,23.0,Finance,5.0,10018336.0,2.3,Yes,Contract,No
+EMP00183,20.0,Sales,7.0,9377550.0,4.5,Yes,Contract,Yes
+EMP00184,25.0,Finance,0.0,4747127.0,2.6,No,Contract,No
+EMP00185,42.0,Sales,0.0,8968595.0,2.9,No,Contract,No
+EMP00186,21.0,Finance,6.0,10814335.0,1.7,Yes,Permanent,No
+EMP00187,34.0,IT,2.0,8271769.0,2.9,Yes,Permanent,No
+EMP00188,33.0,HR,1.0,3535609.0,1.8,Yes,Permanent,Yes
+EMP00189,20.0,Marketing,1.0,10648687.0,2.8,No,Contract,No
+EMP00190,34.0,HR,4.0,10852674.0,4.4,Yes,Permanent,Yes
+EMP00191,38.0,IT,3.0,12933913.0,4.1,Yes,Contract,Yes
+EMP00192,34.0,Operations,10.0,9863723.0,3.2,No,Permanent,No
+EMP00193,44.0,IT,7.0,6731518.0,4.8,Yes,Permanent,Yes
+EMP00194,36.0,Marketing,3.0,10966133.0,1.7,No,Contract,No
+EMP00195,28.0,Operations,6.0,13672199.0,3.0,Yes,Permanent,Yes
+EMP00196,42.0,Operations,4.0,9562136.0,5.0,No,Permanent,No
+EMP00197,40.0,Sales,9.0,10994972.0,2.9,Yes,Contract,Yes
+EMP00198,24.0,Marketing,2.0,6995283.0,1.5,Yes,Contract,No
+EMP00199,34.0,Customer Support,0.0,9936147.0,1.5,No,Contract,No
+EMP00200,32.0,Sales,12.0,12002802.0,1.3,Yes,Contract,Yes
+EMP00201,21.0,IT,9.0,3065510.0,4.6,Yes,Permanent,No
+EMP00202,31.0,Finance,1.0,7581705.0,4.6,Yes,Permanent,No
+EMP00203,20.0,Marketing,6.0,9166598.0,3.2,No,Permanent,No
+EMP00204,20.0,Sales,11.0,8257085.0,3.7,No,Contract,Yes
+EMP00205,41.0,Sales,13.0,8039603.0,1.2,No,Contract,No
+EMP00206,38.0,IT,4.0,6304980.0,1.2,No,Contract,No
+EMP00207,28.0,Operations,12.0,8409608.0,3.4,No,Permanent,No
+EMP00208,36.0,HR,6.0,7597187.0,4.5,Yes,Contract,No
+EMP00209,27.0,Sales,7.0,7926935.0,3.5,Yes,Permanent,No
+EMP00210,26.0,Finance,10.0,5302913.0,1.9,No,Contract,No
+EMP00211,33.0,Operations,12.0,4560521.0,1.3,Yes,Permanent,No
+EMP00212,37.0,IT,5.0,3000000.0,4.6,Yes,Permanent,No
+EMP00213,42.0,HR,5.0,5658838.0,4.5,No,Permanent,Yes
+EMP00214,34.0,Marketing,2.0,4142900.0,4.5,Yes,Permanent,No
+EMP00215,23.0,Marketing,4.0,11473419.0,3.1,Yes,Contract,No
+EMP00216,32.0,Marketing,6.0,12124034.0,1.0,Yes,Permanent,No
+EMP00217,27.0,Finance,0.0,9892405.0,2.9,No,Permanent,No
+EMP00218,37.0,HR,10.0,9070850.0,3.7,No,Permanent,No
+EMP00219,41.0,Customer Support,2.0,12113029.0,3.9,Yes,Contract,No
+EMP00220,20.0,Operations,1.0,11156974.0,3.9,Yes,Contract,No
+EMP00221,34.0,Customer Support,1.0,11010359.0,2.8,No,Contract,No
+EMP00222,32.0,Finance,15.0,10818484.0,3.0,Yes,Contract,Yes
+EMP00223,29.0,IT,6.0,9260950.0,4.4,Yes,Contract,No
+EMP00224,40.0,Operations,2.0,10914637.0,4.6,No,Permanent,No
+EMP00225,39.0,Marketing,9.0,3213531.0,3.8,Yes,Permanent,No
+EMP00226,43.0,Customer Support,5.0,6416405.0,3.4,Yes,Contract,No
+EMP00227,28.0,HR,12.0,9459653.0,4.4,No,Contract,No
+EMP00228,26.0,Finance,4.0,12629266.0,2.4,No,Permanent,No
+EMP00229,48.0,Operations,8.0,10310837.0,2.7,Yes,Permanent,Yes
+EMP00230,20.0,Sales,9.0,6847772.0,1.7,Yes,Permanent,Yes
+EMP00231,34.0,Customer Support,8.0,13593805.0,2.2,Yes,Contract,Yes
+EMP00232,32.0,HR,8.0,8275490.0,1.9,Yes,Contract,No
+EMP00233,52.0,HR,9.0,6392169.0,3.1,Yes,Permanent,No
+EMP00234,46.0,Marketing,5.0,4921759.0,4.9,Yes,Contract,No
+EMP00235,40.0,Marketing,6.0,12276294.0,3.4,Yes,Contract,No
+EMP00236,46.0,Operations,8.0,7131392.0,1.6,Yes,Permanent,No
+EMP00237,22.0,Operations,4.0,7872356.0,1.1,Yes,Permanent,No
+EMP00238,30.0,Sales,8.0,12218065.0,4.3,No,Permanent,No
+EMP00239,32.0,Marketing,6.0,5886570.0,2.6,No,Contract,No
+EMP00240,24.0,IT,12.0,6994903.0,4.1,Yes,Contract,Yes
+EMP00241,26.0,Sales,9.0,4840157.0,4.2,Yes,Permanent,No
+EMP00242,28.0,Operations,9.0,3000000.0,2.0,No,Contract,No
+EMP00243,40.0,Operations,6.0,7968556.0,3.6,Yes,Contract,Yes
+EMP00244,39.0,Customer Support,9.0,12042317.0,3.6,No,Permanent,No
+EMP00245,35.0,Customer Support,2.0,10002767.0,2.8,Yes,Permanent,No
+EMP00246,48.0,HR,0.0,7306472.0,3.5,Yes,Contract,Yes
+EMP00247,27.0,Customer Support,8.0,10084082.0,1.9,Yes,Permanent,No
+EMP00248,41.0,Operations,6.0,8286356.0,2.8,No,Contract,No
+EMP00249,23.0,Finance,1.0,7659757.0,2.8,Yes,Contract,Yes
+EMP00250,25.0,IT,7.0,9586471.0,4.0,Yes,Permanent,No
+EMP00251,36.0,IT,4.0,13418017.0,3.0,No,Contract,No
+EMP00252,36.0,Customer Support,8.0,4473752.0,1.7,No,Permanent,Yes
+EMP00253,39.0,Marketing,5.0,8406649.0,2.7,Yes,Contract,No
+EMP00254,20.0,Marketing,8.0,4800450.0,4.2,Yes,Contract,No
+EMP00255,38.0,Marketing,7.0,4284390.0,1.8,No,Permanent,No
+EMP00256,43.0,Operations,11.0,10791446.0,3.5,Yes,Contract,No
+EMP00257,40.0,Customer Support,4.0,7848782.0,3.0,No,Contract,Yes
+EMP00258,40.0,IT,0.0,4054063.0,1.8,No,Permanent,Yes
+EMP00259,20.0,Customer Support,5.0,9178859.0,3.6,Yes,Contract,Yes
+EMP00260,31.0,Sales,2.0,9290870.0,1.1,No,Contract,No
+EMP00261,43.0,Operations,8.0,12033035.0,1.6,Yes,Contract,No
+EMP00262,33.0,Marketing,7.0,10616131.0,5.0,Yes,Contract,Yes
+EMP00263,22.0,Customer Support,8.0,4372471.0,1.9,Yes,Permanent,No
+EMP00264,45.0,HR,11.0,10941654.0,4.2,No,Permanent,No
+EMP00265,29.0,Marketing,1.0,5963049.0,3.6,Yes,Permanent,No
+EMP00266,31.0,IT,12.0,10807674.0,2.5,No,Contract,No
+EMP00267,21.0,Operations,0.0,10514657.0,1.9,Yes,Permanent,No
+EMP00268,29.0,HR,4.0,10411185.0,2.8,Yes,Permanent,No
+EMP00269,20.0,Sales,9.0,12649695.0,3.7,No,Permanent,No
+EMP00270,30.0,IT,5.0,8101498.0,4.4,Yes,Contract,No
+EMP00271,45.0,Customer Support,8.0,6422195.0,2.4,Yes,Permanent,No
+EMP00272,25.0,Operations,2.0,12060242.0,2.3,Yes,Permanent,No
+EMP00273,38.0,Sales,14.0,5866798.0,5.0,No,Permanent,Yes
+EMP00274,44.0,IT,12.0,7228013.0,3.7,Yes,Contract,Yes
+EMP00275,32.0,HR,2.0,8928845.0,2.6,No,Contract,No
+EMP00276,33.0,HR,11.0,7653347.0,3.8,Yes,Contract,No
+EMP00277,46.0,IT,0.0,9522316.0,1.8,No,Contract,No
+EMP00278,31.0,IT,2.0,12750646.0,4.1,No,Permanent,No
+EMP00279,36.0,Marketing,0.0,10049760.0,1.0,No,Contract,No
+EMP00280,33.0,Finance,6.0,5652491.0,4.0,Yes,Contract,No
+EMP00281,31.0,Finance,8.0,4021295.0,2.4,No,Contract,Yes
+EMP00282,30.0,Operations,6.0,7432490.0,3.5,No,Permanent,No
+EMP00283,51.0,IT,1.0,11038957.0,3.0,Yes,Permanent,No
+EMP00284,46.0,Operations,5.0,6102434.0,4.5,No,Permanent,No
+EMP00285,35.0,Finance,11.0,4087063.0,3.3,No,Permanent,No
+EMP00286,31.0,IT,5.0,5841423.0,4.6,Yes,Contract,No
+EMP00287,52.0,Sales,10.0,9155928.0,3.9,No,Permanent,No
+EMP00288,28.0,Finance,0.0,4484878.0,1.3,Yes,Permanent,No
+EMP00289,29.0,Marketing,3.0,9986251.0,3.3,Yes,Contract,Yes
+EMP00290,35.0,IT,7.0,11119559.0,2.7,Yes,Permanent,No
+EMP00291,33.0,IT,7.0,8718198.0,4.0,Yes,Contract,No
+EMP00292,34.0,Finance,13.0,9883276.0,2.0,Yes,Contract,Yes
+EMP00293,42.0,Sales,7.0,11628142.0,1.9,Yes,Permanent,No
+EMP00294,36.0,Finance,10.0,10849980.0,1.7,Yes,Permanent,Yes
+EMP00295,38.0,Customer Support,17.0,3000000.0,2.0,No,Contract,No
+EMP00296,30.0,HR,2.0,13432390.0,1.1,No,Permanent,Yes
+EMP00297,21.0,IT,2.0,8548584.0,4.0,No,Contract,No
+EMP00298,21.0,Finance,5.0,8436689.0,3.0,Yes,Contract,Yes
+EMP00299,27.0,Operations,8.0,5826076.0,2.3,No,Contract,No
+EMP00300,30.0,Sales,1.0,11693655.0,3.2,Yes,Permanent,No
+EMP00301,48.0,Customer Support,0.0,9990330.0,3.4,No,Permanent,No
+EMP00302,30.0,IT,7.0,8781363.0,2.2,Yes,Permanent,No
+EMP00303,32.0,Finance,1.0,11382893.0,4.4,Yes,Permanent,Yes
+EMP00304,33.0,Operations,0.0,6692752.0,3.8,Yes,Permanent,No
+EMP00305,30.0,IT,9.0,5699426.0,1.6,Yes,Permanent,Yes
+EMP00306,35.0,HR,5.0,5365798.0,1.4,Yes,Contract,No
+EMP00307,33.0,Operations,5.0,12761352.0,1.4,No,Permanent,Yes
+EMP00308,41.0,Marketing,8.0,10474898.0,3.7,Yes,Permanent,No
+EMP00309,30.0,Operations,6.0,6076855.0,3.4,No,Permanent,No
+EMP00310,31.0,Operations,5.0,7085596.0,4.3,No,Contract,No
+EMP00311,40.0,Marketing,6.0,4531532.0,2.5,No,Permanent,No
+EMP00312,28.0,Customer Support,2.0,6406408.0,4.9,No,Permanent,Yes
+EMP00313,25.0,Finance,3.0,6432996.0,3.1,Yes,Permanent,No
+EMP00314,34.0,Operations,11.0,10053175.0,2.5,No,Contract,No
+EMP00315,29.0,Marketing,0.0,8940345.0,1.7,Yes,Contract,Yes
+EMP00316,36.0,Finance,4.0,3384393.0,3.0,Yes,Contract,No
+EMP00317,37.0,HR,10.0,10019201.0,3.5,Yes,Contract,No
+EMP00318,34.0,Operations,5.0,8940191.0,1.5,Yes,Permanent,No
+EMP00319,48.0,HR,7.0,12149478.0,4.4,Yes,Permanent,Yes
+EMP00320,43.0,Operations,10.0,3666654.0,4.0,Yes,Contract,No
+EMP00321,36.0,IT,13.0,11709683.0,4.2,No,Permanent,No
+EMP00322,25.0,HR,8.0,9904907.0,3.5,No,Permanent,Yes
+EMP00323,46.0,HR,4.0,12795869.0,3.2,No,Permanent,No
+EMP00324,33.0,Operations,9.0,6421214.0,1.4,Yes,Permanent,No
+EMP00325,33.0,HR,13.0,5950660.0,4.5,Yes,Permanent,No
+EMP00326,43.0,Marketing,0.0,13471350.0,3.3,Yes,Permanent,Yes
+EMP00327,36.0,Marketing,7.0,6158976.0,4.0,Yes,Permanent,Yes
+EMP00328,40.0,Sales,2.0,8598494.0,1.9,No,Permanent,No
+EMP00329,41.0,HR,0.0,13980127.0,4.3,Yes,Contract,No
+EMP00330,39.0,Marketing,0.0,8643300.0,3.7,No,Permanent,No
+EMP00331,44.0,Finance,8.0,9676767.0,1.7,No,Contract,No
+EMP00332,45.0,Customer Support,5.0,12518088.0,4.0,No,Permanent,No
+EMP00333,49.0,HR,9.0,8706223.0,3.6,No,Contract,No
+EMP00334,25.0,Customer Support,6.0,8819528.0,1.1,No,Contract,No
+EMP00335,33.0,Marketing,12.0,14353110.0,1.9,No,Contract,No
+EMP00336,34.0,Operations,0.0,8961768.0,2.8,No,Contract,No
+EMP00337,20.0,HR,2.0,7692352.0,2.3,No,Contract,Yes
+EMP00338,33.0,Marketing,10.0,6421822.0,3.3,No,Permanent,No
+EMP00339,33.0,IT,8.0,7224732.0,3.8,No,Permanent,No
+EMP00340,22.0,Sales,3.0,12720841.0,4.0,Yes,Contract,No
+EMP00341,36.0,Customer Support,9.0,7651535.0,2.2,No,Permanent,No
+EMP00342,37.0,Finance,14.0,10438015.0,1.2,Yes,Permanent,Yes
+EMP00343,29.0,Operations,11.0,11284764.0,2.5,No,Permanent,No
+EMP00344,36.0,Operations,1.0,7915785.0,1.3,Yes,Contract,Yes
+EMP00345,27.0,HR,2.0,6577027.0,5.0,No,Contract,No
+EMP00346,51.0,IT,6.0,6540107.0,3.9,Yes,Contract,No
+EMP00347,47.0,Sales,6.0,11808925.0,2.7,No,Contract,No
+EMP00348,41.0,Sales,5.0,9378885.0,2.9,Yes,Permanent,No
+EMP00349,29.0,Sales,4.0,7899699.0,4.4,No,Permanent,No
+EMP00350,37.0,Marketing,8.0,6747317.0,4.7,No,Contract,No
+EMP00351,24.0,Marketing,7.0,11014302.0,3.8,No,Contract,No
+EMP00352,41.0,Sales,2.0,7501620.0,1.6,No,Permanent,No
+EMP00353,20.0,Customer Support,0.0,3000000.0,4.6,Yes,Permanent,No
+EMP00354,41.0,Customer Support,11.0,10673151.0,1.1,No,Permanent,No
+EMP00355,41.0,Operations,0.0,7005908.0,2.0,Yes,Permanent,Yes
+EMP00356,20.0,IT,8.0,5765105.0,4.1,No,Permanent,No
+EMP00357,21.0,Marketing,1.0,10187366.0,1.1,Yes,Permanent,Yes
+EMP00358,23.0,Sales,3.0,8426792.0,3.3,No,Permanent,No
+EMP00359,46.0,Finance,7.0,11027712.0,3.8,No,Contract,No
+EMP00360,32.0,Customer Support,2.0,7219178.0,3.5,Yes,Contract,No
+EMP00361,23.0,Customer Support,6.0,9701083.0,2.0,Yes,Contract,No
+EMP00362,40.0,Operations,7.0,10398548.0,2.6,No,Contract,No
+EMP00363,41.0,IT,3.0,10205563.0,2.5,Yes,Permanent,Yes
+EMP00364,32.0,Marketing,7.0,15332191.0,1.8,Yes,Contract,Yes
+EMP00365,31.0,Marketing,5.0,5450684.0,1.7,No,Contract,No
+EMP00366,25.0,Sales,13.0,9274777.0,4.6,No,Contract,No
+EMP00367,20.0,Finance,3.0,11770258.0,3.3,Yes,Contract,No
+EMP00368,45.0,HR,3.0,13050847.0,2.3,Yes,Contract,No
+EMP00369,23.0,HR,8.0,9130568.0,2.5,No,Permanent,No
+EMP00370,35.0,Finance,6.0,7359764.0,4.9,No,Contract,No
+EMP00371,43.0,HR,3.0,5577195.0,1.9,No,Contract,Yes
+EMP00372,29.0,IT,6.0,8959409.0,2.3,Yes,Contract,Yes
+EMP00373,30.0,IT,8.0,11438928.0,4.7,No,Contract,No
+EMP00374,34.0,Sales,7.0,10803571.0,3.9,Yes,Contract,Yes
+EMP00375,34.0,Marketing,6.0,12200118.0,3.8,No,Contract,No
+EMP00376,26.0,Sales,9.0,4834987.0,1.8,Yes,Permanent,No
+EMP00377,44.0,Sales,12.0,5807977.0,3.7,Yes,Permanent,No
+EMP00378,39.0,Customer Support,4.0,7077353.0,3.9,Yes,Contract,Yes
+EMP00379,32.0,Customer Support,5.0,8872766.0,3.0,Yes,Permanent,Yes
+EMP00380,40.0,Finance,0.0,6996748.0,1.3,No,Permanent,No
+EMP00381,29.0,Customer Support,13.0,5089429.0,2.7,No,Permanent,No
+EMP00382,22.0,HR,9.0,7834310.0,3.2,No,Permanent,No
+EMP00383,41.0,Customer Support,12.0,11476329.0,4.0,No,Contract,No
+EMP00384,49.0,Finance,4.0,7126960.0,1.7,No,Permanent,No
+EMP00385,25.0,IT,0.0,12710822.0,2.9,Yes,Contract,Yes
+EMP00386,34.0,Marketing,8.0,7117604.0,1.0,No,Contract,No
+EMP00387,28.0,Operations,6.0,10625631.0,2.6,Yes,Permanent,No
+EMP00388,30.0,Marketing,0.0,5866795.0,1.5,No,Contract,No
+EMP00389,32.0,Operations,7.0,3877255.0,2.9,No,Contract,No
+EMP00390,33.0,Finance,2.0,6070619.0,4.6,No,Permanent,No
+EMP00391,37.0,IT,7.0,8996382.0,1.9,No,Permanent,No
+EMP00392,38.0,Marketing,6.0,12566230.0,3.9,No,Permanent,No
+EMP00393,32.0,Customer Support,3.0,6775188.0,3.1,No,Permanent,No
+EMP00394,23.0,Finance,7.0,9413752.0,4.8,No,Contract,No
+EMP00395,38.0,Operations,7.0,9269881.0,3.7,Yes,Permanent,No
+EMP00396,32.0,Finance,5.0,4559161.0,2.4,Yes,Contract,Yes
+EMP00397,40.0,HR,3.0,4373523.0,2.3,No,Contract,No
+EMP00398,20.0,Customer Support,4.0,7450459.0,1.4,Yes,Contract,No
+EMP00399,38.0,IT,4.0,11424376.0,2.2,Yes,Contract,No
+EMP00400,41.0,Finance,0.0,6337118.0,2.1,Yes,Permanent,Yes
+EMP00401,43.0,IT,5.0,12543506.0,3.9,Yes,Contract,No
+EMP00402,26.0,HR,10.0,9962225.0,2.8,Yes,Permanent,Yes
+EMP00403,32.0,Finance,0.0,7398831.0,2.4,Yes,Contract,Yes
+EMP00404,28.0,Marketing,6.0,13486920.0,4.8,Yes,Permanent,No
+EMP00405,34.0,Finance,8.0,6847988.0,3.1,No,Contract,No
+EMP00406,29.0,Finance,6.0,11181807.0,4.9,Yes,Permanent,Yes
+EMP00407,29.0,HR,2.0,9534781.0,1.2,Yes,Permanent,No
+EMP00408,34.0,Customer Support,8.0,9735963.0,3.8,No,Permanent,No
+EMP00409,34.0,Operations,5.0,11628753.0,3.2,Yes,Contract,No
+EMP00410,36.0,Customer Support,6.0,6214755.0,4.8,Yes,Contract,No
+EMP00411,35.0,Customer Support,6.0,6916833.0,3.0,Yes,Permanent,No
+EMP00412,30.0,Sales,2.0,11178812.0,2.6,Yes,Contract,No
+EMP00413,41.0,IT,1.0,4861148.0,2.0,No,Permanent,No
+EMP00414,22.0,Operations,3.0,8920650.0,1.3,Yes,Permanent,No
+EMP00415,32.0,Marketing,5.0,18195075.0,3.9,No,Contract,Yes
+EMP00416,30.0,Marketing,5.0,11218512.0,4.3,No,Permanent,No
+EMP00417,31.0,IT,2.0,6587641.0,1.1,No,Permanent,Yes
+EMP00418,30.0,HR,5.0,7508225.0,2.5,Yes,Permanent,No
+EMP00419,38.0,IT,4.0,10438559.0,1.4,No,Contract,No
+EMP00420,29.0,Marketing,5.0,13397520.0,4.3,Yes,Permanent,No
+EMP00421,40.0,IT,3.0,10277489.0,1.9,Yes,Permanent,No
+EMP00422,43.0,Operations,2.0,6189777.0,3.9,Yes,Contract,No
+EMP00423,20.0,HR,9.0,8116053.0,2.6,No,Contract,No
+EMP00424,36.0,Customer Support,4.0,6314183.0,2.9,Yes,Permanent,Yes
+EMP00425,38.0,Sales,7.0,9121766.0,4.9,No,Permanent,No
+EMP00426,42.0,IT,10.0,6921972.0,3.7,No,Permanent,No
+EMP00427,38.0,Finance,0.0,7299165.0,2.8,Yes,Permanent,No
+EMP00428,34.0,Customer Support,5.0,3000000.0,1.4,No,Contract,No
+EMP00429,36.0,Sales,8.0,7094482.0,3.8,Yes,Permanent,Yes
+EMP00430,36.0,Marketing,2.0,6546104.0,4.4,No,Contract,Yes
+EMP00431,49.0,Operations,6.0,12191943.0,3.7,Yes,Contract,No
+EMP00432,39.0,Sales,2.0,5365030.0,3.9,No,Permanent,No
+EMP00433,37.0,IT,8.0,12249020.0,2.1,No,Permanent,Yes
+EMP00434,38.0,Finance,15.0,4655793.0,1.7,No,Permanent,No
+EMP00435,41.0,Finance,1.0,7243060.0,4.2,Yes,Permanent,No
+EMP00436,30.0,HR,8.0,11769637.0,4.0,No,Permanent,No
+EMP00437,20.0,HR,10.0,9091047.0,2.1,No,Permanent,No
+EMP00438,24.0,Sales,0.0,8015520.0,3.4,No,Contract,No
+EMP00439,25.0,IT,15.0,10811311.0,3.7,Yes,Permanent,No
+EMP00440,25.0,Customer Support,3.0,14234316.0,2.0,No,Permanent,No
+EMP00441,33.0,Sales,7.0,10153600.0,3.4,Yes,Permanent,Yes
+EMP00442,35.0,Sales,0.0,6490834.0,1.8,Yes,Permanent,Yes
+EMP00443,43.0,Customer Support,9.0,9292313.0,1.4,No,Permanent,No
+EMP00444,46.0,Finance,10.0,7205069.0,4.8,Yes,Permanent,No
+EMP00445,34.0,Customer Support,12.0,6417674.0,4.4,Yes,Permanent,Yes
+EMP00446,31.0,HR,1.0,10369608.0,1.0,Yes,Contract,Yes
+EMP00447,37.0,Finance,0.0,6127254.0,2.0,Yes,Contract,Yes
+EMP00448,47.0,IT,7.0,6875350.0,3.7,No,Permanent,No
+EMP00449,33.0,Finance,4.0,3818241.0,4.5,Yes,Permanent,No
+EMP00450,20.0,HR,4.0,15862598.0,2.8,No,Permanent,No
+EMP00451,30.0,IT,5.0,10005580.0,4.4,No,Permanent,No
+EMP00452,50.0,IT,0.0,11108201.0,4.2,No,Permanent,No
+EMP00453,40.0,IT,7.0,10877101.0,2.2,Yes,Permanent,No
+EMP00454,26.0,Marketing,15.0,9951143.0,2.2,Yes,Permanent,No
+EMP00455,46.0,HR,2.0,6251501.0,3.8,No,Contract,No
+EMP00456,39.0,Finance,5.0,9002932.0,2.1,No,Contract,No
+EMP00457,36.0,HR,5.0,9472634.0,2.2,No,Contract,No
+EMP00458,35.0,Finance,5.0,6833488.0,3.6,No,Contract,No
+EMP00459,30.0,HR,0.0,9223003.0,3.4,Yes,Contract,Yes
+EMP00460,28.0,Marketing,5.0,11564541.0,2.3,Yes,Contract,No
+EMP00461,20.0,Finance,6.0,6197783.0,4.8,Yes,Contract,No
+EMP00462,34.0,Finance,2.0,7854186.0,2.9,Yes,Permanent,No
+EMP00463,33.0,Marketing,8.0,7141974.0,2.7,No,Permanent,No
+EMP00464,33.0,Sales,0.0,11176887.0,3.0,No,Permanent,No
+EMP00465,39.0,HR,5.0,5316391.0,4.5,No,Permanent,No
+EMP00466,28.0,IT,13.0,8069623.0,2.2,Yes,Contract,No
+EMP00467,43.0,IT,12.0,8366474.0,4.0,Yes,Contract,No
+EMP00468,35.0,IT,4.0,5686465.0,2.3,Yes,Permanent,No
+EMP00469,35.0,HR,3.0,10728234.0,4.8,No,Permanent,No
+EMP00470,34.0,Operations,9.0,11208253.0,4.8,Yes,Contract,Yes
+EMP00471,38.0,Customer Support,4.0,8101450.0,2.7,No,Permanent,No
+EMP00472,50.0,Finance,7.0,8782187.0,2.5,No,Contract,No
+EMP00473,35.0,HR,10.0,6490720.0,3.5,Yes,Contract,Yes
+EMP00474,20.0,Marketing,1.0,7659830.0,4.0,Yes,Permanent,No
+EMP00475,49.0,Finance,4.0,9003825.0,4.0,No,Permanent,No
+EMP00476,20.0,IT,7.0,9176491.0,1.2,Yes,Permanent,No
+EMP00477,22.0,Customer Support,7.0,9151919.0,1.7,No,Contract,No
+EMP00478,33.0,Operations,6.0,9020057.0,4.5,Yes,Permanent,No
+EMP00479,26.0,Operations,0.0,3000000.0,4.4,No,Contract,No
+EMP00480,27.0,Marketing,5.0,10803079.0,4.1,Yes,Permanent,No
+EMP00481,27.0,Operations,5.0,4942119.0,3.2,No,Contract,No
+EMP00482,20.0,Finance,5.0,5747414.0,1.9,No,Contract,Yes
+EMP00483,41.0,Marketing,9.0,5841707.0,2.4,No,Permanent,No
+EMP00484,29.0,Marketing,6.0,4161744.0,2.9,No,Contract,No
+EMP00485,33.0,Marketing,11.0,6954463.0,1.2,No,Permanent,Yes
+EMP00486,34.0,Finance,6.0,5076670.0,3.5,Yes,Contract,No
+EMP00487,34.0,Finance,8.0,7130655.0,1.8,No,Contract,Yes
+EMP00488,30.0,Operations,8.0,4572242.0,1.3,Yes,Contract,Yes
+EMP00489,40.0,HR,5.0,5940511.0,1.6,Yes,Permanent,Yes
+EMP00490,35.0,Sales,6.0,8810865.0,2.2,No,Contract,No
+EMP00491,34.0,Marketing,5.0,11553217.0,1.3,No,Permanent,Yes
+EMP00492,33.0,HR,8.0,4240125.0,3.5,No,Permanent,No
+EMP00493,36.0,Customer Support,4.0,10340466.0,4.6,No,Permanent,No
+EMP00494,20.0,Marketing,3.0,8035776.0,4.3,Yes,Permanent,Yes
+EMP00495,41.0,IT,1.0,5274157.0,2.5,Yes,Contract,Yes
+EMP00496,41.0,Customer Support,8.0,8152915.0,3.7,Yes,Contract,No
+EMP00497,26.0,Marketing,13.0,10217374.0,1.3,Yes,Permanent,No
+EMP00498,38.0,HR,9.0,6381982.0,1.5,Yes,Permanent,Yes
+EMP00499,28.0,Marketing,3.0,7931639.0,1.9,No,Contract,Yes
+EMP00500,32.0,HR,5.0,12297957.0,3.3,No,Permanent,No
+EMP00501,41.0,IT,6.0,15166477.0,3.7,Yes,Permanent,No
+EMP00502,41.0,Customer Support,3.0,7606350.0,2.2,No,Contract,No
+EMP00503,20.0,Operations,5.0,9706782.0,2.9,Yes,Permanent,No
+EMP00504,41.0,Finance,5.0,4997930.0,2.7,Yes,Permanent,No
+EMP00505,42.0,Customer Support,11.0,10562421.0,2.4,Yes,Contract,Yes
+EMP00506,29.0,Marketing,10.0,11862729.0,2.1,No,Contract,No
+EMP00507,37.0,Customer Support,6.0,3332734.0,2.4,Yes,Permanent,No
+EMP00508,44.0,Customer Support,3.0,9454428.0,4.0,No,Contract,No
+EMP00509,32.0,HR,11.0,4598178.0,4.6,No,Permanent,Yes
+EMP00510,47.0,Sales,5.0,13254459.0,2.4,Yes,Contract,Yes
+EMP00511,24.0,IT,6.0,6905268.0,2.6,Yes,Contract,Yes
+EMP00512,,Operations,2.0,6198681.0,4.1,No,Contract,No
+EMP00513,36.0,Sales,2.0,10471898.0,1.3,No,Contract,No
+EMP00514,41.0,Operations,6.0,7938058.0,4.7,Yes,Permanent,No
+EMP00515,37.0,IT,8.0,11114523.0,3.9,Yes,Contract,No
+EMP00516,35.0,Sales,3.0,6848500.0,1.1,Yes,Permanent,Yes
+EMP00517,35.0,IT,13.0,3518045.0,3.6,No,Permanent,No
+EMP00518,39.0,Sales,7.0,5254988.0,2.3,Yes,Contract,No
+EMP00519,20.0,Marketing,4.0,5100930.0,2.1,Yes,Contract,Yes
+EMP00520,29.0,Finance,6.0,12796423.0,1.6,Yes,Permanent,Yes
+EMP00521,37.0,Marketing,7.0,6156636.0,3.4,No,Permanent,No
+EMP00522,43.0,IT,6.0,9010422.0,1.6,No,Contract,No
+EMP00523,41.0,HR,6.0,3000000.0,3.5,No,Contract,Yes
+EMP00524,31.0,HR,3.0,15561625.0,4.3,Yes,Contract,Yes
+EMP00525,42.0,Marketing,3.0,9340308.0,4.2,No,Permanent,No
+EMP00526,46.0,Finance,7.0,5098605.0,2.9,No,Contract,No
+EMP00527,46.0,IT,11.0,6162296.0,3.0,No,Permanent,No
+EMP00528,39.0,Customer Support,3.0,11273120.0,2.9,Yes,Contract,Yes
+EMP00529,37.0,Customer Support,13.0,7761358.0,3.8,No,Permanent,No
+EMP00530,26.0,Sales,8.0,14567554.0,4.4,Yes,Permanent,No
+EMP00531,23.0,Sales,10.0,5763769.0,1.2,No,Contract,Yes
+EMP00532,35.0,IT,6.0,7876034.0,1.0,No,Contract,Yes
+EMP00533,35.0,Sales,6.0,7251982.0,4.4,No,Permanent,No
+EMP00534,27.0,Finance,10.0,7422006.0,4.4,No,Contract,No
+EMP00535,38.0,HR,3.0,10217140.0,1.8,Yes,Permanent,Yes
+EMP00536,39.0,Finance,0.0,9437736.0,2.0,Yes,Contract,Yes
+EMP00537,20.0,Finance,7.0,10510510.0,2.9,Yes,Contract,No
+EMP00538,28.0,Sales,8.0,9286337.0,4.4,Yes,Contract,No
+EMP00539,41.0,IT,1.0,5686781.0,4.8,No,Permanent,No
+EMP00540,26.0,Sales,6.0,3000000.0,3.8,No,Contract,No
+EMP00541,29.0,IT,7.0,8685193.0,1.6,No,Permanent,No
+EMP00542,37.0,IT,6.0,8156250.0,4.6,No,Permanent,No
+EMP00543,31.0,HR,15.0,7860473.0,2.5,Yes,Permanent,No
+EMP00544,49.0,Sales,9.0,8392958.0,3.6,No,Contract,Yes
+EMP00545,37.0,HR,8.0,8114398.0,1.1,No,Permanent,No
+EMP00546,43.0,Finance,2.0,8568254.0,2.6,No,Contract,No
+EMP00547,34.0,Customer Support,0.0,9911145.0,2.9,Yes,Permanent,Yes
+EMP00548,33.0,Operations,5.0,13400548.0,1.3,Yes,Permanent,Yes
+EMP00549,36.0,Marketing,0.0,5178027.0,4.1,Yes,Permanent,Yes
+EMP00550,41.0,Marketing,12.0,10019820.0,1.8,Yes,Permanent,Yes
+EMP00551,34.0,HR,5.0,8463494.0,2.2,Yes,Contract,No
+EMP00552,29.0,IT,7.0,9051720.0,1.7,Yes,Permanent,Yes
+EMP00553,39.0,Marketing,11.0,5320422.0,4.4,No,Contract,No
+EMP00554,30.0,Finance,6.0,9773380.0,1.1,Yes,Permanent,No
+EMP00555,23.0,IT,5.0,12376629.0,1.4,Yes,Contract,No
+EMP00556,31.0,Operations,10.0,7770274.0,2.6,Yes,Contract,No
+EMP00557,29.0,Marketing,4.0,11271595.0,4.1,No,Permanent,No
+EMP00558,53.0,Marketing,1.0,7195233.0,1.8,Yes,Contract,No
+EMP00559,43.0,HR,7.0,6365291.0,1.1,Yes,Contract,No
+EMP00560,30.0,Customer Support,9.0,8892716.0,4.8,No,Permanent,No
+EMP00561,40.0,HR,5.0,8004706.0,4.9,Yes,Permanent,No
+EMP00562,24.0,Customer Support,12.0,3523342.0,1.3,Yes,Contract,No
+EMP00563,31.0,Marketing,3.0,8275654.0,2.0,No,Contract,Yes
+EMP00564,44.0,Customer Support,1.0,7716187.0,4.0,Yes,Permanent,No
+EMP00565,42.0,Marketing,3.0,8409313.0,3.3,Yes,Permanent,No
+EMP00566,30.0,Customer Support,7.0,9006712.0,4.4,No,Contract,No
+EMP00567,25.0,IT,10.0,13685386.0,1.7,No,Contract,No
+EMP00568,41.0,Customer Support,11.0,6275856.0,3.1,Yes,Contract,No
+EMP00569,32.0,Marketing,6.0,7922517.0,1.7,No,Permanent,No
+EMP00570,42.0,HR,7.0,5352383.0,1.5,Yes,Permanent,Yes
+EMP00571,28.0,IT,6.0,11862849.0,2.1,Yes,Permanent,Yes
+EMP00572,41.0,Operations,3.0,8225102.0,4.7,Yes,Permanent,No
+EMP00573,22.0,Marketing,5.0,9637778.0,3.5,Yes,Contract,Yes
+EMP00574,24.0,Customer Support,7.0,14625198.0,2.9,Yes,Permanent,Yes
+EMP00575,42.0,Finance,1.0,3666433.0,4.0,Yes,Permanent,No
+EMP00576,36.0,Customer Support,10.0,8145851.0,1.9,Yes,Permanent,No
+EMP00577,25.0,Marketing,3.0,10436937.0,1.3,Yes,Contract,No
+EMP00578,40.0,Operations,3.0,8504201.0,4.7,No,Contract,No
+EMP00579,47.0,HR,2.0,4991936.0,3.8,Yes,Permanent,Yes
+EMP00580,29.0,Marketing,2.0,5760400.0,2.2,No,Contract,No
+EMP00581,40.0,IT,8.0,13303620.0,4.5,No,Contract,No
+EMP00582,29.0,Operations,6.0,6243276.0,2.5,Yes,Permanent,No
+EMP00583,39.0,Finance,8.0,12592589.0,4.6,No,Permanent,No
+EMP00584,44.0,Marketing,6.0,9357303.0,3.9,Yes,Contract,No
+EMP00585,41.0,Marketing,10.0,5623722.0,3.8,Yes,Permanent,No
+EMP00586,33.0,Finance,0.0,8948425.0,1.7,No,Permanent,No
+EMP00587,24.0,HR,1.0,8045079.0,1.6,No,Permanent,Yes
+EMP00588,42.0,IT,5.0,9048529.0,3.1,No,Permanent,No
+EMP00589,38.0,Sales,4.0,7604316.0,4.0,No,Contract,No
+EMP00590,28.0,Operations,2.0,9979806.0,3.8,Yes,Contract,No
+EMP00591,39.0,Sales,8.0,5000239.0,2.6,No,Contract,No
+EMP00592,31.0,IT,8.0,12596003.0,4.1,Yes,Permanent,No
+EMP00593,39.0,Sales,6.0,3000000.0,1.1,Yes,Permanent,No
+EMP00594,29.0,Customer Support,0.0,16620246.0,4.8,No,Permanent,No
+EMP00595,31.0,Operations,6.0,6803993.0,2.9,Yes,Contract,No
+EMP00596,36.0,Operations,15.0,7785322.0,2.4,No,Permanent,Yes
+EMP00597,22.0,Marketing,4.0,9994944.0,4.2,No,Contract,No
+EMP00598,20.0,Operations,15.0,7741980.0,2.8,No,Contract,Yes
+EMP00599,32.0,Operations,6.0,8343789.0,2.2,Yes,Contract,Yes
+EMP00600,33.0,Finance,5.0,9912791.0,4.4,Yes,Permanent,Yes
+EMP00601,26.0,Finance,6.0,10173354.0,2.7,Yes,Permanent,No
+EMP00602,39.0,Operations,2.0,8477380.0,3.9,No,Contract,No
+EMP00603,46.0,Operations,7.0,8351522.0,3.5,No,Contract,No
+EMP00604,49.0,IT,5.0,7033916.0,1.0,No,Contract,Yes
+EMP00605,33.0,HR,1.0,8377194.0,4.5,Yes,Permanent,Yes
+EMP00606,31.0,Marketing,1.0,11205610.0,1.1,No,Permanent,No
+EMP00607,42.0,Finance,4.0,4758969.0,4.1,No,Contract,No
+EMP00608,20.0,Marketing,4.0,5601337.0,2.9,No,Contract,No
+EMP00609,42.0,Sales,11.0,10069788.0,1.0,No,Permanent,No
+EMP00610,31.0,Sales,7.0,9272945.0,1.1,No,Permanent,No
+EMP00611,43.0,Customer Support,6.0,4457160.0,4.2,No,Permanent,No
+EMP00612,40.0,HR,2.0,11151725.0,2.8,Yes,Permanent,No
+EMP00613,26.0,HR,8.0,3763989.0,1.5,Yes,Permanent,Yes
+EMP00614,30.0,Sales,4.0,4293511.0,5.0,Yes,Contract,No
+EMP00615,43.0,Sales,5.0,7610234.0,4.4,Yes,Contract,No
+EMP00616,40.0,IT,7.0,18218013.0,3.1,Yes,Permanent,No
+EMP00617,20.0,Sales,9.0,6996925.0,3.3,No,Contract,No
+EMP00618,32.0,Operations,8.0,7912610.0,3.8,No,Permanent,No
+EMP00619,31.0,Sales,3.0,12582090.0,1.6,Yes,Contract,No
+EMP00620,20.0,Operations,7.0,4957690.0,3.7,No,Contract,No
+EMP00621,42.0,Finance,15.0,8417108.0,4.8,Yes,Permanent,Yes
+EMP00622,34.0,HR,13.0,9435916.0,4.9,No,Contract,No
+EMP00623,43.0,Finance,9.0,7848170.0,3.6,No,Permanent,No
+EMP00624,30.0,Customer Support,5.0,7789256.0,3.4,No,Contract,No
+EMP00625,20.0,IT,8.0,7088337.0,2.2,No,Contract,No
+EMP00626,33.0,IT,2.0,9153958.0,1.2,Yes,Permanent,No
+EMP00627,42.0,Finance,0.0,9211268.0,1.5,Yes,Contract,Yes
+EMP00628,31.0,HR,7.0,5636811.0,2.2,Yes,Contract,No
+EMP00629,30.0,Customer Support,7.0,10081748.0,4.2,No,Contract,No
+EMP00630,35.0,Marketing,6.0,4487919.0,4.1,Yes,Contract,No
+EMP00631,45.0,Finance,8.0,3000000.0,4.3,No,Permanent,No
+EMP00632,34.0,Sales,6.0,10833601.0,4.5,No,Contract,No
+EMP00633,23.0,Customer Support,8.0,12175807.0,3.3,Yes,Permanent,No
+EMP00634,33.0,Sales,4.0,7098073.0,2.6,Yes,Permanent,No
+EMP00635,32.0,HR,2.0,3000000.0,2.2,Yes,Permanent,No
+EMP00636,28.0,Operations,2.0,11466848.0,4.5,Yes,Permanent,Yes
+EMP00637,44.0,IT,12.0,10706847.0,4.5,Yes,Contract,Yes
+EMP00638,46.0,Sales,4.0,9942882.0,4.8,No,Contract,Yes
+EMP00639,40.0,Finance,7.0,9253009.0,1.7,No,Permanent,Yes
+EMP00640,37.0,Operations,1.0,9900532.0,4.6,No,Contract,No
+EMP00641,41.0,Operations,11.0,12417063.0,3.2,No,Contract,No
+EMP00642,38.0,Operations,7.0,12396941.0,4.0,Yes,Permanent,No
+EMP00643,41.0,IT,9.0,10388819.0,3.5,No,Permanent,No
+EMP00644,41.0,Operations,0.0,7812609.0,4.6,No,Contract,No
+EMP00645,26.0,Marketing,4.0,10996105.0,1.1,No,Permanent,No
+EMP00646,28.0,Operations,0.0,8549781.0,4.5,Yes,Permanent,Yes
+EMP00647,29.0,Sales,2.0,13923494.0,4.0,Yes,Permanent,No
+EMP00648,29.0,IT,7.0,9193091.0,3.7,No,Contract,No
+EMP00649,29.0,Operations,10.0,12526382.0,4.8,No,Contract,No
+EMP00650,31.0,Sales,8.0,10730430.0,2.0,Yes,Contract,Yes
+EMP00651,39.0,Operations,6.0,3000000.0,3.5,Yes,Contract,No
+EMP00652,34.0,Finance,5.0,8041935.0,4.4,Yes,Permanent,Yes
+EMP00653,40.0,Customer Support,3.0,11532730.0,4.3,Yes,Permanent,Yes
+EMP00654,36.0,Operations,4.0,6501335.0,4.1,No,Permanent,No
+EMP00655,35.0,Sales,0.0,4689154.0,4.8,No,Contract,No
+EMP00656,24.0,Marketing,2.0,6791548.0,3.0,Yes,Contract,No
+EMP00657,36.0,Sales,6.0,8803566.0,2.4,Yes,Permanent,Yes
+EMP00658,37.0,Finance,10.0,5496427.0,3.0,Yes,Permanent,Yes
+EMP00659,28.0,Finance,8.0,6301676.0,3.7,Yes,Contract,No
+EMP00660,35.0,Marketing,0.0,13684728.0,4.1,Yes,Permanent,No
+EMP00661,35.0,Sales,2.0,6507386.0,1.6,No,Contract,No
+EMP00662,33.0,HR,3.0,8105653.0,4.8,No,Contract,No
+EMP00663,33.0,HR,0.0,10509444.0,3.0,Yes,Contract,Yes
+EMP00664,21.0,Operations,8.0,4564256.0,4.7,No,Permanent,No
+EMP00665,35.0,Finance,7.0,10751210.0,1.3,Yes,Permanent,Yes
+EMP00666,30.0,Operations,5.0,8337602.0,3.9,No,Contract,No
+EMP00667,36.0,Operations,10.0,6445455.0,1.9,No,Contract,Yes
+EMP00668,44.0,IT,7.0,11553765.0,1.9,Yes,Permanent,Yes
+EMP00669,31.0,Sales,0.0,9923331.0,2.6,Yes,Permanent,No
+EMP00670,32.0,HR,6.0,3000000.0,4.9,Yes,Contract,Yes
+EMP00671,25.0,Sales,0.0,13348806.0,3.0,No,Contract,No
+EMP00672,23.0,Marketing,9.0,6847709.0,1.7,No,Contract,No
+EMP00673,35.0,Marketing,4.0,4403764.0,2.0,Yes,Permanent,No
+EMP00674,33.0,Finance,6.0,12013784.0,4.0,No,Contract,No
+EMP00675,31.0,IT,6.0,7785873.0,2.3,Yes,Contract,No
+EMP00676,40.0,Sales,4.0,11422197.0,2.3,Yes,Contract,No
+EMP00677,28.0,Operations,6.0,11427484.0,3.3,No,Permanent,No
+EMP00678,40.0,HR,7.0,7196809.0,2.7,No,Contract,No
+EMP00679,44.0,Marketing,0.0,6967543.0,1.6,Yes,Contract,Yes
+EMP00680,23.0,Customer Support,8.0,4856440.0,2.9,No,Permanent,No
+EMP00681,25.0,Customer Support,4.0,11125729.0,4.6,No,Permanent,No
+EMP00682,47.0,IT,2.0,8332876.0,2.4,No,Contract,No
+EMP00683,32.0,Customer Support,8.0,3156506.0,1.8,No,Contract,No
+EMP00684,26.0,Operations,12.0,10654475.0,1.7,No,Permanent,Yes
+EMP00685,53.0,IT,6.0,7085707.0,2.5,No,Permanent,No
+EMP00686,24.0,HR,12.0,7391763.0,2.8,No,Contract,Yes
+EMP00687,39.0,Finance,3.0,6642223.0,1.1,Yes,Permanent,Yes
+EMP00688,32.0,IT,0.0,11347262.0,2.9,Yes,Permanent,No
+EMP00689,20.0,Operations,11.0,3237102.0,1.1,No,Contract,Yes
+EMP00690,24.0,Sales,3.0,4680753.0,2.8,No,Permanent,Yes
+EMP00691,43.0,Finance,7.0,9395642.0,1.4,No,Contract,No
+EMP00692,42.0,Customer Support,2.0,8832705.0,2.0,No,Permanent,Yes
+EMP00693,31.0,Customer Support,8.0,4704603.0,2.6,No,Contract,No
+EMP00694,28.0,HR,14.0,9997433.0,2.2,Yes,Permanent,Yes
+EMP00695,30.0,Finance,8.0,13531626.0,4.5,Yes,Contract,Yes
+EMP00696,30.0,HR,4.0,3898185.0,1.5,Yes,Permanent,No
+EMP00697,44.0,Operations,13.0,6715077.0,4.4,Yes,Contract,No
+EMP00698,37.0,Customer Support,10.0,10346332.0,1.7,No,Permanent,No
+EMP00699,31.0,Finance,9.0,10876035.0,2.5,Yes,Permanent,Yes
+EMP00700,36.0,HR,0.0,8158365.0,2.2,Yes,Contract,Yes
+EMP00701,46.0,HR,4.0,6711889.0,2.1,Yes,Permanent,Yes
+EMP00702,34.0,IT,0.0,5627699.0,1.9,Yes,Contract,Yes
+EMP00703,33.0,Marketing,2.0,6483484.0,3.9,No,Permanent,No
+EMP00704,42.0,Customer Support,13.0,13746651.0,1.8,Yes,Contract,Yes
+EMP00705,30.0,HR,5.0,13912628.0,3.8,No,Permanent,No
+EMP00706,26.0,Customer Support,2.0,8110796.0,1.1,No,Permanent,No
+EMP00707,26.0,Finance,7.0,9420405.0,4.2,No,Contract,No
+EMP00708,26.0,Sales,10.0,10800023.0,1.3,No,Permanent,No
+EMP00709,39.0,Sales,6.0,9779429.0,3.5,Yes,Permanent,Yes
+EMP00710,20.0,HR,2.0,3631567.0,1.7,Yes,Contract,No
+EMP00711,34.0,Operations,10.0,9390230.0,1.5,Yes,Contract,No
+EMP00712,24.0,Finance,3.0,12985095.0,2.1,Yes,Contract,Yes
+EMP00713,44.0,Sales,7.0,12751569.0,3.6,No,Contract,No
+EMP00714,34.0,Sales,0.0,7192295.0,2.0,No,Contract,No
+EMP00715,34.0,Sales,12.0,4794350.0,1.6,No,Contract,Yes
+EMP00716,36.0,Marketing,6.0,10008348.0,2.7,Yes,Contract,No
+EMP00717,34.0,IT,5.0,3000000.0,3.1,No,Permanent,No
+EMP00718,38.0,HR,4.0,3991369.0,3.9,Yes,Contract,Yes
+EMP00719,47.0,IT,14.0,9009965.0,3.7,Yes,Permanent,No
+EMP00720,29.0,Customer Support,3.0,11144272.0,5.0,No,Contract,No
+EMP00721,33.0,HR,7.0,11832179.0,2.0,Yes,Contract,No
+EMP00722,30.0,Sales,7.0,11172577.0,2.7,Yes,Contract,No
+EMP00723,32.0,Marketing,2.0,12644213.0,2.1,Yes,Permanent,Yes
+EMP00724,47.0,Sales,3.0,6081270.0,3.1,No,Permanent,No
+EMP00725,42.0,IT,2.0,6445222.0,2.2,Yes,Permanent,Yes
+EMP00726,50.0,Finance,0.0,10407232.0,4.4,Yes,Permanent,Yes
+EMP00727,35.0,IT,12.0,16801334.0,4.1,Yes,Contract,Yes
+EMP00728,30.0,Sales,5.0,8484047.0,2.4,Yes,Permanent,Yes
+EMP00729,35.0,Sales,5.0,6372721.0,2.3,No,Permanent,Yes
+EMP00730,27.0,Marketing,1.0,5635990.0,3.6,Yes,Contract,No
+EMP00731,33.0,Operations,11.0,5570139.0,3.6,No,Contract,No
+EMP00732,32.0,Marketing,3.0,12300504.0,4.7,No,Contract,No
+EMP00733,24.0,Finance,9.0,4704065.0,3.7,Yes,Contract,Yes
+EMP00734,36.0,Finance,7.0,5868313.0,2.1,Yes,Permanent,Yes
+EMP00735,30.0,Finance,11.0,9522889.0,4.6,No,Permanent,No
+EMP00736,24.0,HR,2.0,7670750.0,3.4,Yes,Contract,No
+EMP00737,20.0,Marketing,0.0,8877135.0,4.4,Yes,Permanent,No
+EMP00738,21.0,Customer Support,3.0,8099177.0,1.4,Yes,Contract,No
+EMP00739,43.0,Sales,2.0,3371795.0,4.3,Yes,Contract,Yes
+EMP00740,40.0,Operations,11.0,9738531.0,1.8,No,Contract,No
+EMP00741,31.0,IT,5.0,8738993.0,1.2,Yes,Permanent,Yes
+EMP00742,26.0,HR,14.0,4651476.0,1.5,Yes,Permanent,Yes
+EMP00743,20.0,Operations,2.0,11912192.0,2.4,Yes,Permanent,No
+EMP00744,20.0,HR,15.0,11832538.0,1.9,No,Contract,No
+EMP00745,33.0,Marketing,5.0,10321551.0,3.2,No,Permanent,No
+EMP00746,20.0,Marketing,11.0,5625930.0,1.1,No,Permanent,No
+EMP00747,30.0,IT,3.0,4584556.0,2.1,Yes,Permanent,No
+EMP00748,33.0,Finance,4.0,6723648.0,4.2,No,Permanent,No
+EMP00749,30.0,Marketing,7.0,9449323.0,4.0,No,Contract,No
+EMP00750,32.0,IT,8.0,10020557.0,2.5,No,Permanent,No
+EMP00751,35.0,Customer Support,2.0,9585553.0,2.4,Yes,Permanent,No
+EMP00752,30.0,Customer Support,4.0,12753982.0,2.7,No,Contract,No
+EMP00753,25.0,Finance,4.0,6121839.0,2.1,No,Permanent,No
+EMP00754,24.0,Customer Support,7.0,10578452.0,4.1,Yes,Contract,No
+EMP00755,20.0,Operations,9.0,9030151.0,5.0,No,Permanent,No
+EMP00756,34.0,IT,0.0,7545623.0,3.0,Yes,Permanent,Yes
+EMP00757,25.0,Sales,3.0,12126745.0,2.3,No,Contract,No
+EMP00758,39.0,Customer Support,9.0,13635768.0,2.4,Yes,Permanent,Yes
+EMP00759,36.0,IT,4.0,12044215.0,2.5,No,Permanent,No
+EMP00760,35.0,IT,4.0,9104957.0,4.9,Yes,Contract,No
+EMP00761,40.0,IT,1.0,11913462.0,3.9,Yes,Permanent,No
+EMP00762,44.0,HR,5.0,8434958.0,3.3,No,Permanent,No
+EMP00763,28.0,Marketing,10.0,12361266.0,2.3,No,Permanent,No
+EMP00764,31.0,Marketing,6.0,8935821.0,1.7,Yes,Contract,No
+EMP00765,31.0,Sales,2.0,5817792.0,1.0,No,Contract,No
+EMP00766,20.0,Finance,9.0,4338011.0,2.4,Yes,Contract,Yes
+EMP00767,34.0,HR,2.0,9355016.0,2.8,Yes,Permanent,No
+EMP00768,35.0,Marketing,4.0,7120227.0,4.2,Yes,Permanent,No
+EMP00769,20.0,Finance,5.0,5048873.0,3.4,Yes,Contract,No
+EMP00770,24.0,IT,9.0,10473816.0,2.3,Yes,Permanent,No
+EMP00771,41.0,Operations,9.0,7059658.0,1.0,Yes,Permanent,No
+EMP00772,20.0,Finance,12.0,12890717.0,3.6,Yes,Permanent,Yes
+EMP00773,28.0,Marketing,3.0,6694125.0,2.2,Yes,Permanent,No
+EMP00774,34.0,Customer Support,4.0,9034083.0,1.3,Yes,Permanent,Yes
+EMP00775,22.0,Sales,1.0,5043704.0,4.1,No,Contract,No
+EMP00776,44.0,IT,6.0,6237975.0,4.0,Yes,Contract,Yes
+EMP00777,40.0,Finance,5.0,7357751.0,1.6,Yes,Permanent,Yes
+EMP00778,30.0,Operations,0.0,10254885.0,2.1,Yes,Permanent,Yes
+EMP00779,35.0,Customer Support,2.0,3425668.0,3.3,No,Contract,No
+EMP00780,39.0,IT,2.0,5868538.0,5.0,No,Contract,No
+EMP00781,27.0,HR,1.0,7166909.0,4.2,No,Contract,No
+EMP00782,36.0,Operations,3.0,10551328.0,3.0,No,Permanent,No
+EMP00783,29.0,Sales,6.0,5271030.0,3.2,No,Permanent,No
+EMP00784,20.0,HR,5.0,10007630.0,2.5,No,Contract,No
+EMP00785,34.0,HR,8.0,6556190.0,2.3,Yes,Permanent,Yes
+EMP00786,36.0,Marketing,4.0,7321630.0,1.1,Yes,Contract,No
+EMP00787,20.0,Sales,8.0,6250772.0,1.9,Yes,Permanent,No
+EMP00788,30.0,Sales,10.0,8348888.0,3.5,Yes,Permanent,No
+EMP00789,37.0,IT,4.0,5722098.0,3.7,Yes,Permanent,No
+EMP00790,45.0,Operations,5.0,9223484.0,2.3,Yes,Permanent,No
+EMP00791,28.0,Customer Support,7.0,11405896.0,4.9,Yes,Permanent,No
+EMP00792,28.0,Operations,7.0,9232053.0,2.6,Yes,Contract,No
+EMP00793,35.0,IT,5.0,5553283.0,3.1,No,Contract,No
+EMP00794,39.0,Finance,3.0,12086691.0,4.8,No,Permanent,No
+EMP00795,34.0,IT,5.0,8036018.0,5.0,No,Permanent,Yes
+EMP00796,21.0,Operations,2.0,9846357.0,3.3,No,Permanent,No
+EMP00797,39.0,Operations,2.0,7289401.0,1.1,No,Contract,No
+EMP00798,36.0,Finance,3.0,4449061.0,4.7,Yes,Permanent,No
+EMP00799,37.0,IT,4.0,13963972.0,3.3,Yes,Contract,No
+EMP00800,29.0,Sales,7.0,9709839.0,1.6,No,Permanent,No
+EMP00801,30.0,HR,14.0,12315182.0,1.3,No,Permanent,No
+EMP00802,42.0,Marketing,2.0,13043395.0,1.7,No,Contract,No
+EMP00803,47.0,Finance,8.0,9867761.0,3.5,Yes,Permanent,No
+EMP00804,27.0,Finance,9.0,9747721.0,2.5,Yes,Permanent,No
+EMP00805,20.0,Sales,10.0,4226624.0,1.0,No,Permanent,No
+EMP00806,33.0,Customer Support,4.0,3395784.0,1.4,Yes,Permanent,Yes
+EMP00807,39.0,Finance,1.0,9540423.0,4.6,No,Contract,No
+EMP00808,30.0,Finance,3.0,13894250.0,1.2,Yes,Permanent,Yes
+EMP00809,29.0,Customer Support,12.0,8097843.0,4.3,Yes,Contract,No
+EMP00810,42.0,Marketing,0.0,5329113.0,4.4,No,Permanent,No
+EMP00811,28.0,Customer Support,6.0,15227963.0,2.2,Yes,Contract,Yes
+EMP00812,40.0,Finance,4.0,12668675.0,4.0,No,Contract,No
+EMP00813,20.0,HR,10.0,6948511.0,2.8,Yes,Permanent,Yes
+EMP00814,34.0,Marketing,9.0,7916880.0,4.7,Yes,Contract,Yes
+EMP00815,47.0,IT,7.0,8042585.0,2.2,Yes,Contract,No
+EMP00816,37.0,Marketing,2.0,9215213.0,2.6,No,Permanent,No
+EMP00817,40.0,IT,6.0,6634694.0,2.2,No,Permanent,No
+EMP00818,38.0,IT,3.0,8567572.0,3.4,No,Permanent,No
+EMP00819,29.0,Finance,4.0,15526030.0,1.2,No,Permanent,No
+EMP00820,43.0,Finance,3.0,9679052.0,2.0,Yes,Contract,Yes
+EMP00821,42.0,Finance,4.0,14736129.0,3.9,No,Permanent,No
+EMP00822,41.0,Sales,2.0,8304417.0,2.2,No,Contract,Yes
+EMP00823,32.0,Sales,8.0,5653038.0,2.6,No,Contract,No
+EMP00824,44.0,HR,9.0,6144887.0,3.0,No,Contract,No
+EMP00825,39.0,Sales,4.0,7395286.0,1.7,No,Permanent,No
+EMP00826,35.0,Sales,6.0,4730158.0,1.5,No,Contract,Yes
+EMP00827,46.0,Customer Support,13.0,9828383.0,1.9,No,Permanent,No
+EMP00828,37.0,Sales,5.0,5550791.0,1.8,No,Contract,No
+EMP00829,32.0,IT,7.0,7983682.0,2.3,Yes,Permanent,Yes
+EMP00830,33.0,Customer Support,0.0,5444728.0,4.9,No,Permanent,No
+EMP00831,36.0,HR,7.0,4645330.0,3.1,No,Permanent,No
+EMP00832,25.0,IT,4.0,8643595.0,3.9,No,Contract,Yes
+EMP00833,38.0,Marketing,0.0,3360443.0,2.6,No,Permanent,Yes
+EMP00834,42.0,HR,13.0,7793046.0,4.0,No,Permanent,No
+EMP00835,50.0,Sales,2.0,8910563.0,1.2,Yes,Permanent,Yes
+EMP00836,20.0,Marketing,2.0,3000000.0,4.1,No,Contract,No
+EMP00837,29.0,HR,9.0,10136418.0,4.2,Yes,Contract,No
+EMP00838,31.0,Operations,11.0,9334104.0,1.0,No,Permanent,No
+EMP00839,30.0,Operations,5.0,5675188.0,1.9,No,Contract,No
+EMP00840,37.0,Customer Support,0.0,10148741.0,1.7,Yes,Contract,Yes
+EMP00841,39.0,Sales,6.0,7490509.0,4.2,Yes,Permanent,No
+EMP00842,30.0,Sales,4.0,8109781.0,2.4,Yes,Permanent,Yes
+EMP00843,34.0,Customer Support,10.0,9373979.0,1.8,Yes,Contract,Yes
+EMP00844,25.0,IT,5.0,9994177.0,4.7,Yes,Contract,No
+EMP00845,37.0,Finance,9.0,13635490.0,4.1,No,Contract,No
+EMP00846,38.0,Operations,7.0,7107642.0,2.1,Yes,Contract,No
+EMP00847,30.0,Finance,15.0,12359693.0,3.6,No,Permanent,No
+EMP00848,37.0,Marketing,4.0,7794430.0,1.1,No,Contract,No
+EMP00849,26.0,Marketing,5.0,4459046.0,1.1,No,Permanent,No
+EMP00850,21.0,Operations,5.0,7096797.0,3.6,Yes,Permanent,No
+EMP00851,38.0,Operations,1.0,9859191.0,4.2,Yes,Permanent,No
+EMP00852,28.0,Finance,3.0,4921312.0,4.3,Yes,Permanent,No
+EMP00853,27.0,Marketing,2.0,7003373.0,1.8,No,Contract,No
+EMP00854,20.0,Marketing,4.0,10487319.0,3.9,No,Permanent,No
+EMP00855,26.0,Sales,8.0,3000000.0,1.2,Yes,Contract,No
+EMP00856,39.0,Marketing,5.0,5179409.0,1.3,No,Permanent,Yes
+EMP00857,33.0,Operations,9.0,14744725.0,3.4,No,Contract,Yes
+EMP00858,26.0,Operations,0.0,7733229.0,4.0,No,Contract,No
+EMP00859,41.0,HR,6.0,10259812.0,3.8,No,Permanent,No
+EMP00860,36.0,Marketing,4.0,10962120.0,3.1,Yes,Contract,Yes
+EMP00861,30.0,IT,4.0,6743395.0,2.4,No,Permanent,No
+EMP00862,28.0,HR,1.0,9073111.0,4.5,No,Permanent,No
+EMP00863,48.0,Finance,0.0,4761727.0,3.7,Yes,Contract,No
+EMP00864,39.0,Marketing,10.0,12561799.0,2.3,Yes,Permanent,Yes
+EMP00865,38.0,IT,4.0,5026110.0,4.3,No,Contract,No
+EMP00866,28.0,Sales,2.0,8846399.0,4.9,No,Contract,No
+EMP00867,29.0,Customer Support,10.0,7552468.0,4.6,Yes,Contract,No
+EMP00868,36.0,Customer Support,15.0,5941979.0,2.2,No,Permanent,Yes
+EMP00869,28.0,IT,5.0,10712647.0,4.4,No,Contract,No
+EMP00870,36.0,Marketing,1.0,9486443.0,3.5,Yes,Contract,No
+EMP00871,35.0,IT,12.0,6044303.0,3.5,Yes,Contract,No
+EMP00872,34.0,Customer Support,9.0,12211012.0,4.6,Yes,Contract,No
+EMP00873,22.0,HR,7.0,4282342.0,2.4,No,Contract,Yes
+EMP00874,26.0,Sales,12.0,11279006.0,4.2,Yes,Contract,Yes
+EMP00875,30.0,Marketing,2.0,12466173.0,4.6,No,Contract,Yes
+EMP00876,30.0,Sales,0.0,7367310.0,2.4,Yes,Permanent,Yes
+EMP00877,33.0,Operations,5.0,7666061.0,4.2,No,Contract,No
+EMP00878,35.0,Marketing,9.0,12534647.0,2.1,Yes,Contract,Yes
+EMP00879,33.0,IT,8.0,6865544.0,4.8,No,Contract,No
+EMP00880,32.0,Customer Support,3.0,10964373.0,4.7,Yes,Permanent,No
+EMP00881,44.0,Sales,12.0,8683430.0,5.0,No,Contract,No
+EMP00882,45.0,Marketing,7.0,11504815.0,1.2,No,Permanent,No
+EMP00883,34.0,IT,4.0,8050242.0,2.5,Yes,Contract,No
+EMP00884,20.0,Marketing,5.0,9241622.0,1.2,No,Permanent,Yes
+EMP00885,39.0,Marketing,3.0,3000000.0,1.5,Yes,Permanent,Yes
+EMP00886,37.0,Finance,4.0,9376476.0,3.0,No,Contract,No
+EMP00887,24.0,IT,8.0,6651202.0,2.1,Yes,Permanent,Yes
+EMP00888,38.0,IT,5.0,6394302.0,2.9,Yes,Contract,No
+EMP00889,34.0,Marketing,7.0,7035790.0,3.4,No,Permanent,No
+EMP00890,43.0,Marketing,5.0,4455310.0,2.9,No,Permanent,No
+EMP00891,28.0,Sales,1.0,8969969.0,2.3,Yes,Contract,Yes
+EMP00892,21.0,HR,5.0,12555975.0,1.2,No,Permanent,Yes
+EMP00893,35.0,Operations,6.0,10118456.0,3.4,Yes,Permanent,No
+EMP00894,20.0,Sales,8.0,10745078.0,2.3,No,Contract,No
+EMP00895,44.0,Customer Support,5.0,12760496.0,1.7,Yes,Permanent,Yes
+EMP00896,35.0,HR,6.0,8743764.0,3.6,No,Permanent,No
+EMP00897,37.0,Operations,11.0,3635170.0,1.2,Yes,Permanent,No
+EMP00898,24.0,Marketing,6.0,9797985.0,4.6,No,Contract,No
+EMP00899,34.0,Operations,3.0,8265257.0,3.8,No,Contract,No
+EMP00900,42.0,Operations,8.0,8547501.0,2.5,Yes,Permanent,Yes
+EMP00901,25.0,IT,3.0,12972265.0,3.2,No,Permanent,No
+EMP00902,28.0,Marketing,3.0,13111727.0,1.3,No,Contract,No
+EMP00903,26.0,Operations,7.0,3097264.0,4.9,Yes,Contract,Yes
+EMP00904,38.0,HR,7.0,10697309.0,2.5,Yes,Permanent,No
+EMP00905,29.0,Marketing,3.0,9176060.0,3.3,Yes,Permanent,No
+EMP00906,35.0,Finance,2.0,12861738.0,2.3,Yes,Contract,Yes
+EMP00907,34.0,Customer Support,7.0,3000000.0,4.9,Yes,Permanent,No
+EMP00908,45.0,HR,0.0,7918327.0,2.5,No,Contract,Yes
+EMP00909,47.0,Finance,9.0,4030144.0,4.6,No,Permanent,No
+EMP00910,28.0,IT,4.0,4339449.0,1.6,Yes,Contract,Yes
+EMP00911,27.0,HR,4.0,10375900.0,3.9,Yes,Contract,No
+EMP00912,22.0,Sales,4.0,5931885.0,3.6,Yes,Contract,Yes
+EMP00913,35.0,Operations,7.0,6768438.0,1.7,Yes,Permanent,No
+EMP00914,25.0,HR,2.0,12805447.0,2.8,Yes,Permanent,No
+EMP00915,40.0,Sales,8.0,9402578.0,2.0,No,Permanent,No
+EMP00916,29.0,Customer Support,1.0,6833672.0,3.6,No,Contract,No
+EMP00917,22.0,IT,1.0,13984405.0,1.0,Yes,Contract,Yes
+EMP00918,27.0,Sales,0.0,9812346.0,4.7,Yes,Permanent,No
+EMP00919,40.0,Operations,8.0,8565226.0,2.3,Yes,Contract,Yes
+EMP00920,42.0,Finance,1.0,7940263.0,5.0,Yes,Permanent,No
+EMP00921,23.0,Operations,0.0,8002273.0,1.2,No,Contract,Yes
+EMP00922,27.0,Operations,12.0,7861794.0,3.0,Yes,Contract,No
+EMP00923,38.0,HR,6.0,8108827.0,2.5,No,Permanent,No
+EMP00924,29.0,IT,8.0,6981282.0,4.7,No,Contract,No
+EMP00925,24.0,Customer Support,8.0,9157046.0,2.0,No,Contract,No
+EMP00926,24.0,Marketing,6.0,9299778.0,2.4,Yes,Permanent,Yes
+EMP00927,42.0,IT,6.0,8528029.0,1.7,Yes,Permanent,No
+EMP00928,43.0,Operations,7.0,4495231.0,4.8,Yes,Permanent,No
+EMP00929,30.0,IT,4.0,6967814.0,3.1,No,Permanent,No
+EMP00930,56.0,Operations,2.0,6291701.0,3.3,No,Permanent,No
+EMP00931,50.0,IT,8.0,4837095.0,3.2,No,Permanent,No
+EMP00932,43.0,IT,3.0,5890379.0,2.8,No,Contract,No
+EMP00933,35.0,Marketing,0.0,8050920.0,3.2,Yes,Permanent,No
+EMP00934,32.0,Finance,0.0,9786376.0,4.1,No,Permanent,Yes
+EMP00935,42.0,IT,6.0,8026099.0,3.6,Yes,Contract,No
+EMP00936,20.0,Customer Support,7.0,5168366.0,3.5,Yes,Permanent,No
+EMP00937,25.0,IT,0.0,6830649.0,4.5,Yes,Permanent,No
+EMP00938,24.0,HR,8.0,7345466.0,2.8,Yes,Contract,No
+EMP00939,20.0,Finance,17.0,14976012.0,3.6,No,Permanent,No
+EMP00940,33.0,Marketing,8.0,8080350.0,4.9,No,Contract,No
+EMP00941,37.0,Customer Support,7.0,11687435.0,2.6,Yes,Contract,No
+EMP00942,36.0,Finance,5.0,9006976.0,1.3,Yes,Contract,No
+EMP00943,44.0,IT,9.0,9088811.0,1.1,Yes,Contract,Yes
+EMP00944,40.0,Operations,2.0,7444888.0,3.1,No,Permanent,No
+EMP00945,48.0,Customer Support,1.0,4213563.0,1.4,Yes,Permanent,Yes
+EMP00946,31.0,Operations,8.0,8316888.0,4.0,Yes,Permanent,No
+EMP00947,36.0,Sales,3.0,9684920.0,5.0,Yes,Permanent,No
+EMP00948,43.0,Marketing,7.0,8626901.0,3.6,Yes,Permanent,No
+EMP00949,30.0,Finance,8.0,3000000.0,5.0,Yes,Contract,No
+EMP00950,20.0,Marketing,5.0,13530947.0,1.8,Yes,Contract,No
+EMP00951,40.0,Finance,5.0,5179330.0,4.1,No,Permanent,No
+EMP00952,33.0,Marketing,4.0,7836364.0,4.5,Yes,Permanent,Yes
+EMP00953,31.0,Finance,5.0,8294943.0,2.2,Yes,Permanent,No
+EMP00954,34.0,Sales,10.0,11027088.0,3.6,No,Permanent,No
+EMP00955,37.0,Finance,10.0,12422039.0,2.9,No,Contract,Yes
+EMP00956,23.0,Customer Support,0.0,5534372.0,4.1,Yes,Contract,Yes
+EMP00957,36.0,Operations,11.0,12988279.0,1.7,Yes,Contract,Yes
+EMP00958,48.0,Customer Support,3.0,15627650.0,4.4,Yes,Permanent,No
+EMP00959,21.0,Operations,8.0,11352935.0,2.2,Yes,Permanent,Yes
+EMP00960,44.0,Operations,3.0,7020296.0,2.6,Yes,Permanent,Yes
+EMP00961,24.0,Sales,1.0,10413459.0,4.5,Yes,Contract,Yes
+EMP00962,27.0,Operations,2.0,7809471.0,2.3,Yes,Contract,No
+EMP00963,33.0,Sales,8.0,6390946.0,1.1,Yes,Permanent,Yes
+EMP00964,36.0,Marketing,4.0,10964787.0,2.1,No,Permanent,No
+EMP00965,32.0,HR,12.0,7341125.0,4.7,No,Contract,Yes
+EMP00966,27.0,Finance,13.0,9634606.0,4.8,Yes,Permanent,No
+EMP00967,44.0,IT,3.0,11150621.0,1.6,No,Permanent,No
+EMP00968,32.0,Operations,2.0,5181426.0,2.8,Yes,Permanent,No
+EMP00969,35.0,Sales,1.0,12747831.0,4.3,No,Permanent,No
+EMP00970,40.0,Marketing,11.0,9681859.0,3.4,No,Permanent,No
+EMP00971,41.0,Sales,9.0,9987630.0,2.6,No,Permanent,No
+EMP00972,36.0,Operations,0.0,3855598.0,3.3,Yes,Permanent,Yes
+EMP00973,30.0,Marketing,4.0,7185031.0,1.4,No,Permanent,No
+EMP00974,21.0,Sales,2.0,6395721.0,4.9,No,Permanent,No
+EMP00975,30.0,Finance,4.0,13013813.0,4.4,No,Contract,No
+EMP00976,42.0,Customer Support,9.0,14548385.0,4.5,No,Contract,No
+EMP00977,53.0,HR,15.0,10522000.0,4.2,No,Contract,No
+EMP00978,42.0,Sales,0.0,8557816.0,1.3,Yes,Contract,No
+EMP00979,26.0,Operations,7.0,12240154.0,1.1,Yes,Contract,No
+EMP00980,36.0,Marketing,2.0,11587976.0,3.9,No,Contract,No
+EMP00981,27.0,IT,8.0,8570218.0,2.5,No,Permanent,No
+EMP00982,38.0,HR,8.0,9502871.0,3.5,No,Permanent,Yes
+EMP00983,24.0,Finance,10.0,10838044.0,1.9,Yes,Contract,No
+EMP00984,31.0,Operations,7.0,4225040.0,3.0,Yes,Contract,No
+EMP00985,29.0,Customer Support,8.0,10675813.0,4.1,Yes,Contract,No
+EMP00986,32.0,Customer Support,3.0,9296045.0,3.1,No,Permanent,No
+EMP00987,27.0,Sales,2.0,10507738.0,3.3,No,Permanent,No
+EMP00988,30.0,Marketing,7.0,12476474.0,4.3,Yes,Contract,No
+EMP00989,43.0,Customer Support,6.0,6311699.0,2.7,Yes,Contract,Yes
+EMP00990,37.0,Finance,5.0,13455994.0,1.1,Yes,Permanent,Yes
+EMP00991,33.0,Sales,3.0,9986954.0,2.3,Yes,Contract,Yes
+EMP00992,26.0,Sales,2.0,10047032.0,4.8,No,Contract,No
+EMP00993,40.0,Operations,9.0,8970777.0,2.9,Yes,Contract,No
+EMP00994,37.0,Sales,7.0,4880200.0,1.3,No,Permanent,No
+EMP00995,49.0,HR,5.0,7813934.0,4.2,No,Permanent,Yes
+EMP00996,32.0,HR,9.0,12308070.0,4.3,No,Permanent,No
+EMP00997,41.0,Customer Support,6.0,10176260.0,1.7,Yes,Permanent,No
+EMP00998,36.0,HR,5.0,10727096.0,2.9,Yes,Permanent,Yes
+EMP00999,25.0,Finance,12.0,6555649.0,4.3,Yes,Contract,No
+EMP01000,20.0,Operations,4.0,7264907.0,3.3,Yes,Permanent,No
+EMP01001,39.0,Customer Support,9.0,5641525.0,2.6,No,Permanent,No
+EMP01002,36.0,Sales,2.0,3000000.0,3.3,No,,No
+EMP01003,23.0,Operations,10.0,9182901.0,4.1,Yes,Permanent,No
+EMP01004,41.0,Operations,7.0,9819928.0,3.4,No,Contract,No
+EMP01005,39.0,Operations,9.0,13304075.0,4.1,Yes,Permanent,No
+EMP01006,33.0,IT,0.0,6860751.0,4.9,Yes,Permanent,Yes
+EMP01007,41.0,Marketing,0.0,7005012.0,1.2,Yes,Permanent,No
+EMP01008,26.0,Marketing,7.0,11107376.0,4.2,No,Contract,No
+EMP01009,21.0,Customer Support,6.0,8878614.0,3.2,Yes,Permanent,No
+EMP01010,40.0,Marketing,5.0,5615273.0,3.4,Yes,Contract,No
+EMP01011,36.0,Customer Support,7.0,10371894.0,3.5,Yes,Permanent,No
+EMP01012,30.0,Marketing,9.0,8078744.0,4.4,No,Permanent,No
+EMP01013,33.0,Customer Support,10.0,8305396.0,3.5,No,Permanent,No
+EMP01014,46.0,IT,7.0,5942101.0,2.5,Yes,Contract,No
+EMP01015,28.0,Customer Support,8.0,7755107.0,3.5,No,Contract,No
+EMP01016,39.0,Sales,7.0,12878504.0,3.2,Yes,Contract,No
+EMP01017,45.0,Operations,1.0,6660376.0,1.1,No,Contract,No
+EMP01018,22.0,Finance,4.0,4638915.0,2.3,No,Permanent,Yes
+EMP01019,23.0,HR,6.0,3000000.0,1.6,No,Contract,No
+EMP01020,36.0,Sales,9.0,11680544.0,1.4,No,Permanent,No
+EMP01021,42.0,HR,4.0,5950366.0,1.5,Yes,Contract,No
+EMP01022,30.0,HR,11.0,8872559.0,2.3,Yes,Contract,Yes
+EMP01023,30.0,Operations,8.0,7029388.0,4.3,Yes,Permanent,No
+EMP01024,25.0,Customer Support,3.0,7125351.0,2.4,No,Contract,No
+EMP01025,38.0,Operations,5.0,10360402.0,3.2,Yes,Contract,No
+EMP01026,47.0,Marketing,0.0,8817361.0,4.3,No,Permanent,Yes
+EMP01027,42.0,Operations,12.0,10216338.0,3.5,No,Permanent,No
+EMP01028,48.0,IT,9.0,13219694.0,3.0,Yes,Contract,No
+EMP01029,36.0,HR,3.0,3060043.0,1.6,No,Permanent,No
+EMP01030,29.0,Sales,0.0,9413074.0,3.1,Yes,Permanent,Yes
+EMP01031,36.0,IT,14.0,3000000.0,4.9,Yes,Permanent,No
+EMP01032,27.0,Sales,11.0,7054986.0,4.2,Yes,Contract,No
+EMP01033,26.0,Finance,9.0,13389920.0,2.3,No,Permanent,No
+EMP01034,30.0,Sales,10.0,17171227.0,1.4,Yes,Permanent,No
+EMP01035,27.0,Customer Support,9.0,14481898.0,4.0,Yes,Permanent,No
+EMP01036,34.0,Finance,7.0,5046035.0,3.4,Yes,Contract,No
+EMP01037,27.0,Customer Support,12.0,3000000.0,4.1,No,Permanent,No
+EMP01038,30.0,Operations,6.0,7124362.0,1.8,Yes,Permanent,Yes
+EMP01039,45.0,Finance,9.0,8068798.0,4.9,No,Permanent,No
+EMP01040,21.0,IT,1.0,11489343.0,4.6,Yes,Permanent,No
+EMP01041,44.0,IT,12.0,9267356.0,4.2,Yes,Contract,No
+EMP01042,21.0,Sales,8.0,11738118.0,3.9,Yes,Permanent,Yes
+EMP01043,40.0,HR,3.0,10535052.0,2.5,Yes,Permanent,No
+EMP01044,26.0,Finance,2.0,8233281.0,3.4,No,Contract,No
+EMP01045,34.0,Sales,0.0,10218346.0,1.9,Yes,Contract,Yes
+EMP01046,31.0,Finance,4.0,12726810.0,1.7,No,Contract,No
+EMP01047,40.0,Sales,7.0,8918387.0,3.4,Yes,Contract,No
+EMP01048,40.0,Finance,9.0,7952149.0,2.6,No,Contract,No
+EMP01049,33.0,Sales,13.0,11741558.0,2.1,Yes,Permanent,No
+EMP01050,20.0,Sales,4.0,7271274.0,3.7,No,Permanent,No
+EMP01051,32.0,Operations,7.0,11071347.0,1.8,No,Permanent,Yes
+EMP01052,34.0,Customer Support,7.0,9518313.0,3.4,No,Permanent,No
+EMP01053,39.0,Finance,11.0,7180377.0,2.1,Yes,Permanent,No
+EMP01054,20.0,Marketing,7.0,11839658.0,2.9,No,Contract,No
+EMP01055,46.0,Finance,6.0,13107475.0,4.7,No,Permanent,No
+EMP01056,47.0,Customer Support,4.0,7348474.0,1.3,Yes,Permanent,No
+EMP01057,43.0,Sales,9.0,15944053.0,3.3,No,Permanent,No
+EMP01058,32.0,IT,3.0,3000000.0,3.1,No,Permanent,No
+EMP01059,37.0,Finance,5.0,9779067.0,3.8,Yes,Permanent,No
+EMP01060,30.0,Customer Support,13.0,3675092.0,3.4,Yes,Permanent,No
+EMP01061,48.0,Finance,9.0,6572971.0,1.6,No,Contract,No
+EMP01062,23.0,IT,3.0,10158695.0,4.7,No,Permanent,No
+EMP01063,46.0,Marketing,9.0,9620905.0,3.7,No,Permanent,Yes
+EMP01064,27.0,Marketing,5.0,10894298.0,1.3,No,Contract,No
+EMP01065,49.0,Customer Support,5.0,4702893.0,4.7,Yes,Permanent,Yes
+EMP01066,35.0,Customer Support,0.0,6421826.0,3.0,Yes,Permanent,Yes
+EMP01067,31.0,Finance,3.0,4259549.0,1.3,No,Contract,No
+EMP01068,38.0,Sales,10.0,8833464.0,1.3,No,Permanent,Yes
+EMP01069,47.0,Marketing,2.0,9291492.0,1.0,Yes,Permanent,No
+EMP01070,27.0,Finance,4.0,8567417.0,3.8,Yes,Contract,No
+EMP01071,35.0,HR,4.0,3922780.0,2.5,No,Contract,No
+EMP01072,26.0,Operations,6.0,13965414.0,3.4,Yes,Permanent,Yes
+EMP01073,24.0,Marketing,7.0,9002418.0,4.0,Yes,Contract,No
+EMP01074,26.0,Customer Support,1.0,9243920.0,2.5,Yes,Permanent,Yes
+EMP01075,23.0,Customer Support,5.0,8903872.0,2.9,No,Permanent,Yes
+EMP01076,25.0,HR,1.0,6756457.0,3.3,Yes,Permanent,No
+EMP01077,52.0,IT,6.0,13166382.0,4.7,Yes,Permanent,No
+EMP01078,37.0,Customer Support,2.0,7693216.0,1.0,No,Permanent,No
+EMP01079,48.0,Customer Support,10.0,8656677.0,2.9,No,Contract,No
+EMP01080,31.0,Finance,6.0,8534780.0,2.1,No,Permanent,Yes
+EMP01081,36.0,Operations,9.0,7244396.0,1.5,Yes,Permanent,Yes
+EMP01082,25.0,Finance,0.0,10467617.0,3.5,Yes,Contract,No
+EMP01083,20.0,IT,6.0,12069468.0,1.5,Yes,Contract,No
+EMP01084,40.0,Customer Support,11.0,10975672.0,3.0,Yes,Permanent,No
+EMP01085,31.0,IT,5.0,3000000.0,2.6,No,Permanent,Yes
+EMP01086,27.0,Sales,11.0,8964797.0,4.1,No,Contract,No
+EMP01087,49.0,HR,4.0,3475434.0,1.7,No,Contract,Yes
+EMP01088,33.0,HR,3.0,10566396.0,1.4,Yes,Permanent,No
+EMP01089,40.0,Sales,6.0,4318596.0,1.6,Yes,Permanent,Yes
+EMP01090,52.0,HR,6.0,10916728.0,4.1,No,Permanent,No
+EMP01091,25.0,Marketing,10.0,8180113.0,4.6,No,Permanent,No
+EMP01092,25.0,Marketing,2.0,8441993.0,1.7,No,Contract,No
+EMP01093,44.0,IT,1.0,7777864.0,2.9,No,Contract,No
+EMP01094,33.0,Operations,4.0,8021581.0,3.0,No,Permanent,No
+EMP01095,20.0,Customer Support,7.0,8310191.0,2.1,Yes,Contract,Yes
+EMP01096,39.0,Finance,9.0,7336928.0,4.8,No,Contract,No
+EMP01097,32.0,IT,7.0,8811354.0,3.2,No,Permanent,No
+EMP01098,23.0,Marketing,6.0,8626517.0,2.9,No,Contract,No
+EMP01099,28.0,Sales,10.0,5755465.0,4.7,No,Contract,No
+EMP01100,41.0,IT,0.0,12139085.0,4.1,Yes,Permanent,Yes
+EMP01101,40.0,Finance,6.0,11415397.0,3.7,Yes,Permanent,No
+EMP01102,38.0,Operations,8.0,7903088.0,4.9,Yes,Permanent,Yes
+EMP01103,36.0,Customer Support,8.0,10427153.0,2.2,No,Contract,No
+EMP01104,52.0,IT,5.0,10635551.0,1.3,No,Permanent,Yes
+EMP01105,41.0,Operations,8.0,9596313.0,3.9,Yes,Contract,No
+EMP01106,33.0,Customer Support,10.0,7154946.0,3.6,Yes,Contract,Yes
+EMP01107,22.0,IT,2.0,11916404.0,4.9,No,Contract,No
+EMP01108,27.0,Customer Support,2.0,8927072.0,1.0,No,Permanent,No
+EMP01109,30.0,Marketing,7.0,7972940.0,4.2,No,Permanent,No
+EMP01110,38.0,HR,6.0,6684157.0,2.7,No,Contract,No
+EMP01111,43.0,Sales,10.0,9898480.0,4.4,No,Contract,No
+EMP01112,24.0,Sales,14.0,11755264.0,1.9,Yes,Permanent,Yes
+EMP01113,25.0,HR,9.0,5279444.0,1.6,Yes,Permanent,Yes
+EMP01114,44.0,Finance,6.0,8679386.0,1.0,No,Contract,No
+EMP01115,22.0,Marketing,4.0,3442013.0,3.5,Yes,Contract,Yes
+EMP01116,20.0,Finance,14.0,11804831.0,3.5,Yes,Permanent,Yes
+EMP01117,20.0,Operations,3.0,6551464.0,3.0,No,Permanent,No
+EMP01118,29.0,Customer Support,11.0,7132116.0,4.7,Yes,Contract,No
+EMP01119,34.0,Finance,7.0,7983375.0,2.1,Yes,Contract,Yes
+EMP01120,41.0,IT,1.0,3756624.0,2.7,Yes,Contract,Yes
+EMP01121,37.0,Marketing,9.0,10955199.0,3.0,No,Permanent,No
+EMP01122,38.0,Operations,5.0,8650726.0,2.9,No,Permanent,No
+EMP01123,38.0,HR,10.0,5531235.0,4.5,No,Contract,No
+EMP01124,39.0,Operations,8.0,8998770.0,3.8,No,Permanent,No
+EMP01125,30.0,HR,3.0,5900594.0,1.3,Yes,Permanent,No
+EMP01126,42.0,HR,5.0,3851735.0,3.4,No,Contract,No
+EMP01127,20.0,Sales,9.0,9488788.0,2.1,Yes,Contract,Yes
+EMP01128,30.0,IT,2.0,7650511.0,3.6,Yes,Permanent,No
+EMP01129,27.0,Operations,5.0,7593390.0,3.6,Yes,Permanent,No
+EMP01130,40.0,Finance,14.0,3622661.0,2.9,Yes,Permanent,No
+EMP01131,36.0,Operations,7.0,7075936.0,4.0,No,Permanent,No
+EMP01132,23.0,Sales,10.0,3000000.0,1.5,Yes,Contract,No
+EMP01133,44.0,Customer Support,2.0,9573761.0,4.4,Yes,Contract,No
+EMP01134,34.0,Customer Support,8.0,11168291.0,3.4,No,Contract,No
+EMP01135,33.0,Operations,9.0,11179722.0,2.6,No,Permanent,No
+EMP01136,41.0,Sales,1.0,4400522.0,3.5,No,Contract,No
+EMP01137,35.0,HR,0.0,4886340.0,4.0,Yes,Contract,No
+EMP01138,39.0,Customer Support,9.0,9460025.0,3.3,No,Contract,No
+EMP01139,31.0,Finance,2.0,5807185.0,3.4,No,Contract,No
+EMP01140,23.0,Finance,0.0,7628330.0,1.9,Yes,Contract,Yes
+EMP01141,24.0,HR,7.0,9323327.0,1.9,Yes,Contract,Yes
+EMP01142,43.0,Customer Support,0.0,7141894.0,2.3,Yes,Contract,No
+EMP01143,34.0,Operations,4.0,4416554.0,1.2,Yes,Permanent,No
+EMP01144,31.0,Customer Support,12.0,7608282.0,1.6,No,Contract,No
+EMP01145,33.0,HR,10.0,8173918.0,3.0,No,Contract,No
+EMP01146,31.0,Sales,12.0,9540939.0,2.9,Yes,Contract,No
+EMP01147,35.0,Customer Support,3.0,11643007.0,2.8,No,Contract,No
+EMP01148,33.0,Finance,1.0,13359131.0,3.5,Yes,Contract,No
+EMP01149,21.0,HR,0.0,8881564.0,1.8,Yes,Contract,Yes
+EMP01150,35.0,Finance,0.0,9243043.0,2.9,No,Permanent,Yes
+EMP01151,33.0,Customer Support,7.0,8464061.0,4.6,No,Contract,No
+EMP01152,34.0,Sales,6.0,8490069.0,4.6,No,Permanent,No
+EMP01153,37.0,Marketing,5.0,3000000.0,4.7,No,Contract,No
+EMP01154,36.0,Customer Support,2.0,6354006.0,4.9,No,Contract,Yes
+EMP01155,40.0,HR,11.0,9814032.0,4.8,Yes,Permanent,No
+EMP01156,28.0,Marketing,2.0,5764249.0,2.6,Yes,Permanent,Yes
+EMP01157,34.0,Operations,8.0,8241641.0,1.9,No,Contract,Yes
+EMP01158,31.0,Marketing,5.0,3484856.0,3.7,Yes,Contract,No
+EMP01159,30.0,IT,2.0,3996536.0,2.1,Yes,Contract,Yes
+EMP01160,32.0,Operations,4.0,7882740.0,2.7,No,Contract,No
+EMP01161,33.0,IT,10.0,10383254.0,2.3,Yes,Contract,No
+EMP01162,39.0,IT,8.0,8597494.0,4.3,No,Permanent,No
+EMP01163,32.0,Finance,5.0,10310289.0,2.5,No,Contract,No
+EMP01164,49.0,Finance,2.0,10693696.0,5.0,No,Permanent,Yes
+EMP01165,24.0,HR,8.0,10029161.0,4.6,Yes,Permanent,No
+EMP01166,30.0,Finance,7.0,6497924.0,1.7,No,Permanent,No
+EMP01167,37.0,Operations,10.0,7973867.0,4.8,Yes,Contract,No
+EMP01168,41.0,Finance,6.0,13562751.0,2.2,Yes,Permanent,Yes
+EMP01169,26.0,Marketing,5.0,6017679.0,3.6,Yes,Contract,Yes
+EMP01170,41.0,HR,0.0,6547934.0,2.8,Yes,Contract,No
+EMP01171,28.0,HR,9.0,3000000.0,1.5,Yes,Permanent,No
+EMP01172,36.0,Sales,10.0,7531194.0,4.7,Yes,Permanent,Yes
+EMP01173,33.0,Marketing,5.0,11670919.0,3.5,Yes,Contract,No
+EMP01174,37.0,Finance,0.0,9912774.0,1.3,No,Contract,Yes
+EMP01175,20.0,Operations,8.0,6438507.0,3.8,Yes,Permanent,No
+EMP01176,35.0,Operations,14.0,6231844.0,1.7,No,Contract,Yes
+EMP01177,31.0,IT,7.0,6179770.0,1.7,No,Permanent,No
+EMP01178,39.0,Customer Support,7.0,11902194.0,2.8,Yes,Contract,Yes
+EMP01179,30.0,Sales,1.0,11064548.0,2.8,Yes,Permanent,No
+EMP01180,30.0,Customer Support,8.0,10876729.0,3.0,Yes,Contract,Yes
+EMP01181,21.0,Operations,6.0,8237820.0,2.9,Yes,Permanent,No
+EMP01182,22.0,Sales,4.0,12167036.0,4.5,Yes,Permanent,Yes
+EMP01183,37.0,Sales,10.0,13786705.0,3.1,Yes,Contract,No
+EMP01184,44.0,HR,3.0,11558402.0,3.5,No,Contract,No
+EMP01185,45.0,Operations,4.0,8393345.0,1.1,No,Contract,No
+EMP01186,33.0,Sales,2.0,6000776.0,2.4,Yes,Contract,Yes
+EMP01187,26.0,Customer Support,1.0,8148596.0,1.2,Yes,Contract,No
+EMP01188,23.0,HR,10.0,9615523.0,3.2,No,Permanent,No
+EMP01189,31.0,HR,4.0,14089886.0,4.8,No,Permanent,No
+EMP01190,32.0,Customer Support,6.0,4493156.0,2.9,Yes,Permanent,No
+EMP01191,46.0,Customer Support,2.0,4678723.0,2.4,No,Permanent,Yes
+EMP01192,23.0,Operations,5.0,7388477.0,3.8,No,Contract,No
+EMP01193,33.0,Sales,6.0,7947031.0,3.3,No,Permanent,No
+EMP01194,50.0,Marketing,11.0,3718447.0,1.4,No,Contract,No
+EMP01195,33.0,Customer Support,8.0,10388387.0,2.5,Yes,Contract,Yes
+EMP01196,41.0,Sales,5.0,11086750.0,4.3,No,Permanent,No
+EMP01197,39.0,Operations,8.0,11707495.0,2.5,Yes,Permanent,No
+EMP01198,34.0,Sales,0.0,9950764.0,4.1,No,Permanent,No
+EMP01199,40.0,HR,4.0,10178505.0,3.3,No,Permanent,No
+EMP01200,44.0,Customer Support,5.0,3000000.0,4.7,Yes,Permanent,No
+EMP01201,30.0,Marketing,6.0,10332595.0,3.0,No,Permanent,No
+EMP01202,42.0,Marketing,3.0,10575298.0,2.8,Yes,Permanent,Yes
+EMP01203,36.0,Marketing,2.0,4798133.0,2.0,Yes,Contract,No
+EMP01204,35.0,IT,13.0,5910090.0,3.6,No,Contract,No
+EMP01205,44.0,IT,8.0,3000000.0,4.3,Yes,Permanent,Yes
+EMP01206,25.0,Operations,7.0,8441649.0,1.0,Yes,Permanent,Yes
+EMP01207,27.0,Marketing,4.0,5576776.0,2.5,No,Permanent,No
+EMP01208,34.0,HR,0.0,10342828.0,4.3,Yes,Permanent,No
+EMP01209,30.0,Marketing,3.0,10109762.0,4.0,No,Permanent,No
+EMP01210,24.0,HR,3.0,6519666.0,1.8,No,Contract,No
+EMP01211,38.0,Operations,5.0,7549924.0,2.3,No,Contract,No
+EMP01212,28.0,Marketing,8.0,11626964.0,3.3,Yes,Permanent,Yes
+EMP01213,20.0,Marketing,10.0,8748041.0,3.6,No,Contract,No
+EMP01214,27.0,Finance,11.0,7499202.0,4.4,No,Contract,No
+EMP01215,44.0,Operations,3.0,11888331.0,2.4,Yes,Contract,No
+EMP01216,28.0,Finance,2.0,12053059.0,1.5,Yes,Contract,Yes
+EMP01217,30.0,Finance,5.0,13029920.0,1.6,No,Contract,No
+EMP01218,40.0,Operations,9.0,6329540.0,4.0,No,Permanent,Yes
+EMP01219,39.0,IT,4.0,3336633.0,3.2,No,Permanent,No
+EMP01220,36.0,Marketing,2.0,5216743.0,1.1,Yes,Permanent,No
+EMP01221,42.0,Customer Support,11.0,7264509.0,2.4,No,Contract,No
+EMP01222,21.0,Marketing,4.0,8277414.0,4.8,No,Contract,No
+EMP01223,28.0,Finance,8.0,6832257.0,1.6,No,Permanent,No
+EMP01224,41.0,Customer Support,2.0,10663268.0,3.7,No,Permanent,No
+EMP01225,37.0,IT,2.0,5742161.0,4.5,No,Permanent,No
+EMP01226,41.0,Operations,6.0,6330049.0,2.0,No,Permanent,No
+EMP01227,46.0,Customer Support,5.0,14714793.0,1.5,Yes,Permanent,No
+EMP01228,20.0,Sales,9.0,4114563.0,3.4,No,Contract,Yes
+EMP01229,35.0,Marketing,10.0,10248151.0,3.7,Yes,Contract,No
+EMP01230,28.0,Finance,1.0,5633189.0,4.7,Yes,Permanent,No
+EMP01231,24.0,Finance,9.0,6707665.0,1.3,No,Contract,No
+EMP01232,37.0,IT,6.0,11170668.0,4.8,Yes,Contract,No
+EMP01233,30.0,Operations,12.0,9532991.0,2.4,No,Permanent,No
+EMP01234,31.0,Marketing,7.0,9060784.0,1.1,Yes,Contract,No
+EMP01235,39.0,Finance,10.0,7795637.0,5.0,No,Contract,No
+EMP01236,33.0,Finance,5.0,5589698.0,2.6,Yes,Contract,Yes
+EMP01237,40.0,HR,10.0,4951392.0,3.0,No,Permanent,No
+EMP01238,39.0,Sales,0.0,7180516.0,1.8,No,Contract,No
+EMP01239,30.0,IT,11.0,5805512.0,3.2,Yes,Permanent,No
+EMP01240,29.0,Operations,6.0,7905663.0,3.4,Yes,Contract,No
+EMP01241,21.0,Customer Support,4.0,15733211.0,3.6,No,Permanent,Yes
+EMP01242,34.0,IT,3.0,7341017.0,3.9,No,Contract,No
+EMP01243,34.0,HR,5.0,9279161.0,2.0,No,Permanent,No
+EMP01244,23.0,HR,1.0,13319183.0,3.1,Yes,Contract,No
+EMP01245,20.0,Sales,5.0,5803343.0,3.4,Yes,Permanent,No
+EMP01246,35.0,Sales,7.0,7198841.0,1.5,Yes,Contract,No
+EMP01247,43.0,Marketing,7.0,7764568.0,4.5,Yes,Contract,No
+EMP01248,42.0,HR,4.0,13331972.0,2.6,No,Permanent,No
+EMP01249,33.0,Sales,5.0,8392719.0,3.2,Yes,Contract,No
+EMP01250,36.0,Sales,0.0,5250880.0,1.5,Yes,Permanent,Yes
+EMP01251,50.0,IT,14.0,8019370.0,4.3,Yes,Permanent,No
+EMP01252,38.0,HR,15.0,4125785.0,3.8,No,Permanent,No
+EMP01253,36.0,Finance,12.0,8292208.0,4.7,Yes,Contract,No
+EMP01254,31.0,Sales,7.0,7445548.0,4.6,No,Permanent,No
+EMP01255,28.0,Finance,14.0,4434520.0,1.4,No,Contract,No
+EMP01256,25.0,Marketing,0.0,9751044.0,3.9,Yes,Contract,Yes
+EMP01257,31.0,Operations,12.0,6538708.0,4.1,No,Contract,No
+EMP01258,29.0,Customer Support,5.0,10599757.0,2.8,No,Permanent,No
+EMP01259,33.0,HR,7.0,9379238.0,1.6,Yes,Contract,No
+EMP01260,30.0,Operations,0.0,10392460.0,2.9,No,Contract,No
+EMP01261,33.0,Sales,7.0,5704659.0,4.1,Yes,Permanent,No
+EMP01262,34.0,Customer Support,3.0,9131861.0,2.1,Yes,Permanent,Yes
+EMP01263,29.0,Marketing,7.0,15415691.0,3.0,No,Contract,No
+EMP01264,45.0,HR,10.0,6581963.0,4.9,No,Permanent,No
+EMP01265,43.0,HR,8.0,8026467.0,2.7,Yes,Permanent,No
+EMP01266,39.0,Operations,0.0,8392180.0,4.8,No,Contract,No
+EMP01267,39.0,Finance,0.0,5040530.0,2.1,No,Permanent,Yes
+EMP01268,47.0,HR,8.0,9069528.0,3.7,Yes,Contract,No
+EMP01269,20.0,Operations,3.0,12448399.0,3.4,No,Permanent,No
+EMP01270,38.0,HR,7.0,7986220.0,3.4,Yes,Permanent,No
+EMP01271,23.0,Marketing,6.0,5462724.0,1.0,Yes,Permanent,No
+EMP01272,39.0,Customer Support,12.0,11610305.0,1.9,No,Permanent,No
+EMP01273,44.0,Marketing,6.0,6192064.0,3.2,Yes,Permanent,No
+EMP01274,22.0,Sales,3.0,6726404.0,4.3,Yes,Contract,No
+EMP01275,27.0,Marketing,5.0,6828106.0,2.8,No,Permanent,No
+EMP01276,27.0,IT,4.0,5589268.0,3.5,No,Permanent,No
+EMP01277,21.0,Customer Support,0.0,4816918.0,1.7,No,Permanent,Yes
+EMP01278,43.0,Operations,5.0,10726880.0,1.9,Yes,Contract,No
+EMP01279,28.0,Customer Support,1.0,5619494.0,2.8,Yes,Contract,No
+EMP01280,28.0,IT,8.0,9418992.0,2.9,Yes,Contract,No
+EMP01281,20.0,Finance,13.0,8418765.0,2.0,Yes,Permanent,No
+EMP01282,41.0,Finance,0.0,7384018.0,3.7,Yes,Contract,No
+EMP01283,37.0,IT,3.0,13797897.0,3.7,Yes,Permanent,No
+EMP01284,33.0,Operations,5.0,11639545.0,1.4,No,Permanent,No
+EMP01285,33.0,Marketing,9.0,5797928.0,3.1,Yes,Permanent,No
+EMP01286,23.0,HR,3.0,8304565.0,1.2,Yes,Contract,No
+EMP01287,33.0,Customer Support,5.0,9569520.0,3.5,No,Permanent,No
+EMP01288,39.0,Sales,6.0,7412892.0,1.5,No,Contract,No
+EMP01289,43.0,Sales,4.0,9614203.0,2.8,Yes,Contract,Yes
+EMP01290,33.0,HR,2.0,13006961.0,4.3,No,Contract,No
+EMP01291,30.0,Marketing,9.0,13316501.0,1.3,No,Permanent,Yes
+EMP01292,34.0,Customer Support,5.0,9088419.0,4.9,No,Permanent,No
+EMP01293,37.0,IT,0.0,13727678.0,3.0,Yes,Contract,No
+EMP01294,32.0,IT,11.0,9206907.0,3.0,Yes,Permanent,No
+EMP01295,35.0,Sales,16.0,6592499.0,4.8,Yes,Contract,Yes
+EMP01296,26.0,IT,4.0,13890423.0,1.8,Yes,Contract,No
+EMP01297,40.0,HR,1.0,4990917.0,1.5,Yes,Permanent,Yes
+EMP01298,49.0,Customer Support,13.0,7655162.0,1.5,Yes,Permanent,Yes
+EMP01299,22.0,Sales,4.0,7001451.0,4.4,Yes,Permanent,No
+EMP01300,34.0,IT,3.0,8117128.0,3.9,Yes,Contract,No
+EMP01301,33.0,Customer Support,0.0,11712960.0,1.3,Yes,Permanent,Yes
+EMP01302,41.0,Customer Support,10.0,8991646.0,4.1,No,Permanent,No
+EMP01303,36.0,Finance,0.0,6552437.0,4.2,Yes,Contract,No
+EMP01304,35.0,Finance,2.0,10251781.0,2.9,Yes,Contract,No
+EMP01305,40.0,HR,1.0,7635323.0,1.9,No,Permanent,No
+EMP01306,33.0,HR,4.0,7848330.0,1.8,No,Permanent,Yes
+EMP01307,33.0,IT,0.0,3000000.0,1.3,No,Permanent,No
+EMP01308,25.0,Customer Support,4.0,7287419.0,3.0,No,Permanent,No
+EMP01309,32.0,IT,11.0,14044986.0,1.1,No,Permanent,No
+EMP01310,39.0,IT,5.0,3783587.0,4.9,No,Permanent,No
+EMP01311,38.0,IT,2.0,9943869.0,3.8,No,Permanent,No
+EMP01312,38.0,Customer Support,4.0,9180839.0,4.7,Yes,Contract,Yes
+EMP01313,29.0,Operations,3.0,4482248.0,2.2,Yes,Permanent,No
+EMP01314,36.0,Finance,10.0,10465056.0,4.2,Yes,Contract,No
+EMP01315,48.0,Sales,0.0,4289630.0,1.4,Yes,Permanent,Yes
+EMP01316,37.0,Marketing,4.0,11357451.0,2.3,No,Contract,Yes
+EMP01317,36.0,Finance,10.0,8828011.0,3.7,No,Permanent,No
+EMP01318,44.0,Finance,0.0,5314889.0,1.9,No,Permanent,No
+EMP01319,35.0,Customer Support,9.0,7225874.0,4.7,Yes,Permanent,Yes
+EMP01320,28.0,Operations,3.0,6731648.0,1.9,No,Contract,No
+EMP01321,25.0,Sales,5.0,5840013.0,2.0,No,Permanent,No
+EMP01322,40.0,Finance,3.0,6140632.0,2.0,Yes,Contract,No
+EMP01323,32.0,Customer Support,2.0,9821486.0,3.3,No,Contract,No
+EMP01324,42.0,HR,5.0,11279606.0,2.1,No,Permanent,No
+EMP01325,32.0,Marketing,6.0,5959351.0,3.1,No,Permanent,No
+EMP01326,51.0,IT,0.0,7154035.0,1.0,Yes,Permanent,Yes
+EMP01327,33.0,Sales,0.0,6575580.0,4.2,Yes,Contract,No
+EMP01328,23.0,Marketing,10.0,11462360.0,4.8,Yes,Permanent,No
+EMP01329,40.0,HR,9.0,12036382.0,2.1,Yes,Permanent,No
+EMP01330,25.0,Sales,5.0,9580719.0,2.1,No,Permanent,No
+EMP01331,29.0,Marketing,3.0,3356464.0,3.0,No,Contract,No
+EMP01332,41.0,HR,6.0,5609477.0,3.5,No,Contract,No
+EMP01333,23.0,HR,0.0,11300284.0,4.9,Yes,Contract,No
+EMP01334,33.0,Finance,13.0,11971226.0,3.9,No,Permanent,No
+EMP01335,40.0,Sales,12.0,7691236.0,1.5,Yes,Permanent,No
+EMP01336,30.0,Sales,9.0,6331855.0,4.5,Yes,Contract,Yes
+EMP01337,36.0,IT,2.0,12638978.0,4.1,No,Contract,No
+EMP01338,25.0,HR,6.0,9555466.0,1.3,Yes,Permanent,Yes
+EMP01339,31.0,HR,9.0,8434690.0,4.4,No,Permanent,No
+EMP01340,34.0,Customer Support,5.0,10309874.0,1.6,Yes,Permanent,Yes
+EMP01341,44.0,HR,10.0,5549551.0,4.5,Yes,Permanent,No
+EMP01342,21.0,Finance,1.0,10448990.0,3.5,Yes,Permanent,No
+EMP01343,31.0,IT,0.0,8040801.0,2.2,No,Permanent,No
+EMP01344,36.0,Marketing,0.0,6686152.0,4.8,No,Contract,No
+EMP01345,33.0,Operations,9.0,3000000.0,2.6,Yes,Permanent,No
+EMP01346,27.0,Finance,13.0,3000000.0,5.0,Yes,Contract,No
+EMP01347,27.0,Marketing,2.0,14685646.0,4.2,No,Contract,No
+EMP01348,41.0,HR,5.0,7480157.0,3.6,Yes,Contract,Yes
+EMP01349,34.0,Customer Support,5.0,6759573.0,1.9,Yes,Contract,No
+EMP01350,31.0,Marketing,8.0,15291241.0,2.0,No,Permanent,No
+EMP01351,26.0,Sales,5.0,5342944.0,4.2,No,Contract,No
+EMP01352,23.0,Customer Support,3.0,7890116.0,3.7,Yes,Contract,No
+EMP01353,28.0,Marketing,2.0,6497672.0,1.9,No,Contract,Yes
+EMP01354,39.0,IT,8.0,11301179.0,4.4,Yes,Permanent,No
+EMP01355,44.0,Sales,4.0,12152021.0,3.9,Yes,Permanent,No
+EMP01356,29.0,Customer Support,12.0,9865959.0,1.1,Yes,Permanent,Yes
+EMP01357,34.0,IT,4.0,7094826.0,4.9,Yes,Permanent,Yes
+EMP01358,43.0,IT,0.0,11622423.0,1.4,No,Permanent,No
+EMP01359,35.0,HR,5.0,12364337.0,3.2,Yes,Contract,No
+EMP01360,39.0,Operations,4.0,5830563.0,3.3,No,Permanent,No
+EMP01361,36.0,Customer Support,9.0,3599898.0,1.4,No,Permanent,No
+EMP01362,32.0,Customer Support,8.0,4901053.0,3.1,No,Permanent,No
+EMP01363,42.0,Finance,4.0,11285646.0,3.4,No,Contract,No
+EMP01364,36.0,Finance,3.0,6347745.0,4.7,Yes,Permanent,No
+EMP01365,20.0,Sales,1.0,12425041.0,4.2,Yes,Contract,No
+EMP01366,22.0,Finance,7.0,6315202.0,4.3,No,Contract,No
+EMP01367,31.0,IT,1.0,4161585.0,2.6,No,Permanent,No
+EMP01368,28.0,Finance,11.0,3655064.0,3.8,No,Contract,No
+EMP01369,20.0,Customer Support,12.0,9288923.0,4.8,No,Contract,No
+EMP01370,32.0,Customer Support,3.0,7546461.0,3.1,No,Permanent,No
+EMP01371,42.0,Customer Support,0.0,5927130.0,1.8,No,Permanent,No
+EMP01372,30.0,IT,13.0,6890037.0,2.7,Yes,Permanent,No
+EMP01373,40.0,Sales,7.0,5950109.0,1.4,No,Contract,No
+EMP01374,34.0,IT,0.0,10149530.0,2.6,Yes,Permanent,Yes
+EMP01375,26.0,Customer Support,3.0,6472764.0,4.3,Yes,Contract,Yes
+EMP01376,20.0,HR,0.0,15167163.0,3.3,No,Contract,Yes
+EMP01377,33.0,Operations,8.0,6868285.0,2.5,No,Contract,No
+EMP01378,31.0,IT,5.0,6366299.0,3.4,Yes,Contract,No
+EMP01379,24.0,Customer Support,10.0,3717518.0,3.0,No,Permanent,No
+EMP01380,36.0,Sales,0.0,6728084.0,2.2,Yes,Contract,No
+EMP01381,36.0,IT,8.0,6497730.0,2.2,No,Contract,Yes
+EMP01382,30.0,Customer Support,6.0,13716828.0,3.5,No,Contract,Yes
+EMP01383,44.0,Sales,4.0,3000000.0,4.1,No,Permanent,No
+EMP01384,30.0,Customer Support,9.0,8021245.0,3.9,Yes,Contract,No
+EMP01385,41.0,IT,7.0,6088489.0,4.2,No,Contract,No
+EMP01386,35.0,Sales,4.0,8871115.0,4.2,No,Contract,No
+EMP01387,42.0,Sales,3.0,4204070.0,3.5,Yes,Contract,Yes
+EMP01388,27.0,Finance,2.0,6829028.0,1.6,Yes,Contract,No
+EMP01389,37.0,IT,9.0,11458071.0,2.8,No,Permanent,No
+EMP01390,34.0,Finance,10.0,6402607.0,3.8,Yes,Contract,No
+EMP01391,22.0,Finance,8.0,16612020.0,4.1,Yes,Contract,No
+EMP01392,33.0,HR,1.0,8141183.0,3.6,Yes,Permanent,No
+EMP01393,39.0,Sales,5.0,9355630.0,2.1,Yes,Permanent,No
+EMP01394,28.0,Sales,0.0,5618434.0,1.7,No,Contract,Yes
+EMP01395,41.0,Marketing,0.0,10674202.0,4.6,No,Permanent,No
+EMP01396,32.0,Customer Support,10.0,12318662.0,1.5,No,Permanent,Yes
+EMP01397,28.0,Marketing,3.0,3000000.0,1.7,No,Permanent,No
+EMP01398,25.0,Operations,7.0,6388262.0,1.5,No,Permanent,No
+EMP01399,20.0,Sales,0.0,9887481.0,2.9,Yes,Contract,Yes
+EMP01400,28.0,Sales,0.0,13199282.0,4.3,No,Contract,No
+EMP01401,37.0,Marketing,0.0,4016686.0,2.2,No,Contract,Yes
+EMP01402,24.0,Marketing,2.0,12303338.0,1.2,Yes,Contract,Yes
+EMP01403,44.0,HR,8.0,5961400.0,2.0,Yes,Permanent,Yes
+EMP01404,46.0,Customer Support,2.0,11070991.0,3.8,No,Permanent,No
+EMP01405,45.0,Sales,11.0,4699240.0,1.4,No,Permanent,Yes
+EMP01406,39.0,Marketing,1.0,8530614.0,1.8,No,Permanent,Yes
+EMP01407,34.0,Sales,6.0,15641044.0,4.2,No,Contract,Yes
+EMP01408,38.0,Sales,2.0,8611107.0,3.7,Yes,Contract,No
+EMP01409,40.0,Sales,11.0,5112869.0,3.5,Yes,Permanent,No
+EMP01410,46.0,IT,4.0,8054396.0,1.1,Yes,Permanent,Yes
+EMP01411,26.0,Operations,0.0,11645022.0,1.9,Yes,Permanent,No
+EMP01412,31.0,IT,9.0,6889909.0,2.4,Yes,Permanent,No
+EMP01413,30.0,Finance,5.0,6583523.0,2.3,No,Contract,Yes
+EMP01414,24.0,Finance,7.0,7866508.0,2.9,Yes,Permanent,No
+EMP01415,27.0,IT,0.0,9539087.0,1.4,No,Contract,Yes
+EMP01416,35.0,IT,0.0,12404194.0,3.5,Yes,Contract,Yes
+EMP01417,48.0,IT,6.0,12368747.0,2.1,No,Permanent,No
+EMP01418,34.0,Customer Support,8.0,14079866.0,2.8,Yes,Permanent,Yes
+EMP01419,32.0,HR,1.0,8454643.0,4.8,Yes,Contract,Yes
+EMP01420,45.0,IT,8.0,8255323.0,1.6,Yes,Contract,Yes
+EMP01421,31.0,Marketing,6.0,9479779.0,2.3,No,Contract,Yes
+EMP01422,28.0,Customer Support,5.0,4981811.0,2.5,Yes,Permanent,No
+EMP01423,37.0,Marketing,13.0,7865920.0,3.7,No,Permanent,No
+EMP01424,40.0,IT,10.0,14158737.0,4.9,No,Contract,No
+EMP01425,32.0,Customer Support,0.0,10933805.0,1.5,No,Permanent,Yes
+EMP01426,35.0,Operations,5.0,8733330.0,4.9,Yes,Contract,No
+EMP01427,39.0,Finance,5.0,9944609.0,3.7,No,Contract,No
+EMP01428,39.0,IT,0.0,9286211.0,1.6,Yes,Permanent,No
+EMP01429,32.0,Marketing,12.0,13218627.0,3.7,No,Contract,No
+EMP01430,28.0,IT,6.0,10493527.0,1.5,No,Permanent,No
+EMP01431,45.0,Finance,13.0,5896788.0,2.9,Yes,Permanent,Yes
+EMP01432,37.0,Marketing,6.0,6811162.0,2.7,Yes,Contract,No
+EMP01433,35.0,Operations,7.0,11137214.0,4.5,No,Contract,No
+EMP01434,30.0,Operations,0.0,8656457.0,3.5,No,Permanent,No
+EMP01435,40.0,Finance,0.0,9535914.0,4.8,No,Contract,No
+EMP01436,44.0,IT,13.0,4437755.0,1.6,Yes,Permanent,No
+EMP01437,45.0,Finance,13.0,10797970.0,1.7,Yes,Contract,Yes
+EMP01438,36.0,Marketing,1.0,11105838.0,1.2,No,Permanent,No
+EMP01439,41.0,Sales,6.0,8862600.0,3.7,Yes,Contract,No
+EMP01440,41.0,Sales,4.0,9267735.0,3.3,Yes,Contract,No
+EMP01441,27.0,Customer Support,3.0,3000000.0,1.3,Yes,Contract,No
+EMP01442,49.0,Customer Support,7.0,10072678.0,4.1,No,Contract,No
+EMP01443,33.0,Marketing,8.0,6895459.0,2.5,No,Contract,No
+EMP01444,29.0,Operations,6.0,7298760.0,1.7,No,Contract,Yes
+EMP01445,47.0,HR,3.0,7777721.0,4.2,No,Permanent,No
+EMP01446,23.0,Customer Support,0.0,7517171.0,4.4,No,Contract,No
+EMP01447,39.0,Operations,4.0,6206688.0,1.3,Yes,Contract,Yes
+EMP01448,24.0,Marketing,7.0,8821845.0,3.1,No,Permanent,No
+EMP01449,34.0,Marketing,6.0,7378907.0,4.8,No,Permanent,No
+EMP01450,26.0,Marketing,7.0,5903514.0,4.0,Yes,Permanent,No
+EMP01451,30.0,Customer Support,9.0,11392614.0,3.2,No,Contract,No
+EMP01452,29.0,HR,4.0,10262666.0,2.1,No,Permanent,Yes
+EMP01453,38.0,Sales,6.0,10207316.0,2.5,No,Permanent,No
+EMP01454,43.0,IT,0.0,17355897.0,2.4,No,Permanent,No
+EMP01455,26.0,Finance,10.0,9013357.0,1.4,Yes,Permanent,Yes
+EMP01456,24.0,IT,8.0,7459571.0,1.4,No,Contract,No
+EMP01457,32.0,Sales,2.0,6248536.0,3.0,No,Permanent,No
+EMP01458,44.0,Finance,3.0,10579404.0,1.7,Yes,Permanent,Yes
+EMP01459,24.0,Customer Support,2.0,4121007.0,3.9,Yes,Permanent,Yes
+EMP01460,36.0,Operations,1.0,9385055.0,1.7,No,Contract,No
+EMP01461,36.0,Marketing,19.0,7269759.0,3.1,No,Contract,No
+EMP01462,46.0,HR,6.0,11057502.0,4.4,Yes,Contract,Yes
+EMP01463,34.0,Operations,2.0,5194849.0,2.3,No,Contract,No
+EMP01464,20.0,Finance,5.0,14993014.0,4.7,No,Contract,No
+EMP01465,34.0,Sales,5.0,14727271.0,4.7,No,Contract,No
+EMP01466,41.0,Marketing,2.0,9789376.0,2.2,Yes,Permanent,No
+EMP01467,25.0,Operations,7.0,4466454.0,2.8,Yes,Contract,Yes
+EMP01468,33.0,HR,10.0,8192913.0,2.8,No,Contract,No
+EMP01469,37.0,Finance,1.0,6724709.0,3.9,No,Contract,No
+EMP01470,40.0,Operations,7.0,3000000.0,2.5,Yes,Contract,No
+EMP01471,26.0,Operations,4.0,3550516.0,4.9,No,Permanent,No
+EMP01472,21.0,Sales,2.0,8080529.0,4.3,Yes,Contract,No
+EMP01473,20.0,Operations,5.0,10323232.0,4.1,No,Contract,No
+EMP01474,26.0,IT,5.0,6605238.0,4.0,No,Contract,No
+EMP01475,40.0,Marketing,10.0,10481385.0,2.9,No,Permanent,No
+EMP01476,20.0,Sales,4.0,6022423.0,1.3,Yes,Permanent,No
+EMP01477,35.0,Marketing,7.0,12835672.0,3.5,Yes,Contract,No
+EMP01478,32.0,IT,4.0,7431305.0,3.2,No,Contract,No
+EMP01479,26.0,IT,11.0,8817691.0,2.3,Yes,Permanent,Yes
+EMP01480,32.0,Sales,9.0,3000000.0,1.1,Yes,Permanent,Yes
+EMP01481,38.0,HR,4.0,6204370.0,1.9,No,Permanent,No
+EMP01482,28.0,IT,5.0,10873498.0,1.1,No,Contract,No
+EMP01483,28.0,Customer Support,0.0,9741031.0,1.6,No,Contract,No
+EMP01484,23.0,Sales,3.0,9799937.0,1.5,Yes,Contract,No
+EMP01485,41.0,Marketing,6.0,10247232.0,3.9,Yes,Permanent,No
+EMP01486,21.0,HR,4.0,8928600.0,3.8,No,Permanent,No
+EMP01487,27.0,Customer Support,2.0,6820440.0,2.6,No,Permanent,No
+EMP01488,38.0,HR,11.0,7247280.0,4.9,Yes,Contract,No
+EMP01489,42.0,Marketing,3.0,3000000.0,3.4,Yes,Contract,Yes
+EMP01490,42.0,IT,8.0,11358407.0,2.3,No,Permanent,Yes
+EMP01491,30.0,Marketing,12.0,8703302.0,3.2,Yes,Contract,Yes
+EMP01492,21.0,Finance,5.0,11700374.0,2.6,Yes,Contract,No
+EMP01493,51.0,IT,7.0,13307209.0,4.9,No,Contract,No
+EMP01494,38.0,Sales,15.0,8819494.0,3.6,Yes,Permanent,No
+EMP01495,38.0,IT,6.0,4888967.0,4.8,Yes,Contract,No
+EMP01496,30.0,Customer Support,8.0,11511280.0,2.9,Yes,Permanent,Yes
+EMP01497,23.0,Customer Support,13.0,3000000.0,2.5,Yes,Contract,No
+EMP01498,30.0,Sales,8.0,10767375.0,3.1,No,Permanent,No
+EMP01499,31.0,HR,12.0,6242173.0,4.4,Yes,Contract,No
+EMP01500,25.0,Customer Support,0.0,5940874.0,3.6,No,Permanent,No
+EMP01501,30.0,Finance,6.0,7564420.0,2.6,Yes,Permanent,No
+EMP01502,39.0,Customer Support,6.0,5786141.0,2.9,No,Permanent,No
+EMP01503,40.0,Operations,6.0,9709143.0,2.1,Yes,Contract,Yes
+EMP01504,33.0,Marketing,11.0,4524805.0,3.8,Yes,Contract,Yes
+EMP01505,35.0,HR,5.0,10239433.0,2.0,Yes,Contract,No
+EMP01506,36.0,Finance,3.0,6236245.0,3.6,No,Contract,No
+EMP01507,28.0,Marketing,2.0,10942576.0,1.9,No,Permanent,Yes
+EMP01508,33.0,HR,2.0,4913724.0,2.6,Yes,Permanent,No
+EMP01509,27.0,Marketing,0.0,5855281.0,2.5,No,Permanent,Yes
+EMP01510,32.0,Sales,4.0,10597378.0,2.1,Yes,Permanent,Yes
+EMP01511,32.0,Marketing,0.0,10362758.0,1.8,No,Contract,No
+EMP01512,37.0,HR,8.0,5502425.0,2.9,Yes,Permanent,No
+EMP01513,29.0,Marketing,5.0,11102237.0,4.0,No,Permanent,No
+EMP01514,29.0,IT,0.0,5918887.0,4.8,No,Contract,Yes
+EMP01515,39.0,Customer Support,3.0,10699035.0,4.1,Yes,Contract,No
+EMP01516,22.0,HR,7.0,8558542.0,4.9,No,Permanent,No
+EMP01517,44.0,Finance,6.0,3000000.0,3.6,No,Contract,Yes
+EMP01518,45.0,HR,5.0,9387011.0,2.5,No,Permanent,No
+EMP01519,36.0,Sales,9.0,7791846.0,1.3,No,Contract,No
+EMP01520,36.0,Finance,1.0,10384267.0,1.7,Yes,Contract,Yes
+EMP01521,22.0,HR,3.0,5989237.0,3.4,Yes,Contract,No
+EMP01522,25.0,Marketing,15.0,3000000.0,2.1,No,Contract,No
+EMP01523,32.0,HR,3.0,7223310.0,1.4,Yes,Contract,Yes
+EMP01524,37.0,Marketing,5.0,8448949.0,2.3,Yes,Permanent,No
+EMP01525,43.0,Finance,9.0,5490288.0,1.6,No,Contract,No
+EMP01526,37.0,HR,7.0,13000893.0,1.6,Yes,Contract,Yes
+EMP01527,30.0,IT,6.0,6260703.0,3.3,Yes,Contract,No
+EMP01528,45.0,HR,2.0,9617429.0,3.6,Yes,Contract,No
+EMP01529,48.0,HR,2.0,5289094.0,3.2,Yes,Contract,Yes
+EMP01530,39.0,Marketing,11.0,5802917.0,2.3,No,Permanent,No
+EMP01531,43.0,Sales,0.0,11171678.0,3.1,No,Permanent,No
+EMP01532,45.0,HR,11.0,9226848.0,1.7,Yes,Permanent,Yes
+EMP01533,35.0,Operations,13.0,6283330.0,4.1,No,Permanent,No
+EMP01534,46.0,Operations,10.0,4538032.0,4.3,Yes,Permanent,No
+EMP01535,25.0,IT,10.0,4330019.0,1.0,No,Permanent,No
+EMP01536,26.0,HR,1.0,8148077.0,3.7,No,Permanent,No
+EMP01537,51.0,Finance,9.0,13199398.0,1.6,No,Contract,No
+EMP01538,45.0,Marketing,7.0,6515964.0,2.7,No,Contract,No
+EMP01539,49.0,Marketing,0.0,8913212.0,3.8,No,Permanent,No
+EMP01540,44.0,Customer Support,0.0,8878899.0,1.8,Yes,Contract,Yes
+EMP01541,28.0,HR,3.0,11333891.0,4.0,Yes,Contract,No
+EMP01542,34.0,Finance,7.0,5845600.0,2.6,No,Contract,No
+EMP01543,20.0,IT,0.0,10686664.0,1.2,Yes,Contract,No
+EMP01544,33.0,Customer Support,2.0,7094821.0,3.4,No,Permanent,No
+EMP01545,40.0,Finance,0.0,11917176.0,1.3,Yes,Permanent,Yes
+EMP01546,38.0,IT,12.0,7450036.0,2.9,No,Permanent,No
+EMP01547,21.0,Marketing,8.0,3773542.0,5.0,Yes,Permanent,No
+EMP01548,36.0,Operations,0.0,13322002.0,2.7,Yes,Contract,No
+EMP01549,30.0,Customer Support,9.0,8514148.0,3.9,No,Permanent,No
+EMP01550,47.0,HR,0.0,8229203.0,4.3,Yes,Permanent,Yes
+EMP01551,38.0,Customer Support,8.0,10865738.0,3.6,No,Permanent,No
+EMP01552,35.0,Customer Support,2.0,6128512.0,2.1,No,Permanent,Yes
+EMP01553,38.0,Finance,1.0,9675330.0,1.7,No,Permanent,No
+EMP01554,34.0,Customer Support,15.0,3915109.0,1.3,Yes,Permanent,Yes
+EMP01555,30.0,Finance,1.0,6151174.0,1.5,No,Permanent,No
+EMP01556,37.0,IT,0.0,4405058.0,3.0,Yes,Contract,No
+EMP01557,42.0,Finance,5.0,8786853.0,4.7,No,Permanent,No
+EMP01558,50.0,Sales,0.0,5921255.0,1.6,No,Contract,No
+EMP01559,34.0,Marketing,9.0,12128762.0,1.6,Yes,Contract,No
+EMP01560,37.0,IT,9.0,9109148.0,4.1,No,Permanent,No
+EMP01561,27.0,Marketing,9.0,3632666.0,2.9,No,Permanent,No
+EMP01562,32.0,Customer Support,2.0,6531401.0,4.2,No,Permanent,No
+EMP01563,33.0,IT,3.0,11577604.0,4.5,No,Contract,No
+EMP01564,42.0,Sales,7.0,7329498.0,3.5,Yes,Permanent,No
+EMP01565,41.0,Customer Support,4.0,8313827.0,2.4,No,Contract,No
+EMP01566,41.0,Operations,3.0,7671685.0,4.0,No,Permanent,No
+EMP01567,33.0,Marketing,4.0,9756160.0,4.7,No,Contract,No
+EMP01568,29.0,HR,3.0,9343551.0,2.0,Yes,Permanent,No
+EMP01569,32.0,IT,11.0,6653239.0,4.0,Yes,Contract,No
+EMP01570,32.0,Customer Support,7.0,10744535.0,3.2,Yes,Contract,No
+EMP01571,42.0,IT,4.0,8671837.0,1.4,No,Contract,Yes
+EMP01572,37.0,Sales,9.0,10515836.0,3.4,No,Permanent,No
+EMP01573,48.0,IT,3.0,8710115.0,3.8,Yes,Permanent,Yes
+EMP01574,31.0,Finance,0.0,3000000.0,3.2,Yes,Contract,Yes
+EMP01575,20.0,Customer Support,8.0,9190019.0,2.8,No,Contract,No
+EMP01576,31.0,IT,7.0,6475743.0,2.5,Yes,Permanent,No
+EMP01577,25.0,HR,4.0,7593763.0,2.1,Yes,Permanent,No
+EMP01578,34.0,Marketing,5.0,6080541.0,3.1,No,Permanent,No
+EMP01579,42.0,IT,9.0,8247133.0,3.9,No,Permanent,No
+EMP01580,30.0,HR,10.0,9835508.0,2.2,Yes,Permanent,Yes
+EMP01581,39.0,Finance,7.0,12977270.0,4.9,No,Contract,No
+EMP01582,34.0,HR,6.0,9031553.0,4.7,No,Permanent,No
+EMP01583,28.0,Sales,1.0,11435322.0,1.2,No,Permanent,No
+EMP01584,34.0,Sales,4.0,11879377.0,2.0,Yes,Contract,Yes
+EMP01585,40.0,Operations,8.0,8080122.0,1.0,No,Contract,No
+EMP01586,41.0,Sales,1.0,4004747.0,1.2,Yes,Contract,No
+EMP01587,33.0,HR,7.0,3000000.0,4.7,Yes,Contract,No
+EMP01588,24.0,Finance,8.0,11051334.0,3.9,No,Permanent,No
+EMP01589,31.0,Customer Support,3.0,12021289.0,1.9,Yes,Permanent,Yes
+EMP01590,41.0,Operations,1.0,3000000.0,1.4,Yes,Permanent,Yes
+EMP01591,34.0,Customer Support,8.0,13862723.0,2.7,Yes,Permanent,No
+EMP01592,26.0,Operations,9.0,7524976.0,3.9,Yes,Contract,No
+EMP01593,32.0,IT,4.0,7066064.0,2.5,Yes,Permanent,No
+EMP01594,31.0,Finance,3.0,4479563.0,3.1,Yes,Contract,Yes
+EMP01595,32.0,Customer Support,0.0,6223169.0,1.7,Yes,Permanent,Yes
+EMP01596,42.0,Sales,2.0,9097996.0,3.6,No,Contract,No
+EMP01597,36.0,Marketing,7.0,11131267.0,1.6,No,Permanent,No
+EMP01598,43.0,Customer Support,10.0,7016058.0,2.2,No,Contract,No
+EMP01599,30.0,HR,7.0,6571563.0,2.2,Yes,Permanent,No
+EMP01600,34.0,Sales,5.0,5495581.0,2.0,No,Permanent,No
+EMP01601,28.0,Finance,10.0,10423774.0,2.2,Yes,Permanent,No
+EMP01602,35.0,HR,0.0,13793295.0,2.4,No,Permanent,No
+EMP01603,24.0,Sales,2.0,3000000.0,3.4,No,Permanent,No
+EMP01604,37.0,Customer Support,7.0,10668410.0,2.3,Yes,Contract,No
+EMP01605,35.0,Marketing,7.0,8163359.0,4.3,Yes,Contract,Yes
+EMP01606,33.0,Sales,1.0,5682191.0,2.0,Yes,Permanent,No
+EMP01607,28.0,Customer Support,11.0,9782594.0,4.0,No,Contract,No
+EMP01608,42.0,Customer Support,8.0,5887169.0,1.3,Yes,Contract,No
+EMP01609,25.0,Operations,6.0,11389523.0,2.2,No,Contract,No
+EMP01610,48.0,Customer Support,4.0,8856037.0,4.1,Yes,Permanent,Yes
+EMP01611,31.0,HR,10.0,8255879.0,1.6,Yes,Contract,No
+EMP01612,42.0,IT,10.0,9892786.0,4.0,No,Contract,No
+EMP01613,30.0,HR,4.0,7073087.0,2.0,No,Contract,Yes
+EMP01614,32.0,Finance,8.0,6854095.0,2.7,No,Permanent,No
+EMP01615,37.0,HR,2.0,4908152.0,3.5,No,Contract,No
+EMP01616,30.0,Finance,7.0,9007437.0,4.5,No,Contract,No
+EMP01617,20.0,Operations,5.0,10017091.0,3.8,Yes,Contract,No
+EMP01618,34.0,Operations,2.0,5223304.0,3.3,No,Permanent,No
+EMP01619,33.0,IT,3.0,10697021.0,4.9,Yes,Contract,No
+EMP01620,28.0,Sales,4.0,7425630.0,4.2,Yes,Contract,No
+EMP01621,26.0,IT,11.0,11581213.0,4.7,No,Contract,No
+EMP01622,37.0,IT,9.0,12909587.0,2.3,Yes,Contract,Yes
+EMP01623,35.0,Sales,11.0,10015338.0,4.3,Yes,Contract,No
+EMP01624,40.0,Finance,7.0,9938483.0,2.2,Yes,Permanent,Yes
+EMP01625,29.0,Operations,6.0,10232120.0,4.7,Yes,Permanent,No
+EMP01626,29.0,Sales,7.0,3894797.0,3.9,No,Permanent,Yes
+EMP01627,42.0,Finance,0.0,9894387.0,3.0,Yes,Permanent,Yes
+EMP01628,33.0,Operations,13.0,8100384.0,3.4,Yes,Permanent,Yes
+EMP01629,38.0,IT,3.0,9082113.0,4.7,Yes,Contract,Yes
+EMP01630,38.0,Customer Support,6.0,10433806.0,5.0,No,Contract,No
+EMP01631,46.0,Sales,5.0,5972544.0,3.0,Yes,Contract,Yes
+EMP01632,29.0,IT,12.0,11851831.0,2.6,Yes,Contract,No
+EMP01633,37.0,Customer Support,6.0,6095599.0,3.8,Yes,Contract,Yes
+EMP01634,31.0,HR,4.0,3000000.0,3.6,Yes,Contract,Yes
+EMP01635,31.0,Finance,1.0,5920029.0,4.2,No,Contract,No
+EMP01636,33.0,IT,0.0,12428613.0,2.5,Yes,Permanent,Yes
+EMP01637,30.0,Sales,4.0,5287740.0,3.7,No,Contract,No
+EMP01638,33.0,Marketing,5.0,7319909.0,4.7,No,Permanent,No
+EMP01639,33.0,Finance,4.0,6747930.0,3.6,Yes,Contract,No
+EMP01640,45.0,Customer Support,7.0,10978443.0,2.3,No,Permanent,Yes
+EMP01641,37.0,Operations,5.0,8084666.0,4.7,No,Contract,No
+EMP01642,38.0,Sales,11.0,4532986.0,1.8,No,Contract,No
+EMP01643,27.0,HR,5.0,10152760.0,3.0,No,Contract,No
+EMP01644,36.0,HR,8.0,12762697.0,3.5,No,Permanent,No
+EMP01645,25.0,Finance,14.0,7919547.0,1.8,No,Contract,No
+EMP01646,38.0,Sales,5.0,12353880.0,3.4,Yes,Contract,Yes
+EMP01647,39.0,Sales,1.0,11524135.0,2.6,Yes,Permanent,No
+EMP01648,30.0,HR,7.0,8355310.0,4.1,No,Contract,No
+EMP01649,48.0,IT,1.0,8299998.0,2.6,Yes,Permanent,No
+EMP01650,36.0,Operations,6.0,11915099.0,3.0,No,Permanent,No
+EMP01651,34.0,Operations,5.0,8054445.0,2.3,No,Permanent,No
+EMP01652,25.0,Customer Support,1.0,6035641.0,2.1,No,Permanent,No
+EMP01653,25.0,HR,11.0,5335149.0,2.2,No,Contract,No
+EMP01654,20.0,Finance,5.0,3986593.0,1.8,No,Contract,No
+EMP01655,38.0,Operations,7.0,6078598.0,2.0,No,Permanent,No
+EMP01656,37.0,IT,10.0,9672972.0,1.5,No,Permanent,No
+EMP01657,36.0,Operations,5.0,10576590.0,4.5,No,Contract,No
+EMP01658,36.0,Finance,3.0,12964024.0,4.0,Yes,Permanent,No
+EMP01659,29.0,Sales,2.0,7670654.0,4.3,Yes,Permanent,Yes
+EMP01660,22.0,Sales,13.0,5793444.0,1.1,Yes,Contract,Yes
+EMP01661,24.0,HR,3.0,4766548.0,4.0,No,Permanent,No
+EMP01662,30.0,Customer Support,3.0,3000000.0,3.7,No,Contract,No
+EMP01663,36.0,HR,13.0,11999008.0,3.3,Yes,Permanent,Yes
+EMP01664,31.0,Sales,3.0,9887581.0,1.0,Yes,Contract,No
+EMP01665,37.0,Finance,0.0,8388625.0,2.3,No,Contract,Yes
+EMP01666,22.0,HR,4.0,5668416.0,1.6,Yes,Contract,No
+EMP01667,24.0,Sales,4.0,10634519.0,4.7,Yes,Contract,No
+EMP01668,47.0,Marketing,6.0,7902480.0,2.2,Yes,Permanent,No
+EMP01669,39.0,Finance,2.0,8825688.0,2.3,No,Contract,No
+EMP01670,51.0,Sales,9.0,11054526.0,3.8,No,Contract,No
+EMP01671,25.0,Sales,7.0,12891803.0,1.8,No,Contract,No
+EMP01672,45.0,Finance,7.0,6483218.0,4.1,Yes,Permanent,No
+EMP01673,38.0,Operations,10.0,7394380.0,1.6,No,Permanent,No
+EMP01674,29.0,Marketing,5.0,9789423.0,2.6,Yes,Permanent,Yes
+EMP01675,37.0,Marketing,9.0,5142250.0,1.7,No,Contract,No
+EMP01676,43.0,IT,8.0,11916992.0,2.5,Yes,Contract,No
+EMP01677,37.0,HR,8.0,7475710.0,2.5,Yes,Permanent,No
+EMP01678,26.0,HR,8.0,8784878.0,3.8,No,Contract,No
+EMP01679,26.0,Finance,13.0,9006244.0,2.6,Yes,Permanent,No
+EMP01680,27.0,IT,11.0,6563592.0,3.0,No,Contract,No
+EMP01681,43.0,Finance,0.0,8479965.0,2.3,No,Contract,Yes
+EMP01682,29.0,Marketing,0.0,12646210.0,3.4,No,Contract,No
+EMP01683,32.0,Customer Support,1.0,7475587.0,2.3,No,Permanent,No
+EMP01684,35.0,Finance,3.0,3000000.0,2.5,No,Permanent,No
+EMP01685,25.0,Customer Support,4.0,7810758.0,2.1,No,Contract,Yes
+EMP01686,29.0,HR,4.0,5762107.0,4.6,Yes,Contract,Yes
+EMP01687,32.0,HR,9.0,8256161.0,3.6,No,Contract,No
+EMP01688,43.0,Finance,5.0,7278233.0,3.2,No,Contract,No
+EMP01689,53.0,HR,8.0,3796148.0,4.4,No,Permanent,No
+EMP01690,20.0,HR,4.0,9849743.0,1.7,Yes,Permanent,No
+EMP01691,42.0,Sales,4.0,9878881.0,3.2,No,Permanent,No
+EMP01692,34.0,Marketing,13.0,11885179.0,2.6,Yes,Permanent,No
+EMP01693,20.0,IT,13.0,3859138.0,5.0,Yes,Permanent,No
+EMP01694,20.0,Finance,5.0,8558850.0,4.6,Yes,Contract,No
+EMP01695,38.0,Finance,0.0,7375765.0,2.5,Yes,Permanent,No
+EMP01696,30.0,Customer Support,7.0,11408759.0,4.7,No,Permanent,No
+EMP01697,34.0,Finance,6.0,10277262.0,4.8,Yes,Contract,No
+EMP01698,28.0,HR,4.0,9340897.0,2.6,Yes,Contract,No
+EMP01699,37.0,Sales,0.0,7691992.0,3.3,No,Contract,No
+EMP01700,20.0,Finance,9.0,12685456.0,4.5,Yes,Contract,No
+EMP01701,30.0,Marketing,2.0,5626024.0,2.8,No,Contract,No
+EMP01702,25.0,Finance,0.0,7844502.0,1.2,Yes,Contract,Yes
+EMP01703,33.0,Finance,8.0,7300151.0,1.1,No,Contract,No
+EMP01704,36.0,Finance,8.0,10085836.0,1.0,No,Permanent,No
+EMP01705,37.0,Finance,8.0,6706841.0,3.9,No,Permanent,No
+EMP01706,39.0,HR,6.0,9287950.0,1.5,No,Permanent,Yes
+EMP01707,33.0,Marketing,2.0,5383399.0,1.2,Yes,Permanent,No
+EMP01708,45.0,Marketing,8.0,10543993.0,3.9,Yes,Contract,Yes
+EMP01709,39.0,IT,8.0,13093538.0,4.8,Yes,Permanent,No
+EMP01710,32.0,Sales,3.0,13985608.0,1.4,No,Permanent,Yes
+EMP01711,32.0,Marketing,5.0,7777189.0,4.9,Yes,Contract,Yes
+EMP01712,38.0,Marketing,4.0,9338258.0,5.0,Yes,Contract,Yes
+EMP01713,39.0,IT,0.0,8024594.0,1.8,No,Contract,No
+EMP01714,33.0,Sales,0.0,6214755.0,2.8,No,Contract,No
+EMP01715,32.0,Operations,3.0,3298816.0,1.3,Yes,Permanent,No
+EMP01716,31.0,Marketing,0.0,11650962.0,1.5,No,Contract,Yes
+EMP01717,41.0,Finance,0.0,6557687.0,3.1,Yes,Contract,No
+EMP01718,20.0,Finance,7.0,13460365.0,3.4,Yes,Contract,Yes
+EMP01719,35.0,HR,5.0,15140804.0,3.7,No,Permanent,No
+EMP01720,41.0,Marketing,8.0,9168819.0,1.1,No,Contract,No
+EMP01721,35.0,HR,0.0,9067581.0,2.4,Yes,Contract,Yes
+EMP01722,36.0,Operations,4.0,4063174.0,3.0,No,Permanent,No
+EMP01723,48.0,Sales,5.0,12293201.0,4.6,No,Contract,Yes
+EMP01724,37.0,Customer Support,10.0,7726867.0,1.3,Yes,Contract,No
+EMP01725,26.0,HR,7.0,7824352.0,2.2,No,Contract,No
+EMP01726,54.0,Operations,0.0,11581235.0,4.1,No,Permanent,No
+EMP01727,34.0,Marketing,10.0,13180997.0,2.7,Yes,Contract,Yes
+EMP01728,31.0,Customer Support,8.0,9750072.0,2.4,No,Permanent,Yes
+EMP01729,37.0,Sales,9.0,8378969.0,3.5,No,Contract,No
+EMP01730,25.0,Customer Support,11.0,10060709.0,2.3,Yes,Contract,Yes
+EMP01731,40.0,Finance,0.0,7975933.0,4.5,Yes,Permanent,Yes
+EMP01732,24.0,Customer Support,16.0,9271876.0,1.9,Yes,Contract,Yes
+EMP01733,27.0,HR,8.0,6474886.0,2.5,No,Contract,No
+EMP01734,40.0,Finance,6.0,10257710.0,1.6,Yes,Contract,No
+EMP01735,34.0,Marketing,5.0,11805469.0,3.1,Yes,Contract,Yes
+EMP01736,30.0,Marketing,7.0,6040450.0,1.6,No,Contract,No
+EMP01737,29.0,Customer Support,0.0,9499206.0,1.1,Yes,Permanent,No
+EMP01738,31.0,Finance,5.0,6778783.0,4.6,Yes,Permanent,Yes
+EMP01739,22.0,Customer Support,0.0,9934600.0,3.5,Yes,Contract,No
+EMP01740,39.0,Operations,13.0,11304946.0,4.8,No,Contract,No
+EMP01741,32.0,Operations,7.0,6612779.0,2.7,Yes,Permanent,No
+EMP01742,38.0,Finance,0.0,9478611.0,3.1,No,Permanent,Yes
+EMP01743,46.0,Marketing,8.0,7613931.0,3.0,No,Permanent,Yes
+EMP01744,36.0,Finance,8.0,8986392.0,4.2,No,Permanent,No
+EMP01745,29.0,Sales,11.0,3000000.0,1.4,No,Permanent,No
+EMP01746,47.0,Marketing,2.0,10424380.0,2.8,No,Contract,Yes
+EMP01747,24.0,Marketing,1.0,12045090.0,2.6,No,Permanent,No
+EMP01748,25.0,Marketing,4.0,7285864.0,4.2,Yes,Permanent,No
+EMP01749,40.0,IT,3.0,8276409.0,4.6,Yes,Contract,Yes
+EMP01750,20.0,Customer Support,10.0,9716955.0,3.4,No,Contract,No
+EMP01751,33.0,Finance,5.0,8781520.0,1.8,Yes,Contract,Yes
+EMP01752,37.0,Finance,10.0,7340637.0,4.9,No,Permanent,No
+EMP01753,35.0,IT,5.0,7803533.0,4.4,Yes,Contract,No
+EMP01754,32.0,IT,11.0,7369752.0,4.4,Yes,Permanent,No
+EMP01755,41.0,Finance,6.0,12184623.0,4.2,No,Permanent,No
+EMP01756,20.0,IT,2.0,8081142.0,1.3,Yes,Permanent,Yes
+EMP01757,31.0,Finance,9.0,9186728.0,4.3,No,Permanent,No
+EMP01758,33.0,HR,0.0,7061214.0,3.7,No,Permanent,No
+EMP01759,38.0,Marketing,4.0,8491384.0,1.8,No,Contract,Yes
+EMP01760,58.0,IT,4.0,9478356.0,1.9,Yes,Contract,No
+EMP01761,29.0,Customer Support,5.0,7431388.0,1.1,No,Contract,No
+EMP01762,44.0,Marketing,3.0,8157641.0,1.1,Yes,Contract,No
+EMP01763,37.0,HR,6.0,8323592.0,4.7,No,Contract,No
+EMP01764,40.0,Customer Support,7.0,11111389.0,3.0,No,Permanent,No
+EMP01765,30.0,IT,11.0,12257096.0,1.5,Yes,Permanent,No
+EMP01766,27.0,Sales,8.0,6069291.0,1.7,No,Permanent,Yes
+EMP01767,45.0,Sales,5.0,7751055.0,2.0,No,Permanent,No
+EMP01768,45.0,IT,2.0,9923438.0,4.7,Yes,Contract,No
+EMP01769,24.0,Customer Support,3.0,9996125.0,4.2,Yes,Contract,No
+EMP01770,29.0,Marketing,2.0,9556581.0,3.4,Yes,Contract,No
+EMP01771,30.0,Finance,6.0,5394141.0,1.4,No,Permanent,No
+EMP01772,26.0,Sales,1.0,11848527.0,4.9,Yes,Permanent,No
+EMP01773,38.0,Operations,0.0,5640844.0,3.5,Yes,Contract,Yes
+EMP01774,20.0,HR,11.0,11961864.0,1.6,No,Permanent,No
+EMP01775,37.0,Customer Support,3.0,10206012.0,4.6,Yes,Permanent,Yes
+EMP01776,40.0,Finance,5.0,12101139.0,1.7,Yes,Contract,Yes
+EMP01777,34.0,IT,10.0,5363406.0,3.3,Yes,Permanent,No
+EMP01778,35.0,IT,0.0,5993469.0,3.1,No,Contract,Yes
+EMP01779,24.0,Operations,10.0,6320213.0,3.1,No,Permanent,No
+EMP01780,26.0,Operations,11.0,9085740.0,3.3,No,Contract,Yes
+EMP01781,32.0,HR,15.0,7692808.0,4.1,Yes,Contract,No
+EMP01782,41.0,Sales,2.0,11302494.0,3.2,Yes,Contract,No
+EMP01783,40.0,Operations,2.0,9774213.0,2.8,No,Permanent,No
+EMP01784,38.0,Customer Support,11.0,7326349.0,4.7,No,Contract,No
+EMP01785,31.0,Operations,11.0,9293064.0,2.2,Yes,Permanent,No
+EMP01786,37.0,Marketing,9.0,7378596.0,2.2,Yes,Permanent,Yes
+EMP01787,30.0,Operations,6.0,9494873.0,3.9,No,Permanent,No
+EMP01788,30.0,HR,7.0,10898542.0,3.4,Yes,Permanent,No
+EMP01789,26.0,Marketing,6.0,10615396.0,4.8,Yes,Contract,No
+EMP01790,43.0,Operations,4.0,8270459.0,1.3,No,Contract,Yes
+EMP01791,39.0,HR,0.0,4408595.0,4.6,No,Contract,Yes
+EMP01792,38.0,Finance,8.0,8000411.0,4.1,No,Contract,Yes
+EMP01793,28.0,Finance,9.0,7475321.0,2.8,No,Contract,No
+EMP01794,39.0,Marketing,5.0,7653462.0,4.0,Yes,Contract,No
+EMP01795,34.0,Sales,2.0,9934502.0,5.0,Yes,Contract,No
+EMP01796,25.0,Finance,2.0,9431921.0,5.0,Yes,Permanent,Yes
+EMP01797,20.0,Sales,5.0,8267820.0,4.7,No,Contract,Yes
+EMP01798,20.0,Finance,9.0,11201062.0,4.4,Yes,Contract,No
+EMP01799,20.0,Customer Support,3.0,7521987.0,3.5,No,Contract,No
+EMP01800,28.0,Finance,8.0,6322298.0,3.4,No,Contract,Yes
+EMP01801,39.0,Sales,0.0,,2.5,No,Permanent,Yes
+EMP01802,39.0,HR,7.0,10490995.0,3.8,Yes,Contract,No
+EMP01803,35.0,IT,2.0,6239072.0,2.4,No,Permanent,Yes
+EMP01804,40.0,Finance,6.0,9104790.0,4.3,Yes,Contract,Yes
+EMP01805,36.0,Sales,8.0,14448886.0,2.2,No,Permanent,Yes
+EMP01806,39.0,Sales,11.0,6083293.0,3.2,Yes,Contract,No
+EMP01807,36.0,Marketing,5.0,11579364.0,2.5,No,Permanent,No
+EMP01808,35.0,Finance,8.0,12204363.0,2.9,No,Permanent,No
+EMP01809,33.0,Marketing,4.0,10409984.0,1.8,No,Contract,Yes
+EMP01810,33.0,IT,8.0,12548051.0,2.9,No,Permanent,No
+EMP01811,41.0,Finance,0.0,13825222.0,3.8,Yes,Contract,Yes
+EMP01812,33.0,Operations,9.0,10963710.0,3.1,No,Permanent,No
+EMP01813,37.0,IT,9.0,6650530.0,1.2,No,Permanent,No
+EMP01814,32.0,Operations,0.0,13574848.0,4.8,Yes,Contract,No
+EMP01815,20.0,IT,6.0,8123374.0,1.4,Yes,Contract,Yes
+EMP01816,31.0,HR,11.0,9476177.0,1.2,No,Permanent,No
+EMP01817,29.0,HR,11.0,9793743.0,3.2,Yes,Permanent,No
+EMP01818,55.0,Finance,9.0,6492475.0,2.0,No,Permanent,No
+EMP01819,38.0,HR,4.0,8931595.0,2.5,Yes,Permanent,Yes
+EMP01820,40.0,Marketing,7.0,11485656.0,3.7,Yes,Permanent,Yes
+EMP01821,28.0,IT,11.0,12522313.0,4.1,No,Contract,No
+EMP01822,45.0,IT,7.0,13558205.0,1.3,Yes,Permanent,Yes
+EMP01823,35.0,Sales,0.0,3000000.0,4.2,Yes,Permanent,No
+EMP01824,22.0,HR,7.0,8602910.0,1.1,No,Contract,No
+EMP01825,32.0,Sales,3.0,7871998.0,1.9,No,Permanent,No
+EMP01826,22.0,Operations,1.0,8099519.0,3.7,Yes,Permanent,Yes
+EMP01827,41.0,Operations,13.0,12778629.0,3.6,Yes,Contract,Yes
+EMP01828,41.0,Finance,9.0,6472844.0,3.1,Yes,Permanent,No
+EMP01829,38.0,Operations,8.0,7888538.0,4.3,No,Permanent,No
+EMP01830,43.0,HR,5.0,11188043.0,2.9,Yes,Contract,No
+EMP01831,37.0,Operations,5.0,6673753.0,1.4,No,Permanent,No
+EMP01832,43.0,Sales,1.0,10499724.0,3.2,Yes,Permanent,No
+EMP01833,36.0,Sales,7.0,7582065.0,2.2,Yes,Contract,No
+EMP01834,20.0,IT,2.0,12246492.0,1.7,Yes,Permanent,No
+EMP01835,26.0,IT,6.0,10062210.0,2.1,Yes,Contract,Yes
+EMP01836,29.0,Marketing,5.0,8921970.0,2.4,No,Permanent,No
+EMP01837,32.0,HR,10.0,8198254.0,4.5,No,Permanent,No
+EMP01838,27.0,Operations,4.0,8043870.0,1.3,Yes,Contract,Yes
+EMP01839,29.0,Operations,5.0,3000000.0,2.6,Yes,Contract,No
+EMP01840,40.0,Finance,3.0,14267236.0,2.4,No,Contract,No
+EMP01841,24.0,Sales,5.0,12643070.0,4.3,No,Contract,No
+EMP01842,39.0,Customer Support,8.0,5156332.0,1.7,No,Contract,No
+EMP01843,34.0,IT,6.0,6417954.0,1.6,Yes,Contract,Yes
+EMP01844,34.0,Sales,0.0,4904370.0,3.2,Yes,Permanent,Yes
+EMP01845,37.0,IT,0.0,8762551.0,4.8,No,Contract,No
+EMP01846,30.0,HR,0.0,14074166.0,3.9,No,Contract,Yes
+EMP01847,22.0,IT,7.0,5676216.0,3.8,Yes,Permanent,No
+EMP01848,35.0,IT,7.0,11477235.0,2.2,No,Contract,No
+EMP01849,31.0,Sales,8.0,6774521.0,3.0,Yes,Contract,No
+EMP01850,51.0,Customer Support,2.0,7166601.0,2.0,Yes,Contract,Yes
+EMP01851,37.0,Operations,4.0,7354781.0,2.0,Yes,Permanent,No
+EMP01852,29.0,Sales,0.0,8990168.0,2.2,Yes,Permanent,Yes
+EMP01853,29.0,HR,3.0,4351016.0,4.1,Yes,Contract,No
+EMP01854,55.0,Marketing,13.0,7008408.0,1.4,Yes,Permanent,Yes
+EMP01855,35.0,Marketing,4.0,9488579.0,3.5,No,Contract,No
+EMP01856,42.0,Finance,3.0,4735492.0,3.2,No,Contract,No
+EMP01857,40.0,HR,0.0,9698232.0,3.2,Yes,Contract,No
+EMP01858,41.0,Customer Support,2.0,9516808.0,4.7,Yes,Contract,No
+EMP01859,20.0,Marketing,8.0,8814468.0,4.1,No,Contract,No
+EMP01860,25.0,HR,4.0,8416032.0,2.9,No,Permanent,No
+EMP01861,23.0,Sales,0.0,12293177.0,4.0,Yes,Permanent,Yes
+EMP01862,32.0,Finance,6.0,5392538.0,2.7,Yes,Permanent,No
+EMP01863,43.0,Sales,1.0,5389963.0,4.5,No,Contract,Yes
+EMP01864,36.0,Customer Support,10.0,9766554.0,3.9,Yes,Contract,No
+EMP01865,29.0,Finance,0.0,15120760.0,1.6,No,Permanent,Yes
+EMP01866,31.0,Sales,3.0,8954250.0,4.2,Yes,Contract,Yes
+EMP01867,29.0,Operations,4.0,7698145.0,2.3,Yes,Contract,Yes
+EMP01868,34.0,HR,6.0,4516834.0,4.5,Yes,Permanent,No
+EMP01869,20.0,HR,3.0,12692046.0,2.9,No,Permanent,No
+EMP01870,26.0,Marketing,4.0,9881990.0,4.9,Yes,Contract,No
+EMP01871,28.0,HR,7.0,7948488.0,2.6,No,Contract,Yes
+EMP01872,39.0,HR,13.0,11084005.0,1.5,No,Contract,Yes
+EMP01873,30.0,HR,4.0,7870324.0,2.1,No,Contract,No
+EMP01874,38.0,Sales,3.0,6226045.0,3.7,Yes,Permanent,Yes
+EMP01875,23.0,IT,9.0,7202541.0,1.9,Yes,Permanent,Yes
+EMP01876,30.0,Sales,7.0,8986342.0,1.3,No,Permanent,Yes
+EMP01877,44.0,Operations,12.0,6232819.0,2.4,Yes,Contract,No
+EMP01878,23.0,Sales,3.0,10337552.0,3.9,No,Permanent,No
+EMP01879,20.0,IT,9.0,11254197.0,2.0,Yes,Contract,No
+EMP01880,24.0,Sales,0.0,13898432.0,4.0,No,Permanent,Yes
+EMP01881,45.0,Operations,8.0,12331331.0,2.3,No,Contract,No
+EMP01882,49.0,Customer Support,9.0,12204706.0,1.5,No,Permanent,Yes
+EMP01883,31.0,Marketing,5.0,8692539.0,1.7,Yes,Contract,No
+EMP01884,31.0,Sales,0.0,6439281.0,3.2,Yes,Permanent,No
+EMP01885,21.0,Sales,0.0,12191500.0,4.2,Yes,Permanent,No
+EMP01886,30.0,Marketing,10.0,8043262.0,4.6,Yes,Permanent,No
+EMP01887,40.0,Marketing,0.0,8949588.0,1.8,No,Permanent,Yes
+EMP01888,36.0,IT,0.0,3495712.0,4.0,Yes,Permanent,No
+EMP01889,35.0,IT,6.0,6338025.0,4.8,Yes,Permanent,No
+EMP01890,47.0,Customer Support,4.0,5553197.0,4.4,No,Contract,No
+EMP01891,25.0,Sales,3.0,11236489.0,1.2,No,Contract,No
+EMP01892,33.0,Finance,8.0,8843906.0,1.8,No,Contract,No
+EMP01893,36.0,IT,0.0,8926782.0,1.4,Yes,Contract,Yes
+EMP01894,27.0,HR,10.0,6448028.0,3.2,Yes,Contract,No
+EMP01895,32.0,IT,5.0,6839108.0,4.3,No,Permanent,No
+EMP01896,45.0,Sales,2.0,7207725.0,3.2,No,Contract,No
+EMP01897,25.0,IT,1.0,11516905.0,1.1,Yes,Contract,Yes
+EMP01898,39.0,Customer Support,1.0,3755311.0,2.7,Yes,Contract,Yes
+EMP01899,32.0,IT,4.0,3805936.0,2.2,No,Permanent,Yes
+EMP01900,36.0,Sales,3.0,13105013.0,1.8,No,Permanent,No
+EMP01901,32.0,IT,3.0,9027211.0,1.0,Yes,Contract,No
+EMP01902,28.0,Operations,4.0,4611444.0,1.9,Yes,Permanent,No
+EMP01903,41.0,IT,0.0,11968759.0,2.9,No,Permanent,No
+EMP01904,41.0,Sales,2.0,6348701.0,4.4,No,Contract,No
+EMP01905,27.0,Operations,1.0,6111305.0,1.4,Yes,Contract,Yes
+EMP01906,31.0,Operations,1.0,7058037.0,3.3,Yes,Permanent,No
+EMP01907,39.0,Marketing,7.0,3000000.0,3.0,No,Permanent,No
+EMP01908,24.0,Operations,13.0,7770848.0,3.9,Yes,Contract,No
+EMP01909,41.0,Marketing,7.0,7379446.0,3.8,Yes,Contract,No
+EMP01910,30.0,IT,6.0,5368766.0,4.1,Yes,Permanent,No
+EMP01911,39.0,Customer Support,12.0,9552611.0,4.7,No,Permanent,No
+EMP01912,41.0,Marketing,2.0,7824331.0,2.2,Yes,Permanent,Yes
+EMP01913,32.0,Finance,1.0,11320516.0,3.1,No,Permanent,No
+EMP01914,25.0,IT,5.0,7067474.0,4.0,Yes,Contract,No
+EMP01915,33.0,Operations,2.0,7705273.0,1.7,No,Permanent,Yes
+EMP01916,46.0,Customer Support,2.0,11586341.0,3.2,No,Contract,No
+EMP01917,40.0,Customer Support,10.0,11194036.0,1.7,Yes,Permanent,No
+EMP01918,40.0,IT,0.0,7598442.0,4.5,Yes,Permanent,No
+EMP01919,42.0,Sales,7.0,5714801.0,2.3,No,Permanent,No
+EMP01920,45.0,Marketing,4.0,8014730.0,1.5,No,Contract,No
+EMP01921,20.0,Customer Support,7.0,7004770.0,1.2,No,Permanent,Yes
+EMP01922,45.0,Finance,5.0,5080624.0,1.6,No,Contract,No
+EMP01923,34.0,Operations,6.0,9785073.0,3.1,Yes,Permanent,No
+EMP01924,31.0,Customer Support,0.0,7746905.0,1.9,Yes,Contract,Yes
+EMP01925,26.0,Finance,4.0,7608052.0,4.5,Yes,Permanent,No
+EMP01926,36.0,Finance,4.0,5815598.0,1.5,No,Permanent,No
+EMP01927,37.0,Marketing,6.0,8737769.0,3.7,No,Permanent,No
+EMP01928,44.0,Finance,5.0,10135566.0,3.0,Yes,Permanent,Yes
+EMP01929,29.0,Finance,17.0,8521436.0,4.7,Yes,Permanent,No
+EMP01930,40.0,Operations,0.0,8833231.0,3.9,No,Permanent,No
+EMP01931,45.0,Finance,8.0,10072138.0,3.4,Yes,Permanent,No
+EMP01932,40.0,Sales,6.0,7820837.0,2.1,Yes,Contract,Yes
+EMP01933,28.0,IT,5.0,11771613.0,1.8,No,Contract,No
+EMP01934,25.0,IT,0.0,4800455.0,3.5,No,Permanent,No
+EMP01935,20.0,Finance,11.0,5168392.0,4.9,Yes,Permanent,Yes
+EMP01936,40.0,IT,0.0,12030074.0,2.8,Yes,Permanent,Yes
+EMP01937,31.0,Customer Support,12.0,6400651.0,3.0,No,Permanent,No
+EMP01938,33.0,HR,8.0,11095652.0,3.9,No,Permanent,No
+EMP01939,28.0,Marketing,5.0,8346817.0,4.4,No,Contract,No
+EMP01940,28.0,HR,7.0,8314206.0,1.4,Yes,Contract,Yes
+EMP01941,45.0,HR,6.0,9555515.0,3.9,Yes,Contract,Yes
+EMP01942,41.0,Sales,7.0,5960197.0,3.6,Yes,Contract,Yes
+EMP01943,29.0,Finance,6.0,8338184.0,2.2,Yes,Contract,No
+EMP01944,26.0,Finance,1.0,11290853.0,3.5,Yes,Contract,No
+EMP01945,36.0,Sales,2.0,10488398.0,1.9,No,Contract,No
+EMP01946,37.0,Customer Support,6.0,6997606.0,4.7,No,Contract,No
+EMP01947,22.0,Marketing,7.0,8874832.0,2.0,No,Contract,No
+EMP01948,22.0,Sales,5.0,12195107.0,2.7,Yes,Contract,Yes
+EMP01949,20.0,Operations,9.0,10049619.0,2.5,No,Permanent,Yes
+EMP01950,34.0,IT,8.0,4968173.0,4.4,Yes,Contract,Yes
+EMP01951,32.0,HR,10.0,3000000.0,4.8,Yes,Contract,No
+EMP01952,31.0,Sales,3.0,7126219.0,4.0,No,Contract,No
+EMP01953,50.0,Finance,2.0,13596545.0,2.1,Yes,Permanent,Yes
+EMP01954,29.0,Customer Support,0.0,5283558.0,3.6,No,Contract,No
+EMP01955,32.0,IT,11.0,12295913.0,4.8,Yes,Contract,Yes
+EMP01956,27.0,Customer Support,9.0,12533074.0,4.5,No,Contract,No
+EMP01957,34.0,Operations,6.0,6096657.0,1.3,Yes,Contract,No
+EMP01958,29.0,Operations,4.0,3948990.0,4.0,No,Permanent,No
+EMP01959,35.0,Operations,1.0,9417372.0,2.2,Yes,Permanent,No
+EMP01960,40.0,IT,8.0,5114278.0,4.0,Yes,Contract,Yes
+EMP01961,32.0,Operations,2.0,3000000.0,1.0,No,Permanent,Yes
+EMP01962,32.0,Sales,3.0,5399176.0,3.4,Yes,Contract,Yes
+EMP01963,35.0,Marketing,7.0,6283509.0,4.7,Yes,Contract,Yes
+EMP01964,43.0,IT,7.0,3521871.0,3.0,Yes,Contract,No
+EMP01965,22.0,Sales,9.0,9099371.0,4.1,No,Contract,No
+EMP01966,31.0,Finance,4.0,14184371.0,4.3,No,Permanent,No
+EMP01967,45.0,HR,8.0,8362110.0,1.8,No,Permanent,No
+EMP01968,36.0,Sales,8.0,5356358.0,3.1,Yes,Contract,No
+EMP01969,31.0,Finance,3.0,9449455.0,1.7,No,Contract,No
+EMP01970,49.0,IT,6.0,6966984.0,2.0,Yes,Permanent,Yes
+EMP01971,34.0,Marketing,10.0,7398190.0,3.9,Yes,Permanent,Yes
+EMP01972,27.0,Operations,5.0,7757682.0,3.3,Yes,Contract,No
+EMP01973,32.0,Finance,6.0,11229536.0,1.1,No,Contract,No
+EMP01974,30.0,Sales,1.0,3928204.0,4.0,No,Contract,No
+EMP01975,34.0,Finance,9.0,6209177.0,4.9,Yes,Contract,No
+EMP01976,43.0,Finance,5.0,9583203.0,3.0,Yes,Permanent,Yes
+EMP01977,39.0,Finance,5.0,12931782.0,2.2,Yes,Permanent,Yes
+EMP01978,35.0,Operations,14.0,6883517.0,1.1,Yes,Contract,Yes
+EMP01979,20.0,Sales,10.0,6018975.0,2.9,No,Permanent,No
+EMP01980,20.0,Customer Support,0.0,11710285.0,3.5,No,Permanent,No
+EMP01981,48.0,Operations,2.0,10932452.0,1.0,Yes,Contract,No
+EMP01982,46.0,Customer Support,9.0,10118038.0,2.5,No,Permanent,No
+EMP01983,25.0,IT,4.0,8708696.0,4.2,Yes,Contract,No
+EMP01984,36.0,IT,5.0,12017599.0,3.9,Yes,Contract,No
+EMP01985,34.0,Sales,7.0,3000000.0,3.4,No,Permanent,No
+EMP01986,44.0,Sales,8.0,8270323.0,3.7,Yes,Contract,Yes
+EMP01987,33.0,Finance,3.0,11743852.0,1.6,No,Permanent,No
+EMP01988,31.0,HR,5.0,7243245.0,3.9,Yes,Permanent,No
+EMP01989,37.0,Marketing,7.0,9479033.0,3.0,Yes,Permanent,No
+EMP01990,38.0,Finance,6.0,11487977.0,3.6,Yes,Contract,Yes
+EMP01991,33.0,HR,3.0,8247450.0,1.8,Yes,Contract,No
+EMP01992,33.0,Marketing,3.0,3000000.0,4.6,Yes,Contract,Yes
+EMP01993,33.0,Operations,10.0,9157051.0,2.4,Yes,Contract,No
+EMP01994,39.0,IT,7.0,12624352.0,1.5,Yes,Permanent,No
+EMP01995,36.0,Marketing,2.0,11348715.0,5.0,Yes,Contract,No
+EMP01996,28.0,Finance,2.0,8013614.0,4.5,No,Permanent,No
+EMP01997,24.0,Marketing,14.0,7982658.0,4.2,Yes,Permanent,Yes
+EMP01998,46.0,Finance,14.0,9892158.0,3.1,No,Permanent,No
+EMP01999,21.0,HR,10.0,5309826.0,2.2,Yes,Contract,No
+EMP02000,20.0,Customer Support,9.0,8052310.0,1.4,Yes,Contract,No
+EMP02001,33.0,Operations,9.0,10123194.0,1.0,No,Contract,No
+EMP02002,28.0,Operations,10.0,9955160.0,1.4,No,Permanent,No
+EMP02003,41.0,Marketing,1.0,7779229.0,1.2,No,Permanent,No
+EMP02004,34.0,IT,6.0,6074211.0,1.8,Yes,Permanent,No
+EMP02005,32.0,Sales,5.0,9450729.0,1.4,No,Contract,No
+EMP02006,31.0,HR,2.0,5765388.0,3.9,Yes,Contract,Yes
+EMP02007,24.0,IT,5.0,3000000.0,4.4,Yes,Permanent,Yes
+EMP02008,31.0,Sales,4.0,13451744.0,2.5,Yes,Permanent,Yes
+EMP02009,30.0,Operations,2.0,7258855.0,1.9,Yes,Contract,No
+EMP02010,27.0,HR,6.0,4251533.0,3.6,Yes,Permanent,No
+EMP02011,33.0,Operations,10.0,5112083.0,4.0,No,Contract,No
+EMP02012,39.0,Customer Support,11.0,7891899.0,4.5,No,Permanent,No
+EMP02013,24.0,Customer Support,6.0,9933723.0,4.6,Yes,Permanent,No
+EMP02014,37.0,HR,12.0,3000000.0,4.5,No,Permanent,No
+EMP02015,41.0,Sales,9.0,8390564.0,1.5,No,Permanent,Yes
+EMP02016,36.0,Finance,6.0,6160138.0,2.3,No,Permanent,No
+EMP02017,38.0,Customer Support,9.0,7479725.0,2.2,No,Permanent,No
+EMP02018,30.0,Operations,3.0,4758683.0,3.7,No,Permanent,No
+EMP02019,41.0,Marketing,11.0,9250129.0,1.4,Yes,Permanent,No
+EMP02020,32.0,Operations,4.0,5159613.0,3.7,Yes,Contract,Yes
+EMP02021,41.0,IT,4.0,7181030.0,2.9,Yes,Contract,No
+EMP02022,30.0,IT,4.0,14344450.0,4.3,No,Contract,No
+EMP02023,27.0,Sales,14.0,5715489.0,3.5,No,Contract,No
+EMP02024,28.0,IT,11.0,13849390.0,3.6,No,Permanent,No
+EMP02025,34.0,HR,8.0,10113731.0,1.1,Yes,Permanent,Yes
+EMP02026,47.0,HR,10.0,8775424.0,1.9,No,Permanent,No
+EMP02027,47.0,Sales,12.0,11832358.0,1.7,Yes,Contract,No
+EMP02028,26.0,IT,8.0,11576806.0,1.7,Yes,Contract,Yes
+EMP02029,37.0,HR,4.0,12322267.0,2.8,Yes,Contract,No
+EMP02030,20.0,Sales,8.0,3488682.0,4.7,Yes,Contract,No
+EMP02031,36.0,Customer Support,0.0,12646168.0,2.6,Yes,Contract,No
+EMP02032,29.0,IT,2.0,11541428.0,4.6,Yes,Permanent,Yes
+EMP02033,34.0,Operations,7.0,9781763.0,1.0,Yes,Contract,No
+EMP02034,36.0,Customer Support,10.0,10087945.0,2.9,No,Permanent,No
+EMP02035,23.0,Customer Support,8.0,13587356.0,4.2,No,Permanent,No
+EMP02036,43.0,Operations,4.0,9483301.0,1.1,Yes,Contract,Yes
+EMP02037,45.0,Finance,10.0,6719336.0,1.5,No,Permanent,No
+EMP02038,35.0,HR,5.0,11314607.0,3.2,Yes,Contract,No
+EMP02039,36.0,Finance,1.0,7006553.0,1.8,Yes,Contract,No
+EMP02040,32.0,Finance,6.0,6007608.0,3.4,Yes,Permanent,No
+EMP02041,44.0,IT,8.0,10585603.0,1.7,Yes,Contract,No
+EMP02042,50.0,HR,9.0,8070503.0,4.6,Yes,Permanent,Yes
+EMP02043,41.0,IT,8.0,11949366.0,4.1,Yes,Contract,No
+EMP02044,42.0,Customer Support,1.0,13182916.0,4.1,Yes,Contract,Yes
+EMP02045,26.0,IT,14.0,8780941.0,2.4,Yes,Permanent,No
+EMP02046,21.0,IT,2.0,11874930.0,3.1,Yes,Contract,No
+EMP02047,28.0,Finance,0.0,14969190.0,1.0,No,Contract,Yes
+EMP02048,27.0,IT,8.0,6920606.0,3.6,Yes,Permanent,No
+EMP02049,31.0,Finance,0.0,9667436.0,1.5,Yes,Permanent,Yes
+EMP02050,25.0,Customer Support,15.0,7584430.0,4.0,No,Contract,No
+EMP02051,42.0,Finance,12.0,9363037.0,1.2,Yes,Contract,No
+EMP02052,49.0,HR,2.0,10440134.0,2.9,Yes,Permanent,No
+EMP02053,27.0,IT,11.0,6949731.0,3.5,Yes,Contract,Yes
+EMP02054,35.0,HR,6.0,7238585.0,2.7,No,Contract,No
+EMP02055,31.0,Marketing,8.0,6039660.0,3.4,No,Contract,No
+EMP02056,30.0,Finance,16.0,10070286.0,2.7,Yes,Permanent,No
+EMP02057,51.0,Customer Support,5.0,7049654.0,2.3,Yes,Permanent,Yes
+EMP02058,37.0,Finance,0.0,7389382.0,4.3,Yes,Permanent,Yes
+EMP02059,32.0,Customer Support,4.0,3000000.0,1.8,No,Contract,No
+EMP02060,41.0,Marketing,3.0,11598915.0,4.1,No,Contract,No
+EMP02061,36.0,HR,9.0,12024584.0,3.4,No,Contract,No
+EMP02062,21.0,Finance,11.0,8384006.0,2.9,No,Permanent,Yes
+EMP02063,36.0,Finance,6.0,7548437.0,3.5,No,Permanent,No
+EMP02064,49.0,Sales,6.0,6286653.0,4.5,No,Contract,No
+EMP02065,37.0,IT,3.0,8188250.0,2.0,No,Contract,Yes
+EMP02066,23.0,Finance,4.0,5611746.0,4.0,No,Permanent,No
+EMP02067,27.0,HR,6.0,8797639.0,4.5,No,Contract,No
+EMP02068,28.0,Customer Support,5.0,8154450.0,1.7,No,Permanent,No
+EMP02069,35.0,Customer Support,4.0,6985491.0,3.2,No,Permanent,Yes
+EMP02070,33.0,Sales,13.0,6641356.0,3.9,Yes,Permanent,Yes
+EMP02071,31.0,Sales,6.0,12570191.0,3.1,No,Contract,No
+EMP02072,30.0,Customer Support,7.0,8240196.0,3.6,Yes,Permanent,No
+EMP02073,60.0,IT,9.0,9544058.0,3.9,No,Permanent,No
+EMP02074,20.0,Marketing,0.0,8691290.0,3.9,No,Contract,No
+EMP02075,34.0,Operations,7.0,7889933.0,4.8,Yes,Permanent,Yes
+EMP02076,43.0,Marketing,2.0,8535574.0,2.8,Yes,Permanent,No
+EMP02077,20.0,IT,3.0,12407645.0,1.3,Yes,Permanent,Yes
+EMP02078,37.0,IT,9.0,11610633.0,1.4,Yes,Contract,Yes
+EMP02079,41.0,Operations,2.0,9221715.0,1.6,Yes,Permanent,Yes
+EMP02080,37.0,Finance,8.0,9043898.0,3.3,No,Contract,Yes
+EMP02081,37.0,Sales,10.0,7197219.0,3.4,No,Permanent,No
+EMP02082,39.0,IT,6.0,7216660.0,2.8,Yes,Contract,Yes
+EMP02083,25.0,Finance,6.0,6755543.0,4.5,Yes,Permanent,No
+EMP02084,51.0,Marketing,5.0,5591098.0,4.1,Yes,Permanent,No
+EMP02085,26.0,IT,2.0,11535990.0,4.2,No,Contract,No
+EMP02086,20.0,Sales,0.0,8969865.0,1.2,Yes,Permanent,No
+EMP02087,39.0,Finance,11.0,9137937.0,4.2,No,Contract,No
+EMP02088,48.0,HR,0.0,12722744.0,4.4,Yes,Permanent,Yes
+EMP02089,37.0,Sales,4.0,3856490.0,4.8,No,Permanent,No
+EMP02090,28.0,HR,5.0,10129836.0,1.3,Yes,Permanent,No
+EMP02091,32.0,Marketing,0.0,15230133.0,2.5,No,Contract,No
+EMP02092,31.0,Sales,12.0,9741124.0,3.8,Yes,Permanent,Yes
+EMP02093,30.0,Customer Support,2.0,16476513.0,4.8,No,Permanent,No
+EMP02094,32.0,Operations,4.0,12053121.0,2.2,No,Permanent,Yes
+EMP02095,42.0,HR,7.0,9531597.0,4.2,Yes,Permanent,Yes
+EMP02096,33.0,Marketing,4.0,7909179.0,4.0,No,Permanent,No
+EMP02097,39.0,Finance,1.0,12648200.0,3.3,No,Permanent,No
+EMP02098,35.0,Marketing,5.0,8194802.0,4.1,Yes,Contract,No
+EMP02099,40.0,Operations,2.0,7758726.0,3.5,Yes,Permanent,No
+EMP02100,33.0,Customer Support,6.0,10997867.0,4.5,No,Contract,No
+EMP02101,24.0,Sales,7.0,7343414.0,3.3,No,Contract,No
+EMP02102,45.0,Customer Support,0.0,8559083.0,1.4,Yes,Contract,No
+EMP02103,35.0,Operations,6.0,12171474.0,3.9,Yes,Permanent,No
+EMP02104,30.0,HR,4.0,5387491.0,3.0,Yes,Contract,Yes
+EMP02105,41.0,Operations,6.0,9779241.0,3.7,Yes,Permanent,No
+EMP02106,47.0,IT,3.0,4809451.0,3.7,Yes,Contract,Yes
+EMP02107,41.0,Operations,0.0,7226821.0,2.7,Yes,Permanent,No
+EMP02108,35.0,Operations,6.0,9689592.0,2.2,No,Permanent,No
+EMP02109,20.0,Finance,0.0,9052655.0,3.5,Yes,Contract,Yes
+EMP02110,36.0,IT,9.0,7039024.0,1.6,Yes,Contract,Yes
+EMP02111,36.0,Sales,2.0,10686929.0,2.6,Yes,Contract,No
+EMP02112,33.0,Finance,6.0,7694952.0,3.4,Yes,Contract,No
+EMP02113,38.0,Sales,8.0,6519350.0,4.7,No,Contract,No
+EMP02114,43.0,Finance,4.0,8683784.0,4.4,No,Contract,No
+EMP02115,39.0,Marketing,2.0,6538973.0,2.6,No,Contract,Yes
+EMP02116,32.0,Marketing,7.0,5887680.0,1.4,Yes,Contract,No
+EMP02117,29.0,Finance,5.0,8838024.0,2.9,No,Permanent,No
+EMP02118,35.0,Sales,9.0,12370475.0,3.6,No,Contract,No
+EMP02119,34.0,HR,4.0,7492441.0,2.2,Yes,Permanent,No
+EMP02120,44.0,Finance,6.0,12271947.0,3.0,Yes,Permanent,Yes
+EMP02121,30.0,Marketing,4.0,6631268.0,2.4,No,Contract,No
+EMP02122,36.0,Operations,4.0,7902377.0,2.5,No,Contract,No
+EMP02123,50.0,IT,11.0,10549749.0,1.7,No,Contract,No
+EMP02124,22.0,IT,0.0,7222175.0,2.5,No,Permanent,No
+EMP02125,35.0,Customer Support,3.0,8663500.0,1.4,Yes,Permanent,Yes
+EMP02126,33.0,Customer Support,6.0,4590354.0,1.6,Yes,Contract,Yes
+EMP02127,36.0,Sales,0.0,6428592.0,4.7,No,Contract,No
+EMP02128,44.0,Marketing,1.0,8468757.0,4.7,Yes,Contract,Yes
+EMP02129,29.0,Sales,4.0,6970122.0,3.3,Yes,Contract,Yes
+EMP02130,24.0,HR,0.0,9564651.0,3.7,Yes,Contract,No
+EMP02131,39.0,Marketing,10.0,10551731.0,1.6,No,Contract,No
+EMP02132,34.0,HR,6.0,5812549.0,4.4,No,Contract,No
+EMP02133,32.0,Operations,4.0,12596373.0,3.9,No,Permanent,No
+EMP02134,38.0,Customer Support,12.0,8393184.0,2.4,No,Contract,No
+EMP02135,39.0,Marketing,2.0,5451964.0,3.8,No,Contract,No
+EMP02136,32.0,Customer Support,2.0,8820079.0,4.1,No,Permanent,No
+EMP02137,40.0,Operations,7.0,8448375.0,4.4,No,Contract,No
+EMP02138,32.0,Operations,1.0,6006980.0,3.3,Yes,Contract,No
+EMP02139,46.0,HR,15.0,7509520.0,2.2,Yes,Contract,No
+EMP02140,20.0,Sales,9.0,11239255.0,2.1,Yes,Contract,Yes
+EMP02141,43.0,Sales,4.0,7763457.0,2.1,No,Contract,No
+EMP02142,22.0,Operations,10.0,12322398.0,1.0,No,Contract,No
+EMP02143,33.0,Finance,8.0,4893937.0,2.8,No,Contract,Yes
+EMP02144,21.0,Sales,15.0,4986524.0,3.2,Yes,Contract,No
+EMP02145,22.0,Customer Support,8.0,4072365.0,4.1,Yes,Permanent,No
+EMP02146,31.0,Operations,12.0,3000000.0,2.4,Yes,Contract,No
+EMP02147,24.0,HR,7.0,4482935.0,3.0,Yes,Contract,No
+EMP02148,32.0,Customer Support,0.0,14099883.0,2.3,Yes,Contract,No
+EMP02149,35.0,Marketing,3.0,12299282.0,1.2,Yes,Contract,Yes
+EMP02150,42.0,Operations,16.0,9133552.0,1.7,Yes,Permanent,Yes
+EMP02151,30.0,Operations,3.0,12015019.0,1.3,Yes,Permanent,No
+EMP02152,39.0,IT,0.0,9885081.0,1.2,No,Contract,No
+EMP02153,31.0,Marketing,0.0,3000000.0,1.0,No,Contract,Yes
+EMP02154,44.0,IT,0.0,8420760.0,1.1,Yes,Contract,Yes
+EMP02155,40.0,IT,0.0,7250131.0,2.8,Yes,Permanent,Yes
+EMP02156,47.0,Finance,12.0,4240424.0,4.9,Yes,Permanent,No
+EMP02157,41.0,Sales,2.0,11285266.0,3.7,Yes,Permanent,No
+EMP02158,28.0,Customer Support,5.0,9676585.0,2.8,Yes,Contract,No
+EMP02159,32.0,Customer Support,6.0,9528042.0,1.8,No,Contract,No
+EMP02160,36.0,IT,7.0,7929238.0,3.0,No,Contract,No
+EMP02161,41.0,Finance,8.0,8205217.0,3.6,Yes,Permanent,Yes
+EMP02162,35.0,Operations,6.0,8254811.0,3.7,No,Permanent,No
+EMP02163,46.0,HR,4.0,9290373.0,3.5,No,Permanent,No
+EMP02164,32.0,Sales,0.0,11079511.0,3.0,Yes,Permanent,Yes
+EMP02165,29.0,IT,6.0,11111328.0,1.8,Yes,Contract,Yes
+EMP02166,28.0,Marketing,4.0,8173374.0,4.8,Yes,Contract,No
+EMP02167,41.0,HR,16.0,7439005.0,4.1,Yes,Permanent,No
+EMP02168,49.0,Customer Support,2.0,8592444.0,1.3,No,Permanent,No
+EMP02169,32.0,Customer Support,13.0,6894307.0,2.5,Yes,Contract,No
+EMP02170,53.0,IT,4.0,9743052.0,3.7,No,Permanent,No
+EMP02171,25.0,Sales,9.0,10364337.0,4.7,No,Contract,No
+EMP02172,36.0,Marketing,0.0,6502463.0,4.9,No,Contract,No
+EMP02173,31.0,HR,7.0,7178256.0,2.1,Yes,Contract,No
+EMP02174,26.0,Operations,0.0,8298324.0,4.1,No,Contract,No
+EMP02175,44.0,Marketing,3.0,7182522.0,4.1,Yes,Permanent,No
+EMP02176,37.0,IT,8.0,8196861.0,1.9,Yes,Contract,No
+EMP02177,45.0,Customer Support,7.0,7897327.0,2.4,Yes,Contract,No
+EMP02178,35.0,Operations,8.0,11763233.0,4.2,No,Permanent,No
+EMP02179,37.0,HR,5.0,5803454.0,2.5,Yes,Contract,No
+EMP02180,42.0,Sales,6.0,13436807.0,2.9,No,Permanent,No
+EMP02181,35.0,Finance,4.0,6465845.0,2.3,Yes,Permanent,No
+EMP02182,36.0,Finance,8.0,15820328.0,3.4,No,Permanent,No
+EMP02183,45.0,Marketing,7.0,10662927.0,4.6,No,Contract,No
+EMP02184,39.0,Finance,11.0,3000000.0,4.2,No,Permanent,No
+EMP02185,30.0,HR,11.0,7945777.0,3.8,No,Permanent,No
+EMP02186,44.0,Customer Support,7.0,6755271.0,2.5,No,Contract,No
+EMP02187,29.0,IT,3.0,10432534.0,4.3,Yes,Permanent,Yes
+EMP02188,43.0,IT,14.0,8663635.0,2.8,No,Permanent,No
+EMP02189,37.0,Finance,6.0,6758963.0,2.5,Yes,Permanent,Yes
+EMP02190,30.0,Finance,3.0,9663773.0,1.7,No,Contract,Yes
+EMP02191,47.0,IT,4.0,7776254.0,2.6,Yes,Contract,No
+EMP02192,37.0,IT,6.0,10539821.0,3.9,No,Contract,No
+EMP02193,35.0,Customer Support,11.0,5180974.0,1.6,Yes,Permanent,Yes
+EMP02194,24.0,Customer Support,11.0,4251898.0,2.7,Yes,Contract,No
+EMP02195,26.0,Marketing,1.0,11626296.0,2.7,No,Contract,No
+EMP02196,23.0,HR,8.0,6514370.0,1.6,Yes,Contract,No
+EMP02197,29.0,HR,1.0,14158903.0,3.0,Yes,Permanent,Yes
+EMP02198,39.0,IT,12.0,7505249.0,2.0,No,Permanent,No
+EMP02199,51.0,Customer Support,4.0,10763567.0,2.0,Yes,Contract,Yes
+EMP02200,33.0,Sales,5.0,8404996.0,4.6,No,Contract,No
+EMP02201,43.0,Finance,6.0,5796226.0,4.1,Yes,Permanent,Yes
+EMP02202,35.0,IT,3.0,9817188.0,4.6,Yes,Contract,No
+EMP02203,38.0,Operations,5.0,5742240.0,3.0,Yes,Contract,No
+EMP02204,31.0,Sales,8.0,6754986.0,4.9,Yes,Contract,Yes
+EMP02205,23.0,Sales,6.0,9543432.0,3.1,Yes,Contract,No
+EMP02206,45.0,Customer Support,2.0,7923846.0,3.7,No,Permanent,No
+EMP02207,37.0,Finance,3.0,11423514.0,1.3,Yes,Contract,Yes
+EMP02208,29.0,HR,14.0,3161780.0,2.9,No,Permanent,Yes
+EMP02209,20.0,Operations,5.0,5307167.0,3.2,Yes,Permanent,No
+EMP02210,36.0,Customer Support,2.0,15020284.0,1.5,Yes,Contract,No
+EMP02211,40.0,HR,12.0,14426452.0,4.9,Yes,Contract,No
+EMP02212,40.0,Customer Support,2.0,5743260.0,4.5,Yes,Permanent,Yes
+EMP02213,52.0,IT,5.0,15038745.0,1.3,No,Contract,Yes
+EMP02214,36.0,Marketing,8.0,8706793.0,2.3,Yes,Contract,No
+EMP02215,39.0,Sales,7.0,5688283.0,3.9,No,Contract,No
+EMP02216,32.0,Sales,7.0,7212299.0,2.0,No,Contract,No
+EMP02217,39.0,Sales,5.0,5144434.0,4.5,No,Contract,No
+EMP02218,20.0,Finance,14.0,6094148.0,1.5,Yes,Contract,No
+EMP02219,39.0,Operations,3.0,10121994.0,4.3,No,Permanent,No
+EMP02220,37.0,Operations,1.0,12635633.0,4.6,No,Permanent,No
+EMP02221,50.0,Marketing,9.0,10527842.0,3.1,No,Contract,No
+EMP02222,33.0,Customer Support,3.0,6560651.0,1.3,No,Contract,No
+EMP02223,31.0,Marketing,3.0,10087155.0,2.6,No,Permanent,No
+EMP02224,38.0,Marketing,3.0,6722127.0,3.1,No,Contract,No
+EMP02225,38.0,HR,2.0,7950905.0,4.4,Yes,Contract,Yes
+EMP02226,40.0,Finance,5.0,3000000.0,5.0,Yes,Permanent,No
+EMP02227,48.0,Finance,13.0,10992775.0,4.4,No,Contract,No
+EMP02228,43.0,Operations,8.0,5485796.0,2.4,No,Permanent,No
+EMP02229,25.0,Finance,8.0,7612326.0,1.1,Yes,Permanent,No
+EMP02230,24.0,Sales,0.0,12049727.0,4.7,No,Permanent,No
+EMP02231,40.0,Marketing,4.0,9171183.0,1.8,No,Permanent,No
+EMP02232,36.0,IT,2.0,10902392.0,2.8,Yes,Contract,No
+EMP02233,22.0,Sales,2.0,9484318.0,3.9,No,Permanent,No
+EMP02234,45.0,Marketing,13.0,11304481.0,2.5,Yes,Contract,No
+EMP02235,40.0,Operations,5.0,6379940.0,4.7,No,Contract,No
+EMP02236,30.0,IT,5.0,5700218.0,2.5,No,Permanent,No
+EMP02237,32.0,IT,7.0,5760666.0,1.8,Yes,Permanent,Yes
+EMP02238,33.0,IT,3.0,4244407.0,2.4,Yes,Permanent,No
+EMP02239,20.0,Finance,11.0,12548161.0,2.1,No,Contract,Yes
+EMP02240,23.0,Operations,13.0,12558030.0,2.2,Yes,Permanent,No
+EMP02241,41.0,Operations,0.0,10574095.0,3.0,Yes,Contract,Yes
+EMP02242,29.0,Marketing,9.0,10488923.0,4.1,No,Permanent,Yes
+EMP02243,40.0,IT,2.0,10161335.0,2.7,No,Contract,No
+EMP02244,42.0,Marketing,11.0,7660423.0,3.4,No,Contract,No
+EMP02245,31.0,HR,0.0,3000256.0,2.7,Yes,Permanent,No
+EMP02246,39.0,Customer Support,3.0,9689196.0,1.7,No,Contract,No
+EMP02247,31.0,Finance,14.0,10089967.0,3.1,Yes,Permanent,No
+EMP02248,39.0,HR,0.0,14063280.0,2.5,No,Permanent,No
+EMP02249,31.0,Marketing,7.0,9336291.0,2.3,Yes,Permanent,Yes
+EMP02250,26.0,Sales,5.0,8236345.0,3.0,Yes,Contract,No
+EMP02251,20.0,HR,3.0,7605684.0,3.5,Yes,Contract,Yes
+EMP02252,37.0,Marketing,8.0,9164360.0,3.4,No,Permanent,No
+EMP02253,50.0,Marketing,2.0,12654003.0,3.8,No,Contract,No
+EMP02254,48.0,HR,8.0,4394067.0,4.8,No,Contract,No
+EMP02255,20.0,Customer Support,7.0,11625175.0,1.2,Yes,Permanent,Yes
+EMP02256,20.0,Customer Support,0.0,4727511.0,4.4,Yes,Contract,Yes
+EMP02257,34.0,Marketing,12.0,8477829.0,1.2,Yes,Permanent,Yes
+EMP02258,45.0,Finance,11.0,5039258.0,4.4,No,Contract,No
+EMP02259,25.0,Customer Support,10.0,15829441.0,3.3,Yes,Contract,No
+EMP02260,46.0,Finance,9.0,11698040.0,2.2,No,Permanent,Yes
+EMP02261,20.0,Finance,5.0,9016489.0,4.2,Yes,Permanent,No
+EMP02262,29.0,Marketing,6.0,6400939.0,3.6,Yes,Contract,No
+EMP02263,32.0,Marketing,3.0,12424822.0,2.0,Yes,Permanent,Yes
+EMP02264,33.0,Finance,7.0,11904724.0,1.5,No,Permanent,Yes
+EMP02265,29.0,Customer Support,6.0,7876467.0,1.2,Yes,Contract,Yes
+EMP02266,31.0,IT,8.0,6902028.0,4.4,Yes,Contract,No
+EMP02267,24.0,Finance,12.0,8801741.0,3.4,Yes,Permanent,No
+EMP02268,38.0,Operations,11.0,7427130.0,2.5,Yes,Contract,Yes
+EMP02269,27.0,Customer Support,6.0,8492403.0,4.3,Yes,Permanent,Yes
+EMP02270,48.0,Sales,1.0,11942210.0,3.7,Yes,Contract,No
+EMP02271,32.0,IT,10.0,8070016.0,2.3,No,Contract,Yes
+EMP02272,40.0,Marketing,7.0,7649573.0,4.5,Yes,Contract,No
+EMP02273,26.0,Finance,3.0,7012968.0,3.8,No,Permanent,No
+EMP02274,42.0,Customer Support,8.0,11449781.0,2.2,Yes,Permanent,No
+EMP02275,35.0,IT,5.0,10762469.0,3.6,No,Contract,No
+EMP02276,36.0,Finance,5.0,9146119.0,1.4,Yes,Permanent,No
+EMP02277,29.0,Marketing,3.0,11200763.0,1.1,Yes,Permanent,Yes
+EMP02278,37.0,Customer Support,7.0,4093049.0,2.9,No,Contract,No
+EMP02279,32.0,IT,12.0,11809160.0,3.1,No,Permanent,No
+EMP02280,40.0,Marketing,0.0,8586649.0,3.6,Yes,Contract,No
+EMP02281,29.0,IT,5.0,10933533.0,2.2,No,Permanent,No
+EMP02282,22.0,Marketing,4.0,10390374.0,1.7,Yes,Contract,Yes
+EMP02283,28.0,Finance,9.0,9208756.0,1.4,Yes,Permanent,Yes
+EMP02284,23.0,IT,7.0,12021003.0,2.7,Yes,Permanent,No
+EMP02285,36.0,Finance,7.0,6204069.0,2.9,No,Permanent,No
+EMP02286,33.0,Finance,8.0,8070321.0,3.0,No,Permanent,No
+EMP02287,38.0,Marketing,7.0,11993203.0,3.3,No,Contract,No
+EMP02288,36.0,Marketing,0.0,9123673.0,3.0,No,Permanent,Yes
+EMP02289,30.0,Marketing,7.0,10569770.0,2.1,No,Contract,No
+EMP02290,50.0,Customer Support,1.0,6621443.0,1.8,No,Contract,Yes
+EMP02291,40.0,Marketing,10.0,12714490.0,4.8,Yes,Contract,No
+EMP02292,31.0,Operations,5.0,6256004.0,2.4,Yes,Permanent,Yes
+EMP02293,36.0,Finance,5.0,7834733.0,2.3,Yes,Permanent,Yes
+EMP02294,45.0,IT,0.0,11320037.0,2.1,Yes,Contract,No
+EMP02295,54.0,Marketing,10.0,11222680.0,4.4,Yes,Contract,No
+EMP02296,34.0,Finance,6.0,5076802.0,1.5,Yes,Permanent,Yes
+EMP02297,51.0,Sales,1.0,6831514.0,4.0,Yes,Permanent,Yes
+EMP02298,29.0,HR,8.0,7585264.0,1.5,Yes,Contract,No
+EMP02299,34.0,Finance,13.0,10086422.0,3.4,No,Permanent,No
+EMP02300,21.0,HR,2.0,6325457.0,1.5,No,Permanent,No
+EMP02301,27.0,Operations,4.0,10907309.0,1.8,No,Permanent,Yes
+EMP02302,33.0,Customer Support,5.0,9944216.0,1.8,No,Permanent,Yes
+EMP02303,43.0,HR,6.0,6762547.0,2.6,Yes,Permanent,No
+EMP02304,37.0,Customer Support,0.0,4302355.0,3.0,No,Permanent,No
+EMP02305,31.0,Operations,2.0,7467775.0,3.7,Yes,Contract,No
+EMP02306,43.0,IT,3.0,5560859.0,4.6,Yes,Permanent,No
+EMP02307,40.0,Finance,2.0,8588004.0,4.8,Yes,Contract,No
+EMP02308,33.0,Sales,6.0,14136398.0,4.7,Yes,Permanent,No
+EMP02309,33.0,IT,0.0,6693287.0,1.7,Yes,Contract,Yes
+EMP02310,26.0,HR,4.0,8993251.0,3.1,Yes,Contract,No
+EMP02311,48.0,Finance,9.0,6610114.0,3.4,Yes,Contract,No
+EMP02312,37.0,IT,4.0,7275066.0,3.4,No,Permanent,No
+EMP02313,28.0,Finance,0.0,5813270.0,1.5,No,Permanent,No
+EMP02314,37.0,Operations,7.0,8252022.0,2.7,Yes,Contract,Yes
+EMP02315,44.0,Customer Support,1.0,6000037.0,3.0,Yes,Permanent,Yes
+EMP02316,46.0,IT,4.0,8605916.0,2.1,Yes,Contract,No
+EMP02317,21.0,Operations,0.0,5709556.0,1.9,No,Contract,Yes
+EMP02318,22.0,Finance,3.0,10522369.0,4.0,Yes,Permanent,No
+EMP02319,29.0,Finance,2.0,6038887.0,1.4,Yes,Permanent,No
+EMP02320,34.0,Finance,5.0,12258321.0,4.1,No,Permanent,No
+EMP02321,24.0,Operations,4.0,5711875.0,1.1,Yes,Contract,No
+EMP02322,41.0,Finance,9.0,7716519.0,2.7,No,Permanent,Yes
+EMP02323,38.0,Finance,5.0,3000000.0,4.0,No,Permanent,No
+EMP02324,30.0,Marketing,2.0,11151675.0,3.4,No,Contract,No
+EMP02325,44.0,Customer Support,3.0,6626819.0,1.3,No,Permanent,Yes
+EMP02326,40.0,Sales,5.0,10332910.0,2.6,No,Contract,No
+EMP02327,25.0,HR,5.0,6516924.0,1.9,No,Contract,No
+EMP02328,34.0,Operations,5.0,11607549.0,3.2,No,Permanent,No
+EMP02329,39.0,Sales,2.0,13925359.0,2.1,No,Permanent,No
+EMP02330,39.0,Marketing,4.0,7341622.0,1.1,No,Contract,No
+EMP02331,28.0,Marketing,1.0,10016553.0,4.1,No,Permanent,No
+EMP02332,42.0,Finance,9.0,6935245.0,2.0,No,Permanent,No
+EMP02333,41.0,Sales,6.0,11497062.0,4.8,Yes,Permanent,No
+EMP02334,34.0,IT,0.0,8729017.0,4.8,Yes,Permanent,Yes
+EMP02335,24.0,Sales,5.0,9333319.0,3.2,No,Permanent,No
+EMP02336,34.0,HR,0.0,3706685.0,3.2,Yes,Contract,No
+EMP02337,36.0,IT,7.0,6138055.0,4.7,Yes,Contract,No
+EMP02338,33.0,Customer Support,6.0,9901447.0,4.7,No,Contract,No
+EMP02339,31.0,Operations,11.0,8401255.0,2.5,No,Contract,No
+EMP02340,38.0,Sales,9.0,4950917.0,3.4,Yes,Permanent,No
+EMP02341,20.0,Customer Support,5.0,8641759.0,3.1,No,Contract,No
+EMP02342,40.0,Operations,8.0,9975535.0,2.7,No,Contract,Yes
+EMP02343,32.0,Marketing,4.0,7813214.0,2.4,Yes,Permanent,No
+EMP02344,35.0,HR,0.0,7914442.0,2.5,Yes,Permanent,No
+EMP02345,30.0,Sales,12.0,9869785.0,1.3,Yes,Permanent,No
+EMP02346,22.0,Sales,12.0,7933781.0,3.8,Yes,Contract,No
+EMP02347,29.0,Finance,0.0,7631802.0,2.4,No,Permanent,Yes
+EMP02348,28.0,HR,9.0,9576377.0,1.1,No,Contract,Yes
+EMP02349,46.0,Customer Support,6.0,6038696.0,2.9,Yes,Permanent,No
+EMP02350,42.0,Customer Support,3.0,9749144.0,4.4,Yes,Permanent,No
+EMP02351,28.0,IT,5.0,7251057.0,2.3,No,Permanent,No
+EMP02352,24.0,Finance,3.0,6882908.0,3.6,Yes,Contract,No
+EMP02353,40.0,IT,6.0,8731599.0,3.7,Yes,Contract,No
+EMP02354,21.0,HR,7.0,5073434.0,2.3,No,Contract,No
+EMP02355,29.0,Marketing,5.0,11402133.0,3.3,Yes,Contract,No
+EMP02356,42.0,Customer Support,9.0,5584841.0,1.3,No,Permanent,No
+EMP02357,31.0,Sales,8.0,4770611.0,1.7,No,Contract,Yes
+EMP02358,36.0,Sales,5.0,11803080.0,2.8,Yes,Contract,No
+EMP02359,42.0,Marketing,9.0,3000000.0,3.1,No,Contract,No
+EMP02360,24.0,HR,11.0,4634995.0,2.6,Yes,Permanent,Yes
+EMP02361,36.0,IT,2.0,3000000.0,3.9,No,Permanent,No
+EMP02362,46.0,IT,6.0,4912012.0,1.3,No,Permanent,No
+EMP02363,20.0,Sales,3.0,6029450.0,2.2,No,Contract,No
+EMP02364,43.0,HR,11.0,7662570.0,4.5,No,Permanent,Yes
+EMP02365,30.0,Finance,3.0,8989824.0,2.7,No,Permanent,No
+EMP02366,36.0,HR,0.0,11745081.0,3.6,Yes,Contract,No
+EMP02367,33.0,Sales,4.0,4617872.0,4.2,Yes,Contract,No
+EMP02368,32.0,IT,11.0,14264383.0,3.6,Yes,Contract,No
+EMP02369,34.0,Operations,3.0,3579980.0,2.3,No,Contract,No
+EMP02370,38.0,Marketing,9.0,9563675.0,4.3,No,Contract,No
+EMP02371,40.0,Finance,10.0,5931948.0,1.6,Yes,Permanent,Yes
+EMP02372,29.0,Finance,13.0,7325397.0,4.1,No,Contract,No
+EMP02373,36.0,Sales,4.0,10355767.0,3.7,Yes,Contract,Yes
+EMP02374,43.0,Sales,11.0,7512967.0,2.2,No,Contract,Yes
+EMP02375,28.0,IT,5.0,9958655.0,4.4,No,Contract,No
+EMP02376,39.0,Operations,3.0,8166985.0,4.6,No,Permanent,No
+EMP02377,36.0,Operations,8.0,5808333.0,3.3,No,Permanent,No
+EMP02378,45.0,Operations,7.0,9182180.0,4.4,No,Contract,No
+EMP02379,24.0,IT,3.0,7861288.0,4.2,No,Contract,No
+EMP02380,47.0,Sales,7.0,8775766.0,2.6,No,Permanent,Yes
+EMP02381,29.0,Sales,5.0,8797649.0,2.2,Yes,Permanent,Yes
+EMP02382,34.0,HR,8.0,7468004.0,2.2,Yes,Permanent,No
+EMP02383,21.0,Sales,7.0,10560902.0,1.5,No,Contract,No
+EMP02384,37.0,HR,9.0,11067906.0,2.2,Yes,Contract,Yes
+EMP02385,36.0,Finance,18.0,6219165.0,2.6,No,Contract,No
+EMP02386,34.0,Sales,0.0,7668379.0,4.6,No,Permanent,Yes
+EMP02387,41.0,Customer Support,7.0,6246376.0,2.0,No,Permanent,Yes
+EMP02388,25.0,IT,10.0,7226054.0,2.4,Yes,Permanent,Yes
+EMP02389,36.0,IT,3.0,5588275.0,3.0,No,Permanent,No
+EMP02390,35.0,Customer Support,3.0,12909918.0,3.2,No,Contract,No
+EMP02391,33.0,Marketing,9.0,6492021.0,1.6,No,Contract,No
+EMP02392,43.0,Customer Support,0.0,10146217.0,4.6,Yes,Contract,No
+EMP02393,33.0,Sales,5.0,12085714.0,4.5,Yes,Permanent,No
+EMP02394,35.0,Finance,7.0,8591112.0,2.5,No,Contract,No
+EMP02395,37.0,Customer Support,2.0,11755024.0,4.4,Yes,Permanent,Yes
+EMP02396,42.0,IT,10.0,13441320.0,5.0,No,Contract,No
+EMP02397,36.0,Sales,7.0,6229956.0,2.9,Yes,Contract,No
+EMP02398,39.0,Finance,0.0,9378031.0,4.1,Yes,Permanent,Yes
+EMP02399,39.0,Marketing,7.0,10921424.0,3.3,No,Contract,No
+EMP02400,20.0,Customer Support,13.0,3000000.0,4.7,Yes,Contract,No
+EMP02401,25.0,Finance,1.0,3412934.0,4.1,Yes,Contract,Yes
+EMP02402,31.0,Marketing,7.0,10776056.0,4.3,Yes,Permanent,No
+EMP02403,45.0,HR,1.0,9078757.0,4.8,Yes,Contract,Yes
+EMP02404,28.0,HR,10.0,12261754.0,2.9,No,Permanent,No
+EMP02405,41.0,HR,2.0,8835998.0,2.4,Yes,Contract,Yes
+EMP02406,51.0,Operations,5.0,4881184.0,3.7,Yes,Permanent,Yes
+EMP02407,37.0,Sales,4.0,10493917.0,4.8,No,Contract,No
+EMP02408,44.0,Marketing,0.0,5355565.0,2.9,Yes,Permanent,No
+EMP02409,42.0,HR,8.0,8561873.0,1.1,Yes,Contract,Yes
+EMP02410,31.0,Finance,8.0,8891260.0,4.1,No,Contract,No
+EMP02411,21.0,Customer Support,3.0,13002617.0,1.7,No,Permanent,No
+EMP02412,44.0,Finance,8.0,10369597.0,1.9,No,Contract,No
+EMP02413,24.0,Customer Support,0.0,9610729.0,3.3,No,Permanent,No
+EMP02414,39.0,Operations,2.0,12668174.0,1.5,Yes,Permanent,No
+EMP02415,49.0,Customer Support,2.0,8551049.0,2.9,No,Contract,No
+EMP02416,47.0,Operations,13.0,10022643.0,4.1,Yes,Contract,No
+EMP02417,27.0,Customer Support,4.0,3000000.0,3.7,Yes,Permanent,No
+EMP02418,37.0,HR,3.0,5593844.0,1.9,Yes,Contract,Yes
+EMP02419,21.0,Finance,12.0,3844967.0,2.8,No,Contract,No
+EMP02420,23.0,Finance,3.0,9676401.0,2.4,No,Contract,No
+EMP02421,35.0,HR,10.0,11432219.0,3.9,Yes,Permanent,No
+EMP02422,41.0,Customer Support,5.0,3814947.0,2.6,Yes,Permanent,No
+EMP02423,39.0,Customer Support,5.0,8713130.0,4.7,No,Permanent,No
+EMP02424,40.0,Marketing,2.0,4154907.0,1.8,Yes,Contract,Yes
+EMP02425,38.0,Marketing,6.0,8064524.0,4.7,No,Contract,No
+EMP02426,25.0,Finance,15.0,9369470.0,2.8,Yes,Contract,No
+EMP02427,25.0,Marketing,1.0,8397077.0,2.1,No,Contract,No
+EMP02428,24.0,Sales,1.0,8397175.0,3.1,No,Permanent,No
+EMP02429,47.0,Customer Support,13.0,11211981.0,1.4,No,Contract,No
+EMP02430,56.0,Sales,6.0,3418630.0,5.0,Yes,Permanent,No
+EMP02431,31.0,Marketing,7.0,6856162.0,1.7,Yes,Contract,No
+EMP02432,29.0,Finance,6.0,11049571.0,2.4,No,Permanent,No
+EMP02433,45.0,Operations,6.0,7578588.0,3.1,Yes,Contract,No
+EMP02434,25.0,IT,0.0,7443585.0,4.7,Yes,Permanent,Yes
+EMP02435,30.0,Finance,0.0,10180336.0,4.1,Yes,Permanent,No
+EMP02436,28.0,IT,3.0,7110885.0,1.9,No,Permanent,No
+EMP02437,39.0,Marketing,5.0,8244695.0,1.6,No,Permanent,No
+EMP02438,36.0,Marketing,9.0,7303312.0,1.8,No,Permanent,No
+EMP02439,35.0,IT,2.0,6680311.0,1.8,No,Permanent,No
+EMP02440,28.0,Operations,7.0,9498112.0,4.1,No,Contract,No
+EMP02441,37.0,IT,0.0,8498122.0,2.4,No,Permanent,No
+EMP02442,27.0,IT,10.0,5429834.0,3.4,Yes,Permanent,No
+EMP02443,22.0,Sales,2.0,10924034.0,4.9,No,Permanent,No
+EMP02444,40.0,Sales,5.0,11823446.0,4.0,Yes,Contract,Yes
+EMP02445,28.0,Sales,5.0,7292180.0,4.5,No,Permanent,No
+EMP02446,41.0,Marketing,0.0,6146333.0,1.2,Yes,Contract,Yes
+EMP02447,21.0,Operations,6.0,10292254.0,3.3,No,Permanent,No
+EMP02448,23.0,IT,7.0,7024512.0,4.5,Yes,Contract,No
+EMP02449,36.0,Customer Support,8.0,13000304.0,3.2,Yes,Permanent,No
+EMP02450,32.0,Finance,6.0,5175326.0,4.3,No,Permanent,No
+EMP02451,50.0,Customer Support,8.0,10221035.0,2.5,No,Contract,No
+EMP02452,25.0,HR,4.0,7370825.0,4.1,Yes,Contract,Yes
+EMP02453,35.0,Marketing,6.0,7188187.0,1.6,No,Contract,No
+EMP02454,29.0,Sales,7.0,6090317.0,2.6,No,Contract,No
+EMP02455,33.0,Finance,4.0,8774472.0,1.5,No,Contract,No
+EMP02456,39.0,Finance,1.0,3593071.0,3.9,No,Permanent,Yes
+EMP02457,43.0,HR,13.0,3000000.0,3.2,No,Permanent,Yes
+EMP02458,31.0,Finance,2.0,4224191.0,1.2,No,Contract,No
+EMP02459,31.0,Sales,11.0,7584582.0,3.1,No,Contract,No
+EMP02460,38.0,Marketing,16.0,10104447.0,1.5,Yes,Contract,No
+EMP02461,25.0,Marketing,7.0,8598609.0,5.0,No,Permanent,No
+EMP02462,30.0,Sales,5.0,5602932.0,1.9,No,Contract,No
+EMP02463,40.0,Marketing,6.0,6949910.0,1.8,Yes,Contract,No
+EMP02464,27.0,Marketing,10.0,10477165.0,4.0,No,Contract,No
+EMP02465,23.0,Marketing,1.0,8065126.0,4.4,Yes,Contract,No
+EMP02466,34.0,Sales,13.0,11151877.0,3.3,Yes,Permanent,Yes
+EMP02467,29.0,Customer Support,11.0,7545793.0,1.4,Yes,Permanent,No
+EMP02468,35.0,Finance,5.0,11340278.0,3.0,No,Contract,No
+EMP02469,38.0,HR,6.0,3000000.0,1.5,Yes,Permanent,Yes
+EMP02470,40.0,Sales,11.0,9357223.0,4.8,No,Contract,No
+EMP02471,28.0,Sales,1.0,9938300.0,1.5,Yes,Permanent,No
+EMP02472,30.0,HR,11.0,3000000.0,2.7,Yes,Contract,No
+EMP02473,31.0,Marketing,8.0,8572428.0,3.3,Yes,Contract,Yes
+EMP02474,51.0,Sales,6.0,11330942.0,2.3,No,Permanent,No
+EMP02475,43.0,Sales,9.0,14066370.0,3.9,Yes,Contract,No
+EMP02476,27.0,Customer Support,11.0,10456594.0,4.7,Yes,Contract,No
+EMP02477,35.0,Marketing,0.0,5518280.0,3.7,No,Permanent,Yes
+EMP02478,27.0,Sales,0.0,16159798.0,4.0,Yes,Contract,Yes
+EMP02479,39.0,Marketing,4.0,3568099.0,4.0,No,Contract,Yes
+EMP02480,42.0,Sales,10.0,7374236.0,1.2,Yes,Permanent,Yes
+EMP02481,32.0,Operations,8.0,9432192.0,4.1,No,Contract,No
+EMP02482,45.0,Finance,8.0,8389347.0,2.9,No,Permanent,Yes
+EMP02483,36.0,Operations,8.0,6482220.0,1.4,No,Contract,Yes
+EMP02484,58.0,Operations,4.0,10476984.0,2.8,Yes,Permanent,No
+EMP02485,40.0,Sales,3.0,6009116.0,3.6,Yes,Contract,No
+EMP02486,43.0,Marketing,4.0,4669203.0,3.5,No,Contract,Yes
+EMP02487,29.0,IT,0.0,10612956.0,4.5,Yes,Contract,Yes
+EMP02488,36.0,Marketing,10.0,8139686.0,2.0,No,Permanent,No
+EMP02489,38.0,Operations,2.0,7520394.0,3.3,No,Contract,Yes
+EMP02490,52.0,Marketing,0.0,8096954.0,4.5,No,Permanent,No
+EMP02491,27.0,IT,7.0,9783979.0,2.9,No,Permanent,Yes
+EMP02492,49.0,Sales,5.0,3000000.0,2.1,No,Permanent,No
+EMP02493,37.0,Sales,6.0,8179637.0,4.9,Yes,Permanent,Yes
+EMP02494,35.0,Operations,1.0,6202289.0,4.0,Yes,Permanent,No
+EMP02495,23.0,Customer Support,5.0,6335612.0,1.5,Yes,Permanent,No
+EMP02496,32.0,HR,0.0,10823506.0,4.3,No,Contract,No
+EMP02497,20.0,Finance,1.0,3578766.0,3.9,No,Contract,No
+EMP02498,32.0,Marketing,8.0,8093974.0,4.6,No,Permanent,No
+EMP02499,29.0,Sales,5.0,5013757.0,2.3,No,Permanent,Yes
+EMP02500,30.0,Sales,1.0,7240659.0,3.6,Yes,Permanent,Yes
