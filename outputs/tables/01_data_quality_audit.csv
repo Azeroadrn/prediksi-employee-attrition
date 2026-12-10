@@ -1,0 +1,15 @@
+Kategori_Audit,Atribut,Jumlah_Temuan,Persentase_%,Detail_Temuan,Rekomendasi_Preprocessing
+Missing Value,age,1,0.04,1 nilai kosong (NaN) pada kolom age,Imputasi median (fit pada data train)
+Missing Value,department,1,0.04,1 nilai kosong (NaN) pada kolom department,Imputasi modus (fit pada data train)
+Missing Value,years_at_company,1,0.04,1 nilai kosong (NaN) pada kolom years_at_company,Imputasi median (fit pada data train)
+Missing Value,monthly_salary_idr,2,0.08,2 nilai kosong (NaN) pada kolom monthly_salary_idr,Imputasi median (fit pada data train)
+Missing Value,job_satisfaction_1_5,1,0.04,1 nilai kosong (NaN) pada kolom job_satisfaction_1_5,Imputasi median (fit pada data train)
+Missing Value,employment_type,1,0.04,1 nilai kosong (NaN) pada kolom employment_type,Imputasi modus (fit pada data train)
+Duplicate (Full Row),Seluruh Kolom,5,0.2,"5 baris duplikat penuh pada ID: EMP00008, EMP00058, EMP00501, EMP01201, EMP01901",Hapus duplikat penuh (drop_duplicates) sebelum train-test split
+Inkonsistensi Kategori,department,1,0.04,"Ditemukan nilai 'it' (1 baris), seharusnya 'IT'",Standardisasi teks 'it' -> 'IT'
+Inkonsistensi Kategori,overtime,1,0.04,"Ditemukan nilai 'Y' (1 baris), seharusnya 'Yes'",Standardisasi teks 'Y' -> 'Yes'
+Inkonsistensi Kategori,employment_type,1,0.04,"Ditemukan nilai 'permanent' (1 baris), seharusnya 'Permanent'",Standardisasi teks 'permanent' -> 'Permanent'
+Outlier Ekstrem (Domain),age,1,0.04,"EMP00016 memiliki age = 102,0 tahun (P99 = 51 tahun; total outlier IQR = 6 baris)",Evaluasi capping/imputasi median untuk nilai usia tidak wajar (102 tahun)
+Outlier Ekstrem (Domain),monthly_salary_idr,1,0.04,"EMP00037 (Operations) memiliki gaji Rp150.000.000 (median Rp8,40 juta; total outlier IQR = 10 baris)",Evaluasi capping/Winsorizing atau RobustScaler agar tidak mendistorsi KNN & NB
+Anomali Logika (Noise),age & years_at_company,137,5.47,"137 baris memiliki years_at_company > age - 15 (mis. usia 20 thn, masa kerja 13 thn)",Dokumentasikan sebagai keterbatasan noise data; pertimbangkan pembatasan atau pertahankan dengan justifikasi
+Class Imbalance (Target),attrition,709,28.3,"No = 1796 (71.7%), Yes = 709 (28.3%); rasio 2.53:1",Gunakan stratify=y saat split 80:20; terapkan class_weight=balanced / SMOTE pada data train
