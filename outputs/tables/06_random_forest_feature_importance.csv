@@ -1,0 +1,46 @@
+Scenario,Feature,Importance
+Random Forest - Baseline,num__monthly_salary_idr,0.23644372704551314
+Random Forest - Baseline,num__job_satisfaction_1_5,0.21519479555853832
+Random Forest - Baseline,num__age,0.18726037705800508
+Random Forest - Baseline,num__years_at_company,0.15864526205733132
+Random Forest - Baseline,cat__overtime_Yes,0.031973971516462855
+Random Forest - Baseline,cat__overtime_No,0.03195099688103755
+Random Forest - Baseline,cat__employment_type_Contract,0.016906969841257117
+Random Forest - Baseline,cat__department_IT,0.016553789900952996
+Random Forest - Baseline,cat__employment_type_Permanent,0.016377732248285277
+Random Forest - Baseline,cat__department_Finance,0.01600631332242461
+Random Forest - Baseline,cat__department_Sales,0.01565489014500076
+Random Forest - Baseline,cat__department_Marketing,0.014555346762154912
+Random Forest - Baseline,cat__department_Customer Support,0.01448014935677452
+Random Forest - Baseline,cat__department_HR,0.01421661095583461
+Random Forest - Baseline,cat__department_Operations,0.013779067350427056
+Random Forest - SMOTE,num__job_satisfaction_1_5,0.1925177745937116
+Random Forest - SMOTE,num__monthly_salary_idr,0.18678813666583774
+Random Forest - SMOTE,num__age,0.16512696197700413
+Random Forest - SMOTE,num__years_at_company,0.1538092855432007
+Random Forest - SMOTE,cat__overtime_Yes,0.060106915001860085
+Random Forest - SMOTE,cat__overtime_No,0.05598857117641308
+Random Forest - SMOTE,cat__department_Marketing,0.023619155660868873
+Random Forest - SMOTE,cat__department_HR,0.022918810017085445
+Random Forest - SMOTE,cat__department_Sales,0.021243869995627863
+Random Forest - SMOTE,cat__department_Operations,0.021125919141021167
+Random Forest - SMOTE,cat__employment_type_Contract,0.020716606575162663
+Random Forest - SMOTE,cat__department_IT,0.02063332441622276
+Random Forest - SMOTE,cat__employment_type_Permanent,0.019987271142046816
+Random Forest - SMOTE,cat__department_Finance,0.01917511159766997
+Random Forest - SMOTE,cat__department_Customer Support,0.016242286496267133
+Random Forest - class_weight,num__monthly_salary_idr,0.22941796749270393
+Random Forest - class_weight,num__job_satisfaction_1_5,0.215617447929433
+Random Forest - class_weight,num__age,0.18237953061110573
+Random Forest - class_weight,num__years_at_company,0.15775481921161272
+Random Forest - class_weight,cat__overtime_No,0.04123074735186923
+Random Forest - class_weight,cat__overtime_Yes,0.03866042685409339
+Random Forest - class_weight,cat__employment_type_Permanent,0.017255852652520075
+Random Forest - class_weight,cat__department_IT,0.015842866019799097
+Random Forest - class_weight,cat__department_Sales,0.01579954492526212
+Random Forest - class_weight,cat__employment_type_Contract,0.01571426208909608
+Random Forest - class_weight,cat__department_Finance,0.015166318312536653
+Random Forest - class_weight,cat__department_Marketing,0.01431119462663106
+Random Forest - class_weight,cat__department_Customer Support,0.014137628249524064
+Random Forest - class_weight,cat__department_HR,0.01342901045942186
+Random Forest - class_weight,cat__department_Operations,0.013282383214390807
